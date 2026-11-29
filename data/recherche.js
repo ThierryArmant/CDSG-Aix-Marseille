@@ -392,7 +392,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du Collège d’altitude Vauban a été très active en novembre 2026, avec une présentation des CRS de montagne le 19 novembre et des interventions conjointes de la police municipale et de la police nationale le 9 novembre pour sensibiliser les élèves à la sécurité et aux gestes de défense. Le collège bénéficie d’une convention de partenariat signée en 2023 pour la mise en place de la classe défense, dont le référent est M. Doret (HG), et est soutenu par le 7ᵉ Bataillon de chasseurs alpins de Varces, unité marraine du dispositif. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
  },
  "college-les-gorguettes-cassis": {
-  "date": "12/11/2026",
+  "date": "29/11/2026",
   "nb": 16,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/04/28/z-1745823815_c078cdcaec086f478cdcaec08e878cv_.jpg",
@@ -443,7 +443,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/edition-aubagne/2832566/les-collegiens-des-gorguettes-seduquent-a-la-defense.html",
    "https://www.facebook.com/1erREC/photos/527120909452875?locale=hi_IN"
   ],
-  "resume": "La classe défense du collège Les Gorguettes (Cassis) est parrainée depuis le 28 avril 2025 par le 1er Régiment Étranger de Cavalerie"
+  "resume": "La classe défense du collège Les Gorguettes (Cassis) est par"
  },
  "lycee-frederic-mistral-avignon": {
   "date": "22/11/2026",
@@ -1156,14 +1156,14 @@ window.CDSG_WEB = {
   ]
  },
  "college-stephane-mallarme-marseille-13e": {
-  "date": "22/11/2026",
-  "nb": 17,
+  "date": "29/11/2026",
+  "nb": 20,
   "photo": {
    "url": "https://www.lamarseillaise.fr/binrepository/480x640/1c240/480d250/none/150910102/UORI/img_542-8540850_20250604071612.jpg",
    "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
    "manuel": false
   },
-  "derniere_activite": "2026",
+  "derniere_activite": "2026-11-28",
   "derniers": {
    "distinction": {
     "date": "2026",
@@ -1190,10 +1190,10 @@ window.CDSG_WEB = {
     "source": "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400"
    },
    "article": {
-    "date": "2025-06-04",
-    "titre": "L’armée décerne des prix aux collégiens",
-    "resume": "Article du journal La Marseillaise du 4 juin 2025 relatant la remise des prix aux collégiens, dont le collège Stéphane‑Mallarmé.",
-    "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358"
+    "date": "2026-11-28",
+    "titre": "Ça donne envie de travailler dans l'armée",
+    "resume": "L’article du 28 novembre 2026 décrit la victoire de la classe du collège Stéphane Mallarmé au Prix Armées zone Sud et les projets réalisés par les élèves.",
+    "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud"
    },
    "projet": {
     "date": "2026",
@@ -1256,9 +1256,9 @@ window.CDSG_WEB = {
    }
   ],
   "sources": [
+   "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
    "https://fr.linkedin.com/posts/florence-mespiedre-871081139_coll%C3%A8ge-mallarm%C3%A9-troph%C3%A9e-de-lafdet-2026-activity-7472655864693161985-SDqp",
    "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
-   "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
    "https://www.facebook.com/ArmeesZoneSud/posts/prix-arm%C3%A9es-zone-sud-les-minots-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-%C3%A0-lhonneurle-g%C3%A9n%C3%A9ra/1141939894646723",
    "https://www.lamarseillaise.fr/societe/avec-blanquer-l-ecole-se-met-au-pas-FN10486021",
    "https://www.anmonm.org/news/remise-certificat-de-merite-468",
@@ -2122,8 +2122,8 @@ window.CDSG_WEB = {
   "resume": "En décembre 2024, le lycée Pierre Mendès France a signé (ou renouvelé) une convention pour sa classe défense avec"
  },
  "lycee-l-emperi-salon-de-provence": {
-  "date": "23/11/2026",
-  "nb": 6,
+  "date": "29/11/2026",
+  "nb": 10,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/06/01/les-laureats-du-concours-ont-ete-recompenses-au-lycee-l-emperi-pour-leur-remarquable-travail-de-rech-1780291849_aa229d79fa1a69e229d79fa1a62329v_.jpg",
    "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
@@ -2142,6 +2142,18 @@ window.CDSG_WEB = {
     "titre": "Cérémonie d’inauguration de la classe de défense",
     "resume": "Le 19 novembre 2026, une cérémonie d’inauguration a eu lieu au lycée de l’Empéri avec la présence d’élèves, de représentants de l’Éducation nationale et de l’armée.",
     "source": "https://www.laprovence.com/article/societe/1230586789467215/la-premiere-classe-de-defense-de-salon-de-provence-a-ete-creee-au-lycee-de-l-emperi"
+   },
+   "article": {
+    "date": "2026-06-01",
+    "titre": "193 lauréats récompensés lors du concours national de la résistance et de la déportation",
+    "resume": "Article publié le 1 juin 2026 dans La Provence relatant la cérémonie de remise des prix du CNRD au lycée L'Empéri.",
+    "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation"
+   },
+   "projet": {
+    "date": "2025-2026",
+    "titre": "Thème CNRD 2025‑2026",
+    "resume": "Durant l’année scolaire 2025‑2026, la classe défense du lycée L'Empéri a mené un projet de recherche autour du thème de la fin de la Shoah, invitant les élèves à réfléchir à mémoire, responsabilité et justice.",
+    "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation"
    }
   },
   "distinctions": [
@@ -2149,6 +2161,16 @@ window.CDSG_WEB = {
     "date": "2026-06-01",
     "titre": "Récompenses des lauréats du CNRD",
     "resume": "Le 1 juin 2026, lors d’une cérémonie dans la cour du lycée L'Empéri, les lauréats du Concours national de la résistance et de la déportation ont reçu leurs prix pour leurs travaux sur la fin de la Shoah.",
+    "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
+    "verifie": "presse",
+    "sources": [
+     "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation"
+    ]
+   },
+   {
+    "date": "2026-06-01",
+    "titre": "193 lauréats récompensés au lycée L'Empéri",
+    "resume": "Le 1er juin 2026, 193 élèves lauréats du Concours National de la Résistance et de la Déportation ont reçu leurs prix lors d’une cérémonie dans la cour du lycée L'Empéri à Salon‑de‑Provence, en présence d’élus et de représentants militaires.",
     "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
     "verifie": "presse",
     "sources": [
@@ -2172,7 +2194,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
    "https://www.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896"
   ],
-  "resume": "Le 19 novembre 2026, la classe de défense du lycée L’Empéri a été inaugurée en présence d’élèves, de représentants de l’Éducation nationale et de l’armée, et bénéficie du partenariat de la base aérienne locale. Le même jour, le lycée a été intégré au groupe sélect de 870 établissements français accueillant une classe de défense, portant le nombre total à environ 1 000. En 2026, les lauréats du Concours national de la résistance et de la déportation ont reçu leurs prix lors de cérémonies organisées au lycée les 1 juin et 18 juin, rappelant l’engagement civique de la classe."
+  "resume": "Le 19 novembre 2026, le lycée L’Empéri a inauguré sa classe de défense en présence d’élèves, de représentants de l’É"
  },
  "lpp-saint-andre-marseille-16e": {
   "date": "22/11/2026",
@@ -3135,7 +3157,7 @@ window.CDSG_WEB = {
   "resume": "Activité la plus récente : le 11 mars 2022, les collégiens du collège Simone‑Veil de La Bâtie‑Neuve ont organisé une collecte de dons en faveur de l’Ukraine, mobilisant chaque classe. Aucun prix, distinction ou partenariat n’est mentionné dans les éléments de veille. Aucun autre fait marquant n’est répertorié."
  },
  "college-grande-bastide-marseille-9e": {
-  "date": "22/11/2026",
+  "date": "29/11/2026",
   "nb": 15,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
@@ -3595,16 +3617,22 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-les-giraudes-l-argentiere-la-bessee": {
-  "date": "11/11/2026",
+  "date": "29/11/2026",
   "resume": "La classe défense du collège Les Giraudes a présenté le 15 mars 2024 son atelier « Mémoire et avenir », portant sur la Libération, la bataille des Alpes et les débarquements de Normandie et de Provence. Cette présentation a été suivie de la visite de la secrétaire d’État aux Anciens combattants, Patricia Miralles, qui a rencontré les élèves de 3e. Aucun prix, distinction ou partenariat n’est mentionné dans les informations disponibles.",
   "photo": {
-   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=0,trim.height=1115,trim.width=2000/media/2024/03/13/CCS_9184.jpg",
-   "source": "https://www.laprovence.com/article/region/27902799278321/patricia-miralles-secretaire-detat-chargee-des-anciens-combattants-en-deplacement-dans-les-hautes-alpes-ce-vendredi",
+   "url": "https://cdn-s-www.ledauphine.com/images/6E377525-5440-4C35-BCCA-1F4C97427BCD/FB1200/photo-1685900293.jpg",
+   "source": "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
    "manuel": false
   },
-  "nb": 3,
-  "derniere_activite": "2024-03-15",
+  "nb": 9,
+  "derniere_activite": "2024-06-30",
   "derniers": {
+   "distinction": {
+    "date": "2024-06-30",
+    "titre": "1ᵉʳ prix Concours Armée Sud",
+    "resume": "Les élèves de la classe Mémoire & Avenir ont reçu le premier prix du Concours Armée Sud lors de la cérémonie du 30 juin 2024 au Foyer Culturel de L’Argentière‑La Bessée.",
+    "source": "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee"
+   },
    "sortie": {
     "date": "2024-03-15",
     "titre": "Visite de Patricia Miralles au collège Les Giraudes",
@@ -3625,9 +3653,43 @@ window.CDSG_WEB = {
    }
   },
   "sources": [
-   "https://www.laprovence.com/article/region/27902799278321/patricia-miralles-secretaire-detat-chargee-des-anciens-combattants-en-deplacement-dans-les-hautes-alpes-ce-vendredi"
+   "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee",
+   "https://www.laprovence.com/article/region/27902799278321/patricia-miralles-secretaire-detat-chargee-des-anciens-combattants-en-deplacement-dans-les-hautes-alpes-ce-vendredi",
+   "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
+   "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917/"
   ],
-  "distinctions": []
+  "distinctions": [
+   {
+    "date": "2024-06-30",
+    "titre": "1ᵉʳ prix Concours Armée Sud",
+    "resume": "Les élèves de la classe Mémoire & Avenir ont reçu le premier prix du Concours Armée Sud lors de la cérémonie du 30 juin 2024 au Foyer Culturel de L’Argentière‑La Bessée.",
+    "source": "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee",
+    "verifie": "a_confirmer",
+    "sources": [
+     "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee"
+    ]
+   },
+   {
+    "date": "2023-06-04",
+    "titre": "Prix du gouverneur militaire",
+    "resume": "Une classe de 3e du collège Les Giraudes a reçu le Prix du gouverneur militaire de Marseille pour un film sur la Première Guerre mondiale, réalisé avec le club cinéma du lycée d’Altitude à Briançon.",
+    "source": "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
+    "verifie": "presse",
+    "sources": [
+     "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire"
+    ]
+   },
+   {
+    "date": "2023",
+    "titre": "Prix Armées zone Sud 2023",
+    "resume": "La classe « mémoire et avenir » du collège Les Giraudes a reçu le prix Armées zone Sud 2023 pour un film portant sur la gestion des blessés.",
+    "source": "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917/",
+    "verifie": "officielle",
+    "sources": [
+     "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917/"
+    ]
+   }
+  ]
  },
  "lycee-saint-joseph-gap": {
   "date": "27/11/2026",
@@ -3966,8 +4028,8 @@ window.CDSG_WEB = {
   "resume": "Le 9 septembre 2026, le lycée agricole des Emeyères (Gap) a présenté, via une réunion en visioconférence, sa classe défense où des élèves de 3e sont formés aux métiers de l’armée. Le lycée a été distingué par"
  },
  "college-pytheas-marseille-13e": {
-  "date": "11/11/2026",
-  "resume": "Le 15 mai 2025, la promotion 2024/2025 de la classe défense du collège Stéphane Mallarmé a été invitée par la sénatrice Valérie Boyer au Sénat. Depuis 2018, la classe est parrainée par les Marins Pompiers de Marseille. Aucun prix ou distinction n’est mentionné dans les éléments de veille.",
+  "date": "29/11/2026",
+  "resume": "Le 15 mai 2025, la promotion 2024/2025 de la classe défense du collège Stéphane Mallarmé a été invitée par la sénatrice Valérie Boyer au Sénat. Depuis 2018, la classe est parrainée par les Marins Pompiers de Marseille, qui assurent un accompagnement pédagogique et",
   "nb": 2,
   "derniere_activite": "2025-05-15",
   "sources": [
@@ -4218,7 +4280,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "cours-frederic-ozanam-marseille": {
-  "date": "11/11/2026",
+  "date": "29/11/2026",
   "nb": 0,
   "photo": null,
   "derniere_activite": null,
@@ -4365,8 +4427,8 @@ window.CDSG_WEB = {
   "sources": []
  },
  "lycee-andre-honnorat-barcelonnette": {
-  "date": "11/11/2026",
-  "resume": "La classe défense du lycée André‑Honnorat a organisé le 18 juin 2026 une cérémonie nationale de l’Appel du 18 juin, au cours de laquelle les élèves de 3ᵉ ont rédigé des textes commémoratifs sur cinq résistants fusillés en 1944. Deux d’entre eux ont été décorés de gants blancs et de drapeaux de l’Amicale des Résistants lors de la même cérémonie. La manifestation a été marquée par la présence du lieutenant‑colonel Eric Biasotto,",
+  "date": "29/11/2026",
+  "resume": "Le 18 juin 2026, la classe défense du lycée André‑Honnorat a organisé une cérémonie nationale de l’Appel du 18 juin, au cours de laquelle les élèves de 3ᵉ ont rédigé des textes commémoratifs sur cinq résistants fusillés en 1944. Deux d’entre eux ont été décorés de gants blancs et de drapeaux symboliques remis par l’Amicale des Résistants. La cérémonie a compté la présence du lieutenant‑colonel Eric Biasotto, délégué militaire départemental.",
   "photo": {
    "url": "https://medias.hauteprovenceinfo.com/photos/1200/50331/?v=1781873190",
    "source": "https://www.hauteprovenceinfo.com/actualite-50331-barcelonnette-commemorer-un-acte-de-resistance",

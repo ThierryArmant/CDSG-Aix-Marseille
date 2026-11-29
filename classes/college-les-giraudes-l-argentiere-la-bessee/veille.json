@@ -2,6 +2,20 @@
  "fiche": "college-les-giraudes-l-argentiere-la-bessee",
  "elements": [
   {
+   "type": "distinction",
+   "date": "2024-06-30",
+   "titre": "1ᵉʳ prix Concours Armée Sud",
+   "extrait": "a remporté cette année la 1 ère place du Concours Armée Sud en présentant son film",
+   "resume": "Les élèves de la classe Mémoire & Avenir ont reçu le premier prix du Concours Armée Sud lors de la cérémonie du 30 juin 2024 au Foyer Culturel de L’Argentière‑La Bessée.",
+   "source": "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee",
+   "page": "La classe &quot;Mémoire &amp; avenir&quot; du collège récompensée",
+   "site": "Bienvenue sur le site de la Communauté de Communes du Pays des Ecrins",
+   "image": "https://www.cc-paysdesecrins.fr/images/actualites/2023/photo_groupe_remise_prix.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-11-29",
+   "verifie": "a_confirmer"
+  },
+  {
    "type": "sortie",
    "date": "2024-03-15",
    "titre": "Visite de Patricia Miralles au collège Les Giraudes",
@@ -36,6 +50,63 @@
    "site": "laprovence.com",
    "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=0,trim.height=1115,trim.width=2000/media/2024/03/13/CCS_9184.jpg",
    "trouve_le": "2026-11-11"
+  },
+  {
+   "type": "distinction",
+   "date": "2023-06-04",
+   "titre": "Prix du gouverneur militaire",
+   "extrait": "Les élèves de l’atelier Mémoire et avenir du collège Les Giraudes ont reçu le Prix du gouverneur militaire.",
+   "resume": "Une classe de 3e du collège Les Giraudes a reçu le Prix du gouverneur militaire de Marseille pour un film sur la Première Guerre mondiale, réalisé avec le club cinéma du lycée d’Altitude à Briançon.",
+   "source": "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
+   "page": "L’Argentière-la-Bessée. Des élèves reçoivent le Prix du gouverneur militaire",
+   "site": "ledauphine.com",
+   "image": "https://cdn-s-www.ledauphine.com/images/6E377525-5440-4C35-BCCA-1F4C97427BCD/FB1200/photo-1685900293.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "type": "distinction",
+   "date": "2023",
+   "titre": "Prix Armées zone Sud 2023",
+   "extrait": "La classe \"mémoire et avenir\" du collège les Giraudes, lauréate du prix \"Armées zone Sud 2023\" pour son film sur la gestion des blessés",
+   "resume": "La classe « mémoire et avenir » du collège Les Giraudes a reçu le prix Armées zone Sud 2023 pour un film portant sur la gestion des blessés.",
+   "source": "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917/",
+   "page": "La classe \"mémoire et avenir\" du collège les Giraudes, lauréate ...",
+   "site": "facebook.com (extrait public)",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "type": "sortie",
+   "date": "2023",
+   "titre": "Voyage mémoriel à Verdun",
+   "extrait": "En 2023 elle s’est rendue à Verdun",
+   "resume": "Dans le cadre de leur projet annuel, la classe Mémoire & Avenir a effectué un voyage mémoriel à Verdun en 2023, financé en partie par la communauté de communes.",
+   "source": "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee",
+   "page": "La classe &quot;Mémoire &amp; avenir&quot; du collège récompensée",
+   "site": "Bienvenue sur le site de la Communauté de Communes du Pays des Ecrins",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "type": "projet",
+   "date": "2018",
+   "titre": "Création de l'atelier Mémoire & Avenir",
+   "extrait": "L’atelier Mémoire et Avenir est né il y a 5 ans, en 2018",
+   "resume": "L’atelier Mémoire & Avenir a été créé en 2018 à l’occasion du centenaire de la Première Guerre mondiale.",
+   "source": "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee",
+   "page": "La classe &quot;Mémoire &amp; avenir&quot; du collège récompensée",
+   "site": "Bienvenue sur le site de la Communauté de Communes du Pays des Ecrins",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "type": "partenaire",
+   "date": null,
+   "titre": "Collaboration avec le club cinéma du lycée d’Altitude",
+   "extrait": "réalisé en partenariat avec le club cinéma du lycée d’Altitude de Briançon",
+   "resume": "Le film présenté par la classe a été réalisé en partenariat avec le club cinéma du lycée d’Altitude de Briançon.",
+   "source": "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee",
+   "page": "La classe &quot;Mémoire &amp; avenir&quot; du collège récompensée",
+   "site": "Bienvenue sur le site de la Communauté de Communes du Pays des Ecrins",
+   "trouve_le": "2026-11-29"
   }
  ],
  "recherches": [
@@ -43,32 +114,53 @@
    "date": "2026-11-11",
    "pages": 22,
    "nouveaux": 3
+  },
+  {
+   "date": "2026-11-29",
+   "pages": 15,
+   "nouveaux": 6
   }
  ],
  "exclus": [],
  "pages_lues": [
+  "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-polyvalent-et-aide-cuisine----college-les-giraudes---conseil-departemental-des-hautes-alpes-reference-O005261118000238/",
   "https://college-lycee.com/college-les-giraudes/L-Argentiere-la-Bessee-0050409T",
+  "https://fr.linkedin.com/posts/val%C3%A9rie-dumont-801042192_toutes-mes-f%C3%A9licitations-%C3%A0-la-classe-m%C3%A9moire-activity-7203303890375557120-BDRL",
+  "https://toutsurmacommune.fr/france/provence-alpes-cote-d-azur/hautes-alpes/l-argentiere-la-bessee/05006/education/resultats-examens/",
+  "https://ville-data.com/college-lycee/L-Argentiere-la-Bessee-5-05006",
   "https://www.bfmtv.com/bfm-dici/replay-emissions/bonsoir-dici-alpes-du-sud/le-college-d-argentiere-la-bessee-est-classe-premier-dans-les-alpes-du-sud_VN-202304040569.html",
+  "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee",
   "https://www.facebook.com/100072466243945?locale=de_DE",
   "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917",
+  "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917/",
   "https://www.facebook.com/Avocats05/posts/une-exp%C3%A9rience-passionnante-au-sein-du-coll%C3%A8ge-les-giraudes-%C3%A0-largentiere-la-bes/1151199940166564",
   "https://www.facebook.com/BFMDICI/posts/-incendie-au-bois-noir-le-coll%C3%A8ge-les-giraudes-transform%C3%A9-en-base-de-repos-pour-/1626515732814083",
   "https://www.facebook.com/PatriciaMiralles34/posts/%EF%B8%8F-en-d%C3%A9placement-dans-les-hautes-alpes-pour-rencontrer-les-%C3%A9l%C3%A8ves-du-coll%C3%A8ge-les/910280651101468",
+  "https://www.google.com/goto?url=CAES0QEBxCJF14FUWgnGg0UkradcdsCuiEo7r1XtEEavCfHSzHIeCP8LPhbDzeap9chhgO8v8P4tFE8K5WzR1-0Hp3ks7JZyTHmXdHUdyRWzLUUl5KdcmIcS0ACY5u4gWE6eLipTGUkIyp21p6tOYtas19VPWuzmRfkp2tX3U4domfTqOLY_SnBhggRMm5zIIMABscv4Nozr0Kw9lKKwJZANhecgnBCgwQcPFMMdQ9bponnlEovSV4Le9HPX3FL7sOOv9r9tAPEN1o8q4yx_IfDrjKiCKQ&gsessionid=5VXppt4zRCLEpYAQB0ya2QugWEnvWzVU11rigk3vinzs314vgd9fnA",
+  "https://www.google.com/goto?url=CAES1QEBxCJF14yHBqMXoSpDPZY5nZtpUqCJiKR-EQaj4x6dULT8XfO8WOjxS7kYj1OEH0cs13S4O15yOxODEIYLXyP1R51sBep-5HKscQxQOy1cM_bJxm6SYj4l7LuJ7VWi_YVCBjBoWDpmvBXLebIVbzQCG1ydXSKC8EuVdD4Hj1vjvz7Yb386U_96Ze1_QhzecvyCbaQeSjBXqoyc3Ii_zopfJS9BEZOqHAx0kx1KaIfOGj8f6Vsk14zSlQL0r_r_-mmOHl2PkKurP8UQhbcq5eRP3Md2qtk&gsessionid=5VXppt4zRCLEpYAQB0ya2QugWEnvWzVU11rigk3vinzs314vgd9fnA",
+  "https://www.google.com/goto?url=CAEScwHEIkXXPN4X-894Ww8IIRbLC6A_By8_0uyGTQMAl-OcA1QlaTXa-qgj8gGoW0HEVSvpZ7BwSdK44j4YVYlY6X3kCEX_yoPcaOJO73dyZLEgY6dK_B3nELv257A9pknnbtSQ_JJ9_5pjRFeedssoCGUPqh8&gsessionid=89nxPjLf0msL66K3Rg2Dzc-avTgkygRk29Db1TTJdtcqY7a4-s-qZg",
+  "https://www.google.com/goto?url=CAESlQEBxCJF1xnjAFUjpQONZOQuCyPGrvfmSUbrxo5T6U3S4zgcPeOD1Cbo-Py3fcUnpEjsvlmo3SAkj9AO-wYG-paEJFqnPRHE1-wLPAYEOqD0TqUxwuxOCS9mWwY4SsrWEc8ZbIgeFeSglHtzuuU8diDDhu1uJmAxpHVFxcFg-bz-KZcJmGTnF0acuuaFb8SnTzpJFEaWbw&gsessionid=5VXppt4zRCLEpYAQB0ya2QugWEnvWzVU11rigk3vinzs314vgd9fnA",
+  "https://www.google.com/goto?url=CAESoAEBxCJF1yYflTzIT_TwWa0j5Ua7rbpYWoyWCUasL2ko7zrlSavyAn7nyG1liO2RxbEr0ZYIoKpc9-HesqZvsZ3CBdri7enbhFHoA3LaBJF4NFzJigMmnJjFVhQ-fy33gKZyqYxUJUf_5JoUtVvFPRVUJ17qGH3dBnZgzfFlPJ9HXebJ8fQKQvIsZsHUfmYGLmqKZiFeV_Rv3-rwMwRINxzZ&gsessionid=5VXppt4zRCLEpYAQB0ya2QugWEnvWzVU11rigk3vinzs314vgd9fnA",
+  "https://www.google.com/goto?url=CAESwgEBxCJF1wnEMev3VIBZmg1SPlXqvBHFo5tdFbqgZ89Exw76Tlwo4nFTqbshiWd8l6EI_m7YnwbekWvWA9VOMNR1CzTiRTSQObwMZoeoK6Y1pqFRYMcOESyu5U80u_QGU9XSucKlAK0WO633L51e81_CssDeMHD9vcVwGcHAIKddiTK0VoT1mtebKN2ihNYkSTEiFVrhtyH4G5SnHFrIggBjdcnEbztLN3DXoGwU7j35pyKINj2BgSgI_0H5X6Ffu9miBw&gsessionid=89nxPjLf0msL66K3Rg2Dzc-avTgkygRk29Db1TTJdtcqY7a4-s-qZg",
   "https://www.journaldesfemmes.fr/maman/ecole/college-les-giraudes/college-0050409T",
   "https://www.laprovence.com/article/faits-divers-justice/25817597404083/on-est-tres-decues-les-victimes-du-professeur-condamne-pour-viols-dans-les-hautes-alpes-jugent-la-peine-insuffisante",
   "https://www.laprovence.com/article/faits-divers-justice/5420651888525814/kidnapping-et-viol-d-une-etudiante-a-aix-par-un-recidiviste-le-suspect-est-passe-aux-aveux",
   "https://www.laprovence.com/article/faits-divers-justice/75305551855550/proces-des-viols-au-college-dans-les-hautes-alpes-le-professeur-condamne-a-10-ans-de-reclusion-criminelle",
   "https://www.laprovence.com/article/politique/9113871968447714/l-assemblee-nationale-approuve-l-imprescriptibilite-des-crimes-commis-sur-les-mineurs",
   "https://www.laprovence.com/article/region/27902799278321/patricia-miralles-secretaire-detat-chargee-des-anciens-combattants-en-deplacement-dans-les-hautes-alpes-ce-vendredi",
+  "https://www.larochederame.fr/app/download/18666233696/ELD+janvier+%C3%A0+juin+2026.pdf?t=1785833366",
   "https://www.ledauphine.com/education/2021/09/07/college-les-giraudes-pas-de-greve-pour-l-arrivee-du-nouveau-principal",
+  "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
   "https://www.ledauphine.com/education/2026/02/06/les-eleves-de-6-sup-e-sup-c-du-college-des-giraudes-participent-au-parlement-des-enfants",
   "https://www.ledauphine.com/education/2026/04/01/le-personnel-du-college-des-giraudes-mobilise",
   "https://www.ledauphine.com/societe/2025/11/28/au-college-les-giraudes-on-danse-contre-le-harcelement-scolaire",
   "https://www.ledauphine.com/societe/2026/06/06/les-kayakistes-sacres-vice-champions-de-france-unss",
+  "https://www.letudiant.fr/classements/classement-des-meilleurs-colleges/departement-hautes-alpes.html",
   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-les-giraudes-05.html",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/hautes-alpes/college-les-giraudes",
   "https://www.site.ac-aix-marseille.fr/clg-giraudes/",
   "https://www.site.ac-aix-marseille.fr/clg-giraudes/spip"
  ],
- "etablissement": "Collège Les Giraudes (L'Argentière-la-Bessée)"
+ "etablissement": "Collège Les Giraudes (L'Argentière-la-Bessée)",
+ "referents_cites": "Carole ROBERT"
 }

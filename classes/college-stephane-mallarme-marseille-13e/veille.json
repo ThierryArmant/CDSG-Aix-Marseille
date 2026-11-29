@@ -2,6 +2,19 @@
  "fiche": "college-stephane-mallarme-marseille-13e",
  "elements": [
   {
+   "type": "article",
+   "date": "2026-11-28",
+   "titre": "Ça donne envie de travailler dans l'armée",
+   "extrait": "Des collégiens marseillais lauréats des Prix Armées zone Sud.",
+   "resume": "L’article du 28 novembre 2026 décrit la victoire de la classe du collège Stéphane Mallarmé au Prix Armées zone Sud et les projets réalisés par les élèves.",
+   "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+   "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
+   "site": "laprovence.com",
+   "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-11-29"
+  },
+  {
    "type": "distinction",
    "date": "2026",
    "titre": "Trophée de l’AFDET 2026",
@@ -113,6 +126,28 @@
    "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
    "site": "laprovence.com",
    "trouve_le": "2026-11-22"
+  },
+  {
+   "type": "projet",
+   "date": "2025-06-03",
+   "titre": "Jeu de plateau zones Sud",
+   "extrait": "On a créé un jeu de plateau pour connaître les zones Sud.",
+   "resume": "Les élèves du collège Stéphane Mallarmé ont conçu un jeu de plateau pédagogique sur la géopolitique des zones Sud, présenté lors de la remise du Prix Armées zone Sud.",
+   "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+   "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
+   "site": "laprovence.com",
+   "trouve_le": "2026-11-29"
+  },
+  {
+   "type": "projet",
+   "date": "2025-06-03",
+   "titre": "Diaporama prévention incendies",
+   "extrait": "On a fait un diaporama pour expliquer comment éviter les incendies à Marseille.",
+   "resume": "Les collégiens du collège Mallarmé ont réalisé un diaporama de prévention des incendies, évoquant l’incendie de Luminy en 2016, présenté lors du même prix.",
+   "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+   "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
+   "site": "laprovence.com",
+   "trouve_le": "2026-11-29"
   },
   {
    "type": "distinction",

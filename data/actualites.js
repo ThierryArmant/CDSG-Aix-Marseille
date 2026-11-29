@@ -1,6 +1,18 @@
 // Dernières nouvelles du réseau — généré par recherche/recherche_web.py
 window.CDSG_ACTUS = [
  {
+  "date": "2026-11-28",
+  "type": "article",
+  "titre": "Ça donne envie de travailler dans l'armée",
+  "resume": "L’article du 28 novembre 2026 décrit la victoire de la classe du collège Stéphane Mallarmé au Prix Armées zone Sud et les projets réalisés par les élèves.",
+  "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+  "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
+  "site": "laprovence.com",
+  "fiche": "college-stephane-mallarme-marseille-13e",
+  "etab": "Collège Stéphane Mallarmé",
+  "ville": "Marseille 13e"
+ },
+ {
   "date": "2026-11-24",
   "type": "ceremonie",
   "titre": "Activité autour du 11 novembre et de Remembrance Day",
@@ -269,18 +281,6 @@ window.CDSG_ACTUS = [
   "type": "projet",
   "titre": "Programme mensuel de sensibilisation",
   "resume": "Le projet de classe de défense prévoit d’informer chaque mois une trentaine d’élèves de terminale pendant un après‑midi.",
-  "source": "https://www.ledauphine.com/education/2026/11/09/ca-leur-ouvre-l-esprit-la-classe-de-defense-permet-de-decouvrir-les-coulisses-de-l-armee",
-  "image": "https://cdn-s-www.ledauphine.com/images/17D757F7-D2DF-4872-ACA3-65679C825285/FB1200/photo-1794248475.jpg",
-  "site": "ledauphine.com",
-  "fiche": "lycee-saint-joseph-gap",
-  "etab": "Lycée Saint-Joseph",
-  "ville": "Gap"
- },
- {
-  "date": "2026-11-09",
-  "type": "article",
-  "titre": "« Ça leur ouvre l’esprit » : la classe de défense permet de découvrir les coulisses de l’armée",
-  "resume": "Article du Dauphiné Libéré du 9 novembre 2026 présentant la mise en place de la classe de défense au lycée Saint‑Joseph de Gap.",
   "source": "https://www.ledauphine.com/education/2026/11/09/ca-leur-ouvre-l-esprit-la-classe-de-defense-permet-de-decouvrir-les-coulisses-de-l-armee",
   "image": "https://cdn-s-www.ledauphine.com/images/17D757F7-D2DF-4872-ACA3-65679C825285/FB1200/photo-1794248475.jpg",
   "site": "ledauphine.com",

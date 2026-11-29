@@ -99,7 +99,20 @@
    "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
    "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
    "site": "laprovence.com",
-   "trouve_le": "2026-11-22"
+   "trouve_le": "2026-11-22",
+   "variantes_fusionnees": [
+    {
+     "type": "ceremonie",
+     "date": "2025-06-03",
+     "titre": "Remise des prix Armées zone Sud",
+     "extrait": "Ce mardi 3 juin a eu lieu la remise des prix Armées zone Sud de l'académie d'Aix-Marseille au fort Ganteaume de Marseille.",
+     "resume": "La cérémonie de remise des Prix Armées zone Sud s’est déroulée le 3 juin 2025 au fort Ganteaume, où la classe du Grande Bastide a été honorée.",
+     "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+     "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
+     "site": "laprovence.com",
+     "trouve_le": "2026-11-29"
+    }
+   ]
   },
   {
    "type": "partenaire",
