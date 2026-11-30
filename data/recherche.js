@@ -174,9 +174,9 @@ window.CDSG_WEB = {
   }
  },
  "mfr-de-lambesc-lycee-lambesc": {
-  "date": "13/11/2026",
-  "resume": "L’activité la plus récente du MFR de Lambesc est la participation, le 27 mai 2025, d’un projet inter‑académique de classes défense avec 58 élèves. Ce projet a été organisé à l’occasion du cinquantième anniversaire de l’Union‑IHEDN, incluant une cérémonie d’hommage et une visite du musée",
-  "nb": 36,
+  "date": "30/11/2026",
+  "resume": "Le 25 juin 2025, la classe Défense de la MFR de Lambesc a organisé une cérémonie de remise des attestations « Esprit de Défense », en présence de Mme Sicard et M. Bruguier. Elle poursuit son partenariat avec l’École de l’air et de l’espace, la Gendarmerie des Bouches‑du‑Rhône, le 25ᵉ Régiment du Génie de l’Air,",
+  "nb": 38,
   "derniere_activite": "2025-06-25",
   "derniers": {
    "sortie": {
@@ -556,9 +556,9 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée Frédéric‑Mistral"
  },
  "mfr-de-lambesc-4e-lambesc": {
-  "date": "12/11/2026",
+  "date": "30/11/2026",
   "resume": "En 2025, la classe défense du MFR de Lambesc a participé au projet inter‑académ",
-  "nb": 58,
+  "nb": 59,
   "derniere_activite": "2026",
   "derniers": {
    "distinction": {
@@ -817,7 +817,7 @@ window.CDSG_WEB = {
   ]
  },
  "mfr-de-lambesc-3e-lambesc": {
-  "date": "12/11/2026",
+  "date": "30/11/2026",
   "resume": "Le 27 mai 2025, la classe défense de la MFR de Lambesc a réalisé un projet inter‑académique avec deux établissements partenaires pour le cinquantième de l’Union‑IHEDN, incluant une visite du musée de la Résistance guidée par",
   "nb": 29,
   "derniere_activite": "2026-11-09",
@@ -1524,9 +1524,9 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée des métiers Sévigné a signé en mai 2026 une convention avec le 4e Régiment de chasseurs, qui devient son unité marraine. Elle avait déjà présenté en mars 2024"
  },
  "college-saint-joseph-prive-chateaurenard": {
-  "date": "12/11/2026",
+  "date": "30/11/2026",
   "resume": "Le 7 mai 2024, les élèves de quatrième de la classe défense du collège Saint‑Joseph se sont rendus à Saint‑Andiol pour visiter le musée de Jean Moulin et découvrir le morse. En juin 2023, le collège a signé une convention avec la Gendarmerie de Châteaurenard, qui en est désormais l’unité marraine de la classe défense. Aucun prix ou distinction n’a été mentionné dans les informations disponibles.",
-  "nb": 38,
+  "nb": 39,
   "derniere_activite": "2023-2024",
   "derniers": {
    "distinction": {
@@ -1952,8 +1952,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-andre-malraux-fos-sur-mer": {
-  "date": "12/11/2026",
-  "nb": 26,
+  "date": "30/11/2026",
+  "nb": 29,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/09/01/le-maire-mario-martinet-accompagne-du-nouveau-directeur-1788275448_d1577949e69a6e5577949e69ae9577v_.jpg",
    "source": "https://www.laprovence.com/article/societe/15607604868163/bonne-rentree-ma-puce-a-fos-sur-mer-lheure-des-retrouvailles-avec-lecole-a-sonne",

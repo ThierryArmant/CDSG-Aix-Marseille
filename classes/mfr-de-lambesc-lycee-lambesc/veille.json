@@ -408,6 +408,28 @@
    "page": "Maison familiale rurale Garachon",
    "site": "onisep.fr",
    "trouve_le": "2026-11-13"
+  },
+  {
+   "type": "sortie",
+   "date": null,
+   "titre": "Garachon",
+   "extrait": "Garachon. La 3e Défense. Défense ont vécu une expérience exceptionnelle à la MFR de Lambesc.",
+   "resume": "La classe de 3e Défense de la MFR de Lambesc a réalisé une expérience exceptionnelle à Lambesc, présentée sous le titre « Garachon ».",
+   "source": "https://www.facebook.com/100063999970020/photos/d41d8cd9/1446265377516781/",
+   "page": "Garachon",
+   "site": "facebook.com (extrait public)",
+   "trouve_le": "2026-11-30"
+  },
+  {
+   "type": "article",
+   "date": null,
+   "titre": "Intégrer une classe de défense à la MFR",
+   "extrait": "Intégrer une classe de défense à la MFR … Les classes de défense de la MFR de Lambesc, ce sont des formations qui conjuguent citoyenneté,",
+   "resume": "Le post annonce l’intégration d’une classe de défense à la MFR de Lambesc et décrit ces formations comme alliant citoyenneté, alternance, ouverture et engagement.",
+   "source": "https://www.instagram.com/p/DMI0D1yOlXZ/",
+   "page": "𝗜𝗻𝘁𝗲́𝗴𝗿𝗲𝗿 𝘂𝗻𝗲 𝗰𝗹𝗮𝘀𝘀𝗲 𝗱𝗲 𝗱𝗲́𝗳𝗲𝗻𝘀𝗲 𝗮̀ 𝗹𝗮 𝗠𝗙𝗥 ...",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-11-30"
   }
  ],
  "recherches": [
@@ -425,6 +447,11 @@
    "date": "2026-11-13",
    "pages": 25,
    "nouveaux": 21
+  },
+  {
+   "date": "2026-11-30",
+   "pages": 11,
+   "nouveaux": 2
   }
  ],
  "exclus": [],
@@ -440,15 +467,21 @@
   "https://mesinfos.fr/13410-lambesc/le-futur-lycee-de-lambesc-est-il-remis-en-question-180017.html",
   "https://mesinfos.fr/provence-alpes-cote-d-azur/dossier-special-education-les-ecoles-de-salon-sur-le-point-detre-desengorgees-171347.html",
   "https://ville-data.com/college-lycee/Lambesc-13-13050",
+  "https://ville-data.com/lycee/Lambesc-13-13050",
   "https://www.ac-aix-marseille.fr/la-classe-defense-du-college-roumanille-participe-au-rallye-citoyen-esprit-defense-126459",
   "https://www.ac-aix-marseille.fr/les-eleves-du-college-guehenno-de-lambesc-participent-au-concours-d-eloquence-mots-en-scene-124472",
   "https://www.apprentissage-sud.fr/cfa/mfr-cfa-garachon",
+  "https://www.apprentissage-sud.fr/cfa/mfr-cfa-garachon/",
   "https://www.apprentus.fr/cours-particuliers/lambesc/soutien-scolaire/maths/sciences-mathematiques-physique-chimie-svt",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/21963/134146/file/Rendu%20final%20publication%20adap%20janvier%202017.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/25787/154836/file/AT-ADAP-2015-2016.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
+  "https://www.facebook.com/100063999970020/photos/d41d8cd9/1446265377516781/",
   "https://www.facebook.com/100063999970020/posts/-%F0%9D%97%9F%F0%9D%97%AE-%F0%9D%9F%AF%F0%9D%97%B2-%F0%9D%97%97%F0%9D%97%B2%CC%81%F0%9D%97%B3%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%AE%F0%9D%98%82-%F0%9D%97%B0%C5%93%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%B1%F0%9D%98%82%F0%9D%97%BB-%F0%9D%97%B2%F0%9D%98%85%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%B6%F0%9D%97%B0%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%97%B5%F0%9D%97%B2%CC%81%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%B2%F0%9D%98%82%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B2-%F0%9D%97%AE%CC%80-%F0%9D%97%B9%F0%9D%97%AE-%F0%9D%97%A0%F0%9D%97%99%F0%9D%97%A5mardi-les-%C3%A9l%C3%A8ves-/1446265787516740",
   "https://www.facebook.com/100063999970020/videos/aujourdhui-les-%C3%A9l%C3%A8ves-de-la-troisi%C3%A8me-d%C3%A9fense-de-la-mfr-de-lambesc-ont-re%C3%A7u-des-/701454245285506",
   "https://www.facebook.com/gendarmeriedesbouchesdurhone/posts/visite-de-la-classe-d%C3%A9fense-de-la-mfr-lambescdans-le-cadre-de-la-convention-entr/1065577795610623",
+  "https://www.facebook.com/groups/1689496834597405/posts/4440431089503952/",
   "https://www.facebook.com/groups/196855621657420/posts/1405079287501708",
   "https://www.garachon.com",
   "https://www.garachon.com/",
@@ -458,7 +491,11 @@
   "https://www.garachon.com/_files/ugd/475ebd_6ea4903ae7154b04b73ee1c5d8dd6d23.pdf",
   "https://www.garachon.com/_files/ugd/475ebd_df7bf246849a4612bfd039399e67ca0a.pdf",
   "https://www.garachon.com/citoyen",
+  "https://www.google.com/goto?url=CAESaAHEIkXX5idX4ALPmAQ3L83jGuoWiKHHxDu5tOTtemJkuk_p-HHtmmaCdzp4bG2Fgq0mzaOKIbZRJlmCJiUKpcK5TcqA7wOMmZIcu5kysFvVqpKClqe4X-Y7Xmd9lemBsr53AWQIX_O0&gsessionid=SjAa1FUh-AelVgD-f7N7zRLBQD95X4gG-JdLvO6SXgZDrOOFeie_AQ",
+  "https://www.google.com/goto?url=CAESeQHEIkXXq1f8gdlJpHkKHTL5aumlhNkYuDmx0AoRDC6Pwtpitz9tGm3M0Q8LqdycMWSQ-0rC2XYS1XswnTeEbpVT_7KVSNHr0V3fU2Ka_7LPGZlrVHpg7w0ynCBsJspTJgJIioMcS4bODM_bpyY6Y05IIhPhC1abcVg&gsessionid=VNdv6j13RhWcocM1yoR5zblTOROAttT4lDhvEiYuVFePhTr-Wtgphg",
+  "https://www.google.com/goto?url=CAESkQEBxCJF1xhkIt3tpPVwg_dth-yDC92N9D9JnYrCyxfjOIqo2YRBto1RgLzfb2EY4MyaTYpGMEYhQAcAsZrSOh1b42-xZkBU4clzRxdNc98o5daKcOWi03C76Ni-y_XuAjeQva-DmZ9xN9-paYC8DmVbBsvI-GYTOafyV6kZFZkvgNejqOH6zJIqEDGpHhPSa2mt&gsessionid=SjAa1FUh-AelVgD-f7N7zRLBQD95X4gG-JdLvO6SXgZDrOOFeie_AQ",
   "https://www.instagram.com/p/DMI0D1yOlXZ",
+  "https://www.instagram.com/p/DMI0D1yOlXZ/",
   "https://www.lambesc.fr",
   "https://www.lambesc.fr/devoir-de-memoire-commemoration-du-11-novembre-3/",
   "https://www.laprovence.com/article/contenu-sponsorise/6492799/1-milliard-pour-les-lycees-de-la-region-sud.html",
@@ -479,6 +516,7 @@
   "https://www.tiktok.com/@mfrgarachon/video/7659743644311637280",
   "https://www.trombi.com/Ecoles/Lambesc/Lycee/MFR-domaine-de-Garachon-S-3IHT-S",
   "https://www.union-ihedn.org/wp-content/uploads/2026/01/Presentation-Prix-Louis-QUINIO-2025.pdf",
+  "https://www.voscours.fr/cours-particuliers/lambesc",
   "https://www.voscours.fr/pour-lycee/la-roque-d-antheron/"
  ],
  "etablissement": "MFR de Lambesc (lycée) (Lambesc)",
