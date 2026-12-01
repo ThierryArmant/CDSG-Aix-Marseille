@@ -953,7 +953,7 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du collège Jean Zay a publié son projet éducatif destiné aux élèves de 4e et 3e le 2 juillet 2026. Le 16 juin 2026, les élèves de 4e ont remporté le premier prix du concours vidéo international « Buzzons contre le sexisme » (catégorie jeunesse 10‑14 ans). L’unité marraine de la classe est le 1er Régiment Étranger d’Aubagne, avec une convention de partenariat réactualisée en décembre 2025."
  },
  "college-pont-de-vivaux-marseille-10e": {
-  "date": "13/11/2026",
+  "date": "01/12/2026",
   "nb": 6,
   "photo": null,
   "derniere_activite": "2026-01-27",
@@ -983,7 +983,8 @@ window.CDSG_WEB = {
    "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400",
    "https://fr.linkedin.com/posts/3e-division_classedefense-terrejeunesse-activity-7290772003563720705-YI8k",
    "https://www.youtube.com/watch?v=nUTZkFX1UTU"
-  ]
+  ],
+  "resume": "La classe défense du collège Pont‑de"
  },
  "lycee-thiers-marseille": {
   "date": "16/11/2026",
@@ -1156,8 +1157,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-stephane-mallarme-marseille-13e": {
-  "date": "29/11/2026",
-  "nb": 20,
+  "date": "01/12/2026",
+  "nb": 22,
   "photo": {
    "url": "https://www.lamarseillaise.fr/binrepository/480x640/1c240/480d250/none/150910102/UORI/img_542-8540850_20250604071612.jpg",
    "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
@@ -1252,6 +1253,16 @@ window.CDSG_WEB = {
     "sources": [
      "https://www.anmonm.org/news/remise-certificat-de-merite-468",
      "https://bouches-du-rhone.anmonm.org/news/remise-certificat-de-merite-468"
+    ]
+   },
+   {
+    "date": null,
+    "titre": "Prix armées zone Sud – prix spécial du jury",
+    "resume": "Le collège Stéphane Mallarmé à Marseille a reçu le prix spécial du jury du concours Prix armées zone Sud, aux côtés du collège La Providence de Montpellier.",
+    "source": "https://www.facebook.com/ArmeesZoneSud/posts/prix-arm%C3%A9es-zone-sud-les-minots-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-%C3%A0-lhonneur-le-g%C3%A9n%C3%A9r/1141939894646723",
+    "verifie": "officielle",
+    "sources": [
+     "https://www.facebook.com/ArmeesZoneSud/posts/prix-arm%C3%A9es-zone-sud-les-minots-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-%C3%A0-lhonneur-le-g%C3%A9n%C3%A9r/1141939894646723"
     ]
    }
   ],
@@ -1663,7 +1674,7 @@ window.CDSG_WEB = {
   "resume": "Le 11 novembre 2026, les élèves de la classe défense ont participé à la commémoration à Sainte‑Anne et ont été félicités par la maire d Mallemort, Hélène Gente. En 2014, Anaïs Pauwlak, élève de la classe, a été"
  },
  "college-clair-soleil-marseille-14e": {
-  "date": "14/11/2026",
+  "date": "01/12/2026",
   "nb": 2,
   "photo": null,
   "derniere_activite": "2025-05-15",
@@ -1685,7 +1696,7 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400"
   ],
-  "resume": "Le 15 mai 2025, la promotion 2024/2025 de la Classe Défense du collège Stéphane Mallarmé a été invitée par Valérie Boyer au Sénat. Depuis 2018, la classe est parrainée par les Marins Pompiers de Marseille, aucun prix ou distinction n’étant mentionné dans les éléments de veille."
+  "resume": "La promotion 2024/2025 de la Classe Défense du collège Stéphane Mallarmé a été invitée le 15 mai 2025 par Valérie Boyer au Sénat. Depuis 2018, la classe est parrainée par les Marins Pompiers de Marseille. Aucun prix ou distinction n’est mentionné dans les éléments fournis."
  },
  "lycee-d-ormesson-chateaurenard": {
   "date": "23/11/2026",
@@ -2926,8 +2937,8 @@ window.CDSG_WEB = {
   "sources": []
  },
  "college-caroline-aigle-lancon-de-provence": {
-  "date": "13/11/2026",
-  "resume": "Le collège Caroline Aigle",
+  "date": "01/12/2026",
+  "resume": "Le collège Caroline Aigle de Lançon‑de‑Provence a organisé sa première classe",
   "nb": 7,
   "derniere_activite": "2024-09",
   "derniers": {
@@ -3569,8 +3580,8 @@ window.CDSG_WEB = {
   "resume": "En octobre 2026, la classe défense du Collège Lucie‑Aubrac a signé (ou renouvelé) une convention de partenariat avec son unité marraine, la BA 115 « Capitaine"
  },
  "college-georges-brassens-marignane": {
-  "date": "13/11/2026",
-  "resume": "Le 15 octobre 2026, la classe Défense du collège Georges Brassens a organisé la cérémonie de remise du Diplôme National du Brevet et du Certificat de Formation Générale à ses élèves. Elle intervient régulièrement dans des manifestations citoyennes – cérémonie du 8 mai 2025, dépôt de gerbe au Jardin des St",
+  "date": "01/12/2026",
+  "resume": "La classe Défense du collège Georges‑Brassens a participé à la cérémonie de remise du Diplôme National du Brevet et du Certificat de Formation Générale le 15 octobre 2026. Elle s’inscrit dans le parcours « Cadets de la sécurité civile »",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/05/12/classe-defense-1747042461_9b17c0ea80286d127c0ea80285627cv_.jpg",
    "source": "https://www.laprovence.com/article/region/1838066081972715/a-marignane-les-collegiens-de-la-classe-defense-tissent-le-lien-entre-memoire-citoyennete-et-armee",
