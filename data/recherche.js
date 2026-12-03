@@ -2043,7 +2043,7 @@ window.CDSG_WEB = {
   ]
  },
  "college-jules-massenet-marseille-14e": {
-  "date": "14/11/2026",
+  "date": "03/12/2026",
   "nb": 5,
   "photo": {
    "url": "https://www.quelcollege.fr/college/college-massenet-marseille-14e-arrondissement/opengraph-image?8e44622dea19aafd",
@@ -2340,7 +2340,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée Philippe de Girard a remporté la première place de la catégorie bac pro du challenge « Passe Ton Hack d’Abord 2026 », l’équipe « Girard » étant primée le 16 mars 2026 au campus cyber"
  },
  "lycee-saint-exupery-marseille-15e": {
-  "date": "14/11/2026",
+  "date": "03/12/2026",
   "nb": 6,
   "photo": null,
   "derniere_activite": "2025-05-15",
@@ -2371,7 +2371,7 @@ window.CDSG_WEB = {
    "https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=24460&typeBac=0&originePc=0",
    "https://www.facebook.com/activeradio52/posts/sengager-se-d%C3%A9passer-et-apprendre-le-lyc%C3%A9e-saint-exup%C3%A9ry-aux-couleurs-de-la-d%C3%A9fe/1472348774902035"
   ],
-  "resume": "Le 15 mai 2025, la promotion 202"
+  "resume": "Le 15 mai 2025, la promotion 2024‑2025 de la classe défense du lycée Saint‑Exupéry a été invitée par Valérie Boyer à une visite du Sénat. La classe bénéficie depuis 2018 du parrainage des Marins Pompiers de Marseille, est marraine du 4e Régiment de chasseurs de Gap et a signé (et renouvelé) une convention de partenariat en novembre 2023 et octobre 2024. Un article récent souligne son rôle de lien entre les élèves de Saint‑Dizier et les forces armées."
  },
  "lycee-professionnel-la-floride-marseille": {
   "date": "25/11/2026",
@@ -2817,8 +2817,8 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du Collège Joseph Roumanille a réalisé, le 9 novembre 2026, une immersion auprès de son unité marraine, encadrée par Gaëlle Raffaelli. Le collège propose depuis 2023 une option « Défense », officialisée par la convention signée en mars 2023 pour l’atelier défense. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
  },
  "lycee-des-metiers-de-l-estaque-marseille-16e": {
-  "date": "14/11/2026",
-  "nb": 7,
+  "date": "03/12/2026",
+  "nb": 8,
   "photo": {
    "url": "https://annuaire-education.fr/partage.png",
    "source": "https://annuaire-education.fr/etablissement/marseille/lycee-professionnel-et-technologique-regional-lestaque/0130058T.html",
@@ -2826,6 +2826,12 @@ window.CDSG_WEB = {
   },
   "derniere_activite": "2025-11-16",
   "derniers": {
+   "sortie": {
+    "date": null,
+    "titre": "Rencontres avec les militaires",
+    "resume": "Les élèves du Lycée des métiers de l'Estaque rencontrent des militaires du 503e Régiment du train lors de visites d'unités et de témoignages en classe.",
+    "source": "https://www.facebook.com/503RT/posts/une-jeunesse-engag%C3%A9e-aux-c%C3%B4t%C3%A9s-des-arm%C3%A9es-et-du-503rt-se-souvenir-transmettre-et/1581442394017855"
+   },
    "ceremonie": {
     "date": null,
     "titre": "Commémoration du 11 novembre",
@@ -2852,9 +2858,10 @@ window.CDSG_WEB = {
    "https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=25048&typeBac=0&originePc=0",
    "https://annuaire-education.fr/etablissement/marseille/lycee-professionnel-et-technologique-regional-lestaque/0130058T.html",
    "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_10988338/fr/ia-dans-la-classe",
-   "https://fr.linkedin.com/posts/alexis-di-segna-892561178_classedefense-11novembre-activity-7395759923151863808-rWFN"
+   "https://fr.linkedin.com/posts/alexis-di-segna-892561178_classedefense-11novembre-activity-7395759923151863808-rWFN",
+   "https://www.facebook.com/503RT/posts/une-jeunesse-engag%C3%A9e-aux-c%C3%B4t%C3%A9s-des-arm%C3%A9es-et-du-503rt-se-souvenir-transmettre-et/1581442394017855"
   ],
-  "resume": "La classe Défense du lycée des Métiers de l’Estaque a été mise en avant le 16 novembre 2025 par Imène Koulla sur LinkedIn, qui a présenté les projets réalisés dans le cadre de l’atelier défense. Le lycée a renouvelé en septembre 2023 une convention avec l’unité marraine 503ᵉ Régiment du train (Nîmes), garantissant le partenariat pour cet atelier. Les classes défense ont également été mentionnées dans le post d’Alexis di Segna lors de la commémoration du 11 novembre."
+  "resume": "La classe Défense du lycée des Métiers de l’Estaque a été mise en avant le 16 novembre 2025 par Imene Koulla sur LinkedIn, qui a présenté les projets réalisés. Depuis septembre 2023, elle collabore officiellement avec le 503e Rég"
  },
  "college-charles-de-gaulle-apt": {
   "date": "19/11/2026",
@@ -3168,7 +3175,7 @@ window.CDSG_WEB = {
   "resume": "Activité la plus récente : le 11 mars 2022, les collégiens du collège Simone‑Veil de La Bâtie‑Neuve ont organisé une collecte de dons en faveur de l’Ukraine, mobilisant chaque classe. Aucun prix, distinction ou partenariat n’est mentionné dans les éléments de veille. Aucun autre fait marquant n’est répertorié."
  },
  "college-grande-bastide-marseille-9e": {
-  "date": "29/11/2026",
+  "date": "03/12/2026",
   "nb": 15,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
@@ -3328,14 +3335,14 @@ window.CDSG_WEB = {
   "resume": "Le 30 août 2026, le collège Saint‑Louis d’Orange a ouvert une classe défense en partenariat avec la Délégation militaire départementale. Cette initiative s’appuie également sur une convention annuelle avec l’Union départementale des sapeurs‑pompiers du Vaucluse pour la formation aux gestes qui sauvent. Aucun prix ou distinction n’a été signalé à ce jour."
  },
  "college-jean-jaures-peyrolles-en-provence": {
-  "date": "15/11/2026",
-  "nb": 7,
+  "date": "03/12/2026",
+  "nb": 10,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/04/29/olivier-fregeac-maire-de-peyrolles-et-president-du-grand-site-concors-sainte-victoire-maire-280125sd-1777465867_7165d289d07865565d289d0782965dv_.jpg",
    "source": "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-jean-jaures-13.html",
    "manuel": false
   },
-  "derniere_activite": "2023-06",
+  "derniere_activite": "2026-11-11",
   "derniers": {
    "distinction": {
     "date": "2023-06",
@@ -3348,6 +3355,12 @@ window.CDSG_WEB = {
     "titre": "Sortie de la 3° Défense à Toulon",
     "resume": "La classe 3° Défense du collège a effectué une sortie à Toulon, en lien avec l’unité marraine FREMM Provence.",
     "source": "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Sortie-de-la-3o-Defense-a-Toulon.html"
+   },
+   "ceremonie": {
+    "date": "2026-11-11",
+    "titre": "Cérémonie du 11 novembre, Citoyenneté et Devoir de Mémoire",
+    "resume": "Le 11 novembre 2026, les élèves de la classe Défense du collège Jean Jaurès ont pris part à la cérémonie commémorative du devoir de mémoire organisée par la commune de Peyrolles‑en‑Provence.",
+    "source": "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-du-11-novembre-Citoyennete-et-Devoir-de-Memoire.html"
    },
    "convention": {
     "date": "2022-09-09",
@@ -3375,12 +3388,15 @@ window.CDSG_WEB = {
    }
   ],
   "sources": [
+   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-du-11-novembre-Citoyennete-et-Devoir-de-Memoire.html",
    "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/-Labels-concours-et-distinctions-.html",
    "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Sortie-de-la-3o-Defense-a-Toulon.html",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-jean-jaures-13.html",
-   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/"
+   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/",
+   "https://www.facebook.com/jmzulesi/posts/-un-beau-moment-d%C3%A9changes-avec-les-%C3%A9l%C3%A8ves-de-l%C3%A9cole-david-pierre-bonelli-%C3%A0-salon/637253148209657",
+   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-Republicaine-de-remise-des-diplomes-du-DNB-et-du-CFG-session-2025.html"
   ],
-  "resume": "En juin 2023, la classe Défense du collège Jean Jaurès a reçu le 2ᵉ prix d’honneur des Armées Zone Sud. Intégrée aux EPI de 3ᵉ, elle a signé"
+  "resume": "Le 11 novembre 2026, les élèves de la classe Défense du collège Jean Jaurès ont participé à la cérémonie commémorative du devoir de mémoire organisée par la commune de Peyrolles‑en‑Provence. En juin 2023, la classe a reçu le 2ᵉ prix d’honneur des Armées Zone Sud. Depuis le 9 septembre 2022, l"
  },
  "college-les-garcins-briancon": {
   "date": "21/11/2026",

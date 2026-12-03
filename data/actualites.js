@@ -135,6 +135,18 @@ window.CDSG_ACTUS = [
  {
   "date": "2026-11-11",
   "type": "ceremonie",
+  "titre": "Cérémonie du 11 novembre, Citoyenneté et Devoir de Mémoire",
+  "resume": "Le 11 novembre 2026, les élèves de la classe Défense du collège Jean Jaurès ont pris part à la cérémonie commémorative du devoir de mémoire organisée par la commune de Peyrolles‑en‑Provence.",
+  "source": "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-du-11-novembre-Citoyennete-et-Devoir-de-Memoire.html",
+  "image": null,
+  "site": "site.ac-aix-marseille.fr",
+  "fiche": "college-jean-jaures-peyrolles-en-provence",
+  "etab": "Collège Jean Jaurès",
+  "ville": "Peyrolles-en-Provence"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "ceremonie",
   "titre": "Cérémonie du 11 novembre",
   "resume": "Le 11 novembre 2026, plus de 50 élèves de 4e et 3e CDSG du collège Jean‑Giono ont assisté à la cérémonie au monument aux Morts du cimetière Saint‑Clément à Orange, en présence de civils, militaires et associations d’anciens combattants.",
   "source": "https://www.laprovence.com/article/societe/1080358257656814/11-novembre-les-eleves-du-college-jean-giono-dorange-rendent-hommage-aux-poilus",
@@ -269,18 +281,6 @@ window.CDSG_ACTUS = [
   "type": "sortie",
   "titre": "Visites de régiment et de base navale prévues",
   "resume": "La classe de défense prévoit des sorties telles que des visites de régiment, de base navale et des échanges avec des militaires.",
-  "source": "https://www.ledauphine.com/education/2026/11/09/ca-leur-ouvre-l-esprit-la-classe-de-defense-permet-de-decouvrir-les-coulisses-de-l-armee",
-  "image": "https://cdn-s-www.ledauphine.com/images/17D757F7-D2DF-4872-ACA3-65679C825285/FB1200/photo-1794248475.jpg",
-  "site": "ledauphine.com",
-  "fiche": "lycee-saint-joseph-gap",
-  "etab": "Lycée Saint-Joseph",
-  "ville": "Gap"
- },
- {
-  "date": "2026-11-09",
-  "type": "projet",
-  "titre": "Programme mensuel de sensibilisation",
-  "resume": "Le projet de classe de défense prévoit d’informer chaque mois une trentaine d’élèves de terminale pendant un après‑midi.",
   "source": "https://www.ledauphine.com/education/2026/11/09/ca-leur-ouvre-l-esprit-la-classe-de-defense-permet-de-decouvrir-les-coulisses-de-l-armee",
   "image": "https://cdn-s-www.ledauphine.com/images/17D757F7-D2DF-4872-ACA3-65679C825285/FB1200/photo-1794248475.jpg",
   "site": "ledauphine.com",

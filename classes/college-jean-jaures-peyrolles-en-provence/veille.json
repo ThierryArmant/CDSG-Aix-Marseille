@@ -2,6 +2,17 @@
  "fiche": "college-jean-jaures-peyrolles-en-provence",
  "elements": [
   {
+   "type": "ceremonie",
+   "date": "2026-11-11",
+   "titre": "Cérémonie du 11 novembre, Citoyenneté et Devoir de Mémoire",
+   "extrait": "Les élèves de la classe Défense et ceux du CMJ ont également participé à la cérémonie commémorative organisée par la commune de Peyrolles en Provence.",
+   "resume": "Le 11 novembre 2026, les élèves de la classe Défense du collège Jean Jaurès ont pris part à la cérémonie commémorative du devoir de mémoire organisée par la commune de Peyrolles‑en‑Provence.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-du-11-novembre-Citoyennete-et-Devoir-de-Memoire.html",
+   "page": "Cérémonie du 11 novembre, Citoyenneté et Devoir de Mémoire - Collège Olivier FrégeacAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher l",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-03"
+  },
+  {
    "type": "distinction",
    "date": "2023-06",
    "titre": "2ème prix d'honneur des Armées Zone Sud",
@@ -83,6 +94,28 @@
    "page": "Sortie de la 3° Défense à Toulon - Collège Olivier FrégeacAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer l",
    "site": "site.ac-aix-marseille.fr",
    "trouve_le": "2026-11-15"
+  },
+  {
+   "type": "article",
+   "date": null,
+   "titre": "Un beau moment d'échanges avec les élèves de l'école",
+   "extrait": "La classe Défense du collège de Peyrolles ... Mille mercis aux collégiens et aux enseignants du collège",
+   "resume": "Un échange a eu lieu entre la classe Défense du Collège Jean Jaurès (Peyrolles‑en‑Provence) et les élèves de l'école David Pierre Bonelli, souligné par des remerciements aux collégiens et aux enseignants.",
+   "source": "https://www.facebook.com/jmzulesi/posts/-un-beau-moment-d%C3%A9changes-avec-les-%C3%A9l%C3%A8ves-de-l%C3%A9cole-david-pierre-bonelli-%C3%A0-salon/637253148209657",
+   "page": "🏫 Un beau moment d'échanges avec les élèves de l'école ...",
+   "site": "facebook.com (extrait public)",
+   "trouve_le": "2026-12-03"
+  },
+  {
+   "type": "autre",
+   "date": null,
+   "titre": "Classe 3° Défense",
+   "extrait": "Classe 3° Défense Dispositif Persévérance Scolaire",
+   "resume": "La page du collège Jean Jaurès mentionne la classe de 3e Défense dans la liste des projets éducatifs, sans préciser de date ni de professeur référent.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-Republicaine-de-remise-des-diplomes-du-DNB-et-du-CFG-session-2025.html",
+   "page": "Cérémonie Républicaine de remise des diplômes du DNB et du (…) - Collège Olivier FrégeacAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAffich",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-03"
   }
  ],
  "recherches": [
@@ -100,6 +133,11 @@
    "date": "2026-11-15",
    "pages": 26,
    "nouveaux": 4
+  },
+  {
+   "date": "2026-12-03",
+   "pages": 9,
+   "nouveaux": 3
   }
  ],
  "exclus": [],
@@ -108,6 +146,7 @@
   "http://www.defense.gouv.fr/sga/au-service-nation-du-public/jeunesse/vous-avez-entre-13-18-ans/classes-defense",
   "https://acam.cristal-provence.fr/concours-internationaux/",
   "https://bahncabdrolcomptopc.firebaseapp.com/2917197129.pdf",
+  "https://deepe.mairie-aixenprovence.fr/deepe/spip.php?page=spipdf&spipdf=spipdf_article&id_article=731&nom_fichier=article_731",
   "https://edencinemalaciotat.com/off/lumexplore-junior-un-pari-sur-lavenir/",
   "https://lespetitsdebrouillardspaca.org/wp-content/uploads/2022/04/Les-Petits-Debrouillards-Rapport-dactivite-2020.pdf",
   "https://mimix13mimix.wordpress.com/2015/01/18/contact-liens/",
@@ -118,9 +157,13 @@
   "https://www.clg-jaures-peyrolles.ac-aix-marseille.fr/spip/",
   "https://www.defense.gouv.fr/gendarmerie",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
+  "https://www.facebook.com/100086214540960/posts/976355198581623",
   "https://www.facebook.com/MartineVassalOfficiel/posts/aujourdhui-le-coll%C3%A8ge-de-peyrolles-en-provence-porte-d%C3%A9sormais-le-nom-dolivier-f/1634573331371714",
+  "https://www.facebook.com/MartineVassalOfficiel/videos/aujourdhui-le-coll%C3%A8ge-de-peyrolles-en-provence-porte-d%C3%A9sormais-le-nom-dolivier-f/2378791589320008",
   "https://www.facebook.com/departement13/videos/%EF%B8%8F-voselusontvot%C3%A9sous-limpulsion-de-martine-vassal-et-de-vos-%C3%A9lus-4-rapports-phar/1728822811826277",
+  "https://www.facebook.com/ecolejeanjaures/posts/inscriptions-ouvertes-vous-%C3%AAtes-en-qu%C3%AAte-dun-%C3%A9tablissement-%C3%A0-programmes-fran%C3%A7ais/710016696326525",
   "https://www.facebook.com/groups/359816797922779/posts/2172102900027484",
+  "https://www.facebook.com/jmzulesi/posts/-un-beau-moment-d%C3%A9changes-avec-les-%C3%A9l%C3%A8ves-de-l%C3%A9cole-david-pierre-bonelli-%C3%A0-salon/637253148209657",
   "https://www.facebook.com/laprovence/posts/%C3%A0-peyrolles-en-provence-le-coll%C3%A8ge-jean-jaur%C3%A8s-a-officiellement-%C3%A9t%C3%A9-rebaptis%C3%A9-lo/1563322935838865",
   "https://www.facebook.com/laprovence/posts/un-coll%C3%A8ge-de-peyrolles-en-provence-devrait-%C3%AAtre-renomm%C3%A9-par-le-conseil-d%C3%A9partem/1409473107890516",
   "https://www.facebook.com/p/Parents-Unis-Jean-Jaur%C3%A8s-100086214540960",
@@ -130,6 +173,7 @@
   "https://www.ladepeche.fr/article/2015/11/09/2213682-enfants-ecoles-laden-centre-chanteront-marseillaise-11-11.html",
   "https://www.ladepeche.fr/article/2015/11/13/2215922-a-jean-jaures-des-eleves-tres-concentres-sur-l-armistice.html",
   "https://www.laprovence.com/actu/en-direct/5759946/unss-2400-participants-au-cross-departemental-a-marignane.html",
+  "https://www.laprovence.com/article/edition-aix-pays-daix/302265/et-voici-les-experts-peyrolles.html",
   "https://www.laprovence.com/article/edition-aubagne-la-ciotat/1412290/a-jaures-et-lumiere-lexperience-freinet-a-4-ans.html",
   "https://www.laprovence.com/article/edition-aubagne-la-ciotat/29660/le-nouveau-college-jaures-sinstalle-en-douceur.html",
   "https://www.laprovence.com/article/politique/9820599445225814/un-college-olivier-fregeac-du-nom-de-lancien-maire-disparu-bientot-inaugure-a-peyrolles",
@@ -152,6 +196,8 @@
   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip",
   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/-Annee-2022-2023-.html",
   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/-Labels-concours-et-distinctions-.html",
+  "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-Republicaine-de-remise-des-diplomes-du-DNB-et-du-CFG-session-2025.html",
+  "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-du-11-novembre-Citoyennete-et-Devoir-de-Memoire.html",
   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Representation-du-JJCC-a-Jouques-dans-le-cadre-du-Telethon-2022.html",
   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Resultats-et-photos-du-championnat-d-Academie-UNSS-d-Aviron.html",
   "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Sortie-de-la-3o-Defense-a-Toulon.html"

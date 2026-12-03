@@ -78,6 +78,17 @@
    "page": "Connaissez vous les Classes défense? | Alexis di SEGNA",
    "site": "fr.linkedin.com (extrait public)",
    "trouve_le": "2026-11-14"
+  },
+  {
+   "type": "sortie",
+   "date": null,
+   "titre": "Rencontres avec les militaires",
+   "extrait": "Elles permettent aux élèves de rencontrer et d'échanger avec des militaires lors de visites d'unités, ou de témoignages en classe",
+   "resume": "Les élèves du Lycée des métiers de l'Estaque rencontrent des militaires du 503e Régiment du train lors de visites d'unités et de témoignages en classe.",
+   "source": "https://www.facebook.com/503RT/posts/une-jeunesse-engag%C3%A9e-aux-c%C3%B4t%C3%A9s-des-arm%C3%A9es-et-du-503rt-se-souvenir-transmettre-et/1581442394017855",
+   "page": "Une jeunesse engagée aux côtés des armées et du #503RT 🇫🇷 Se souvenir, transmettre et ...",
+   "site": "facebook.com (extrait public)",
+   "trouve_le": "2026-12-03"
   }
  ],
  "recherches": [
@@ -95,6 +106,11 @@
    "date": "2026-11-14",
    "pages": 33,
    "nouveaux": 4
+  },
+  {
+   "date": "2026-12-03",
+   "pages": 8,
+   "nouveaux": 1
   }
  ],
  "exclus": [],
@@ -103,6 +119,7 @@
   "http://www.pedagogie.ac-aix-marseille.fr/upload/docs/application/pdf/2025-03/doc_parkings_alternatifs-2.pdf",
   "https://0130058t.index-education.net/pronote",
   "https://annuaire-education.fr/etablissement/marseille/lycee-professionnel-et-technologique-regional-lestaque/0130058T.html",
+  "https://diplomeo.com/etablissement-lycee_professionnel_et_technologique_regional_l_estaque-19024",
   "https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=25048&typeBac=0&originePc=0",
   "https://fr.linkedin.com/company/lyc%C3%A9e-des-m%C3%A9tiers-l-estaque",
   "https://fr.linkedin.com/posts/alexis-di-segna-892561178_classedefense-11novembre-activity-7395759923151863808-rWFN",
@@ -112,12 +129,16 @@
   "https://galilee.ac/orientation/etablissements/lycee-professionnel-estaque-l-marseille-16e-arrondissement-13-marseille",
   "https://galilee.ac/orientation/formations/fcil-preparation-aux-concours-de-la-securite-publique-et-civile-lycee-professionnel-estaque-l-marseille-16e-arrondissement-13-marseille",
   "https://linkedin.com/in/victoria-dejean-a95748330",
+  "https://tavily.com/knowledge/company/3PDF4xJvbLUw",
+  "https://tavily.com/knowledge/company/wzCj7P0Fx2Tw",
   "https://www.arabnews.fr/france/manifestations-dans-toute-la-france-contre-la-reforme-du-lycee-professionnel-302966",
   "https://www.bouches-du-rhone.gouv.fr/Publications/Publications-environnementales/Installations-Classees-pour-la-Protection-de-l-Environnement-ICPE/Installations-Classees-soumises-a-declaration/Marseille",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/21963/134146/file/Rendu%20final%20publication%20adap%20janvier%202017.pdf",
   "https://www.bouches-du-rhone.gouv.fr/content/download/21964/134150/file/attestation",
   "https://www.bouches-du-rhone.gouv.fr/contenu/telechargement/33389/192222/file/LYCEE%20PROFESSIONNEL%20DE%20L'ESTAQUE%20D%2020190920.pdf",
   "https://www.bouches-du-rhone.gouv.fr/contenu/telechargement/59171/419843/file/1-RAPPORT%20EP%20COMMISSAIRE%20ENQUETEUR.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
+  "https://www.facebook.com/503RT/posts/une-jeunesse-engag%C3%A9e-aux-c%C3%B4t%C3%A9s-des-arm%C3%A9es-et-du-503rt-se-souvenir-transmettre-et/1581442394017855",
   "https://www.facebook.com/61560269640603/posts/la-semaine-derni%C3%A8re-la-police-municipale-a-accueilli-une-quinzaine-d%C3%A9l%C3%A8ves-en-te/122212106060342321",
   "https://www.facebook.com/61569542277944/posts/visite-de-l%C3%A9cole-gustave-%C3%A0-marseille-la-rel%C3%A8ve-des-%C3%A9lectriciens-et-des-plombiers/122153235362651409",
   "https://www.facebook.com/ConservatoireMPA/posts/et-si-les-%C3%A9l%C3%A8ves-d%C3%A9couvraient-les-coulisses-dun-concert-pierre-est%C3%A9ban-rivero-in/1449445520722912",
@@ -130,6 +151,7 @@
   "https://www.laprovence.com/article/edition-marseille/3425935/matinee-portes-ouvertes-au-lycee-professionnel.html",
   "https://www.laprovence.com/article/edition-marseille/4205046/les-lycees-zep-veulent-le-rester.html",
   "https://www.laprovence.com/article/edition-marseille/6666647/pour-les-maths-le-compte-ny-est-pas.html",
+  "https://www.laprovence.com/article/politique/5915415/samia-ghali-resistera-t-elle-a-la-dispersion-de-la-gauche.html",
   "https://www.laprovence.com/article/region/7243947686883315/marseille-le-ras-le-bol-des-profs-de-lycee",
   "https://www.laprovence.com/bouches-du-rhone/orgon-13067",
   "https://www.ledauphine.com/archives/2018/12-11",
@@ -156,6 +178,7 @@
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_11248634/fr/concours-scolaires",
   "https://www.site.ac-aix-marseille.fr/lyc-estaque/",
   "https://www.site.ac-aix-marseille.fr/lyc-estaque/spip",
+  "https://www.site.ac-aix-marseille.fr/lyc-estaque/spip/-Evenements-.html",
   "https://www.site.ac-aix-marseille.fr/lyc-estaque/spip/La-1MS-au-centre-de-la-commemoration-du-11-Novembre.html",
   "https://www.youtube.com/watch?v=_cDvi54zbqU"
  ],
