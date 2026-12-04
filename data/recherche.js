@@ -871,8 +871,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-jean-zay-rousset": {
-  "date": "15/11/2026",
-  "nb": 25,
+  "date": "04/12/2026",
+  "nb": 28,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/06/16/des-quatriemes-motives-qui-ont-remporte-le-premier-du-concours-international-buzzons-contre-le-sexis-1781625979_b1758a093c2a6d5758a093c2ae9758v_.jpg",
    "source": "https://www.laprovence.com/article/region/1327539905566314/les-collegiens-de-rousset-distingues-pour-leur-projet-video-de-grande-lessive-pour-lutter-contre-le-sexisme",
@@ -943,12 +943,12 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.site.ac-aix-marseille.fr/clg-rousset/spip/",
    "https://www.site.ac-aix-marseille.fr/clg-rousset/spip/-La-classe-Defense-.html",
+   "https://www.site.ac-aix-marseille.fr/clg-rousset/spip/Presentation.html",
    "https://www.laprovence.com/article/region/1327539905566314/les-collegiens-de-rousset-distingues-pour-leur-projet-video-de-grande-lessive-pour-lutter-contre-le-sexisme",
    "https://ville-rousset13.fr/education-et-jeunesse/scolaire-periscolaire/etablissements-enseignement-secondaire/",
    "https://www.journaldesfemmes.fr/maman/ecole/college-jean-zay/college-0133451F",
    "https://ville-rousset13.fr/event/ceremonie-commemorative-de-larmistice-1918/",
-   "https://www.laprovence.com/actu/en-direct/5759946/unss-2400-participants-au-cross-departemental-a-marignane.html",
-   "https://www.laprovence.com/article/edition-vitrolles-marignane/3856685/des-collegiens-de-rousset-en-visite-a-airbus-helicopters.html"
+   "https://ville-rousset13.fr/event/ceremonie-commemorative-de-larmistice-du-11-novembre-1918-sur-la-place-paul-borde/"
   ],
   "resume": "La classe Défense du collège Jean Zay a publié son projet éducatif destiné aux élèves de 4e et 3e le 2 juillet 2026. Le 16 juin 2026, les élèves de 4e ont remporté le premier prix du concours vidéo international « Buzzons contre le sexisme » (catégorie jeunesse 10‑14 ans). L’unité marraine de la classe est le 1er Régiment Étranger d’Aubagne, avec une convention de partenariat réactualisée en décembre 2025."
  },
@@ -1040,7 +1040,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-francoise-dolto-saint-andiol": {
-  "date": "15/11/2026",
+  "date": "04/12/2026",
   "nb": 19,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/02/09/forum-des-metiers-saint-andiol-1739109902_f05878a478a76455878a478a729587v_.jpg",
@@ -1810,7 +1810,7 @@ window.CDSG_WEB = {
   "resume": "En novembre 2025, les élèves de 4ᵉ et 3ᵉ CDSG du collège Jean‑Giono ont participé à la cérémonie du 11‑novembre à Orange et ont mené un projet de mémoire avec le Souvenir français. La même année, ils ont reçu le prix national Louis Quinio décerné par l’IHEDN, première distinction de ce type pour l’établissement (précédemment, le drapeau de la 2ᵉ DB du général Le"
  },
  "college-lou-garlaban-aubagne": {
-  "date": "15/11/2026",
+  "date": "04/12/2026",
   "nb": 30,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/A904B81F-A76A-4E1D-A1EF-70FDA606E331/FB1200/photo-1791886745.jpg",
@@ -1867,7 +1867,7 @@ window.CDSG_WEB = {
    "https://www.site.ac-aix-marseille.fr/clg-garlaban/spip/Creation-d-une-classe-defense-au-college-Lou-Garlaban.html",
    "https://www.cgteduc-aixmarseille.org/lecole-de-la-guerre/"
   ],
-  "resume": "Le collège Lou Garlaban d’Aubagne a ouvert en octobre‑novembre 2024 sa 51ᵉ classe défense, en partenariat avec la Légion étrangère. Depuis, les élèves ont effectué une immersion de deux jours au 1ᵉʳ Régiment étranger, participé à des forums métiers sur les bases de Salon et Toulon et pris part aux cérémonies commémoratives du 8 mai, 14 juillet, 21 août et 11 novembre. La convention liant le dispositif de classe défense à la"
+  "resume": "La classe défense du"
  },
  "college-marcel-pagnol-pertuis": {
   "date": "18/11/2026",
@@ -2090,8 +2090,8 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-pierre-mendes-france-vitrolles": {
-  "date": "15/11/2026",
-  "nb": 7,
+  "date": "04/12/2026",
+  "nb": 9,
   "photo": {
    "url": "https://feminisonslaeronautique.fr/wp-content/uploads/2022/05/Prix-Special-BD23-La-conquˆte-de-Luna-College-jean-Giono-dOrange-copie.jpg",
    "source": "https://feminisonslaeronautique.fr/portfolio/prix-special-college-jean-giono-dorange-avec-airbus-helicopters-et-le-lycee-professionnel-lycee-pierre-mendes-france-de-vitrolles/",
@@ -2104,6 +2104,18 @@ window.CDSG_WEB = {
     "titre": "Prix spécial - Lycée Pierre Mendès France",
     "resume": "Le lycée professionnel Pierre Mendès France de Vitrolles a reçu le prix spécial le 24 mai 2022, en partenariat avec Airbus Helicopters et le Collège Jean Giono d’Orange.",
     "source": "https://feminisonslaeronautique.fr/portfolio/prix-special-college-jean-giono-dorange-avec-airbus-helicopters-et-le-lycee-professionnel-lycee-pierre-mendes-france-de-vitrolles/"
+   },
+   "sortie": {
+    "date": null,
+    "titre": "Interventions avec des CM2",
+    "resume": "Le même jour, l’intervenant se rend à Vitrolles pour réaliser deux interventions auprès de classes de CM2.",
+    "source": "https://www.instagram.com/p/DfhQYBvjn55"
+   },
+   "ceremonie": {
+    "date": null,
+    "titre": "Cérémonie de la Saint-Michel",
+    "resume": "Le mercredi 14 octobre, les classes de troisième et de seconde Défense du lycée Pierre Mendès France ont participé à la cérémonie de la Saint‑Michel à Vitrolles.",
+    "source": "https://www.instagram.com/p/DfhQYBvjn55"
    },
    "convention": {
     "date": "2024-12",
@@ -2128,7 +2140,8 @@ window.CDSG_WEB = {
    "https://www.upsti.fr/etablissements/etablissement/295/",
    "https://www.youtube.com/watch?v=9FuNeBpxNM0",
    "https://view.genially.com/6079aca0095f400d4bcb7b2f",
-   "https://feminisonslaeronautique.fr/portfolio/prix-special-college-jean-giono-dorange-avec-airbus-helicopters-et-le-lycee-professionnel-lycee-pierre-mendes-france-de-vitrolles/"
+   "https://feminisonslaeronautique.fr/portfolio/prix-special-college-jean-giono-dorange-avec-airbus-helicopters-et-le-lycee-professionnel-lycee-pierre-mendes-france-de-vitrolles/",
+   "https://www.instagram.com/p/DfhQYBvjn55"
   ],
   "resume": "En décembre 2024, le lycée Pierre Mendès France a signé (ou renouvelé) une convention pour sa classe défense avec"
  },
@@ -2407,13 +2420,35 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-jean-claude-izzo-marseille-13e": {
-  "date": "16/11/2026",
-  "nb": 0,
+  "date": "04/12/2026",
+  "nb": 3,
   "photo": null,
-  "derniere_activite": null,
-  "derniers": {},
+  "derniere_activite": "2018",
+  "derniers": {
+   "ceremonie": {
+    "date": null,
+    "titre": "Cérémonie du 11 novembre",
+    "resume": "Chaque année, le collège organise une cérémonie le 11 novembre en hommage aux morts pour la France, mobilisant toute la communauté scolaire.",
+    "source": "https://www.instagram.com/p/DfsRzmulH8V"
+   },
+   "article": {
+    "date": null,
+    "titre": "Post Instagram UDI",
+    "resume": "Une publication Instagram du collège rappelle la cérémonie du 11 novembre et le travail de la classe défense sur la mémoire des soldats.",
+    "source": "https://www.instagram.com/p/DfsRzmulH8V"
+   },
+   "projet": {
+    "date": "2018",
+    "titre": "Classe défense – mémoire des soldats de Mazargues",
+    "resume": "En 2018, les élèves de la classe défense ont étudié et présenté la vie des soldats de Mazargues morts pendant la Première Guerre mondiale.",
+    "source": "https://www.instagram.com/p/DfsRzmulH8V"
+   }
+  },
   "distinctions": [],
-  "sources": []
+  "sources": [
+   "https://www.instagram.com/p/DfsRzmulH8V"
+  ],
+  "resume": "En 2018, les élèves de la classe défense du collège Jean‑Claude Izzo ont réalisé le projet « Mémoire des soldats de Mazargues », présentant la vie des soldats morts pendant la Première Guerre mondiale. Chaque 11 novembre, la classe participe à la cérémonie commémorative organisée par le collège, comme rappelé dans une publication Instagram du lycée. Aucun prix ni partenariat n’est mentionné dans les éléments de veille."
  },
  "college-andre-malraux-mazan": {
   "date": "19/11/2026",

@@ -1,6 +1,40 @@
 {
  "fiche": "college-jean-claude-izzo-marseille-13e",
- "elements": [],
+ "elements": [
+  {
+   "type": "projet",
+   "date": "2018",
+   "titre": "Classe défense – mémoire des soldats de Mazargues",
+   "extrait": "Dans notre collège, les élèves de la classe défense retracent la vie des soldats de Mazargues tombés pendant la Grande Guerre",
+   "resume": "En 2018, les élèves de la classe défense ont étudié et présenté la vie des soldats de Mazargues morts pendant la Première Guerre mondiale.",
+   "source": "https://www.instagram.com/p/DfsRzmulH8V",
+   "page": "UDI on Instagram: \"𝗟𝗲 𝟭𝟭 𝗻𝗼𝘃𝗲𝗺𝗯𝗿𝗲 𝗮̀ 𝗹'𝗲́𝗰𝗼𝗹𝗲 : 𝘁𝗿𝗮𝗻𝘀𝗺𝗲𝘁𝘁𝗿𝗲 𝗹𝗮 𝗺𝗲́𝗺𝗼𝗶𝗿𝗲 𝗽𝗼𝘂𝗿 𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿𝗲 𝗹'𝗮𝘃𝗲𝗻𝗶𝗿 Texte de @fredericguel…\"",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-12-04"
+  },
+  {
+   "type": "ceremonie",
+   "date": null,
+   "titre": "Cérémonie du 11 novembre",
+   "extrait": "Le 11 novembre à l'école : transmettre la mémoire pour construire l'avenir",
+   "resume": "Chaque année, le collège organise une cérémonie le 11 novembre en hommage aux morts pour la France, mobilisant toute la communauté scolaire.",
+   "source": "https://www.instagram.com/p/DfsRzmulH8V",
+   "page": "UDI on Instagram: \"𝗟𝗲 𝟭𝟭 𝗻𝗼𝘃𝗲𝗺𝗯𝗿𝗲 𝗮̀ 𝗹'𝗲́𝗰𝗼𝗹𝗲 : 𝘁𝗿𝗮𝗻𝘀𝗺𝗲𝘁𝘁𝗿𝗲 𝗹𝗮 𝗺𝗲́𝗺𝗼𝗶𝗿𝗲 𝗽𝗼𝘂𝗿 𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿𝗲 𝗹'𝗮𝘃𝗲𝗻𝗶𝗿 Texte de @fredericguel…\"",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-12-04"
+  },
+  {
+   "type": "article",
+   "date": null,
+   "titre": "Post Instagram UDI",
+   "extrait": "Le 11 novembre à l'école : transmettre la mémoire pour construire l'avenir Texte de @fredericguel…",
+   "resume": "Une publication Instagram du collège rappelle la cérémonie du 11 novembre et le travail de la classe défense sur la mémoire des soldats.",
+   "source": "https://www.instagram.com/p/DfsRzmulH8V",
+   "page": "UDI on Instagram: \"𝗟𝗲 𝟭𝟭 𝗻𝗼𝘃𝗲𝗺𝗯𝗿𝗲 𝗮̀ 𝗹'𝗲́𝗰𝗼𝗹𝗲 : 𝘁𝗿𝗮𝗻𝘀𝗺𝗲𝘁𝘁𝗿𝗲 𝗹𝗮 𝗺𝗲́𝗺𝗼𝗶𝗿𝗲 𝗽𝗼𝘂𝗿 𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗶𝗿𝗲 𝗹'𝗮𝘃𝗲𝗻𝗶𝗿 Texte de @fredericguel…\"",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-12-04"
+  }
+ ],
  "recherches": [
   {
    "date": "2026-11-11",
@@ -16,6 +50,11 @@
    "date": "2026-11-16",
    "pages": 26,
    "nouveaux": 0
+  },
+  {
+   "date": "2026-12-04",
+   "pages": 25,
+   "nouveaux": 3
   }
  ],
  "exclus": [],
@@ -25,23 +64,35 @@
   "https://annuaire-education.fr/etablissement/marseille/college-jean-claude-izzo/0133788X.html",
   "https://federation.ffvl.fr/ecole-envol-au-college-izzo-de-marseille",
   "https://fr.wikipedia.org/wiki/Jean-Claude_Izzo",
+  "https://parti-udi.fr/actualites/le-11-novembre-a-l-ecole-transmettre-la-memoire-pour-construire-l-avenir",
   "https://www.anmonm.org/news/remise-certificat-de-merite-468",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/17742/110191/file/dossier%20de%20presse%20gestes%20qui%20sauvent.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/17905/111142/file/Programme.pdf",
   "https://www.bouches-du-rhone.gouv.fr/content/download/25467/153019/file/recueil-13-2017-282-recueil-des-actes-administratifs%20du%2008%20d%C3%A9cembre%202017.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/25842/155248/file/03_Bilan-R%C3%A9gul-GL-VDM_2017.pdf",
   "https://www.bullesdemarseille.fr/6emes-rencontres-inter-etablissements/",
   "https://www.bullesdemarseille.fr/college-izzo-travaux-deleves-pour-bulles-2021/",
   "https://www.bullesdemarseille.fr/les-affiches-du-college-izzo/",
   "https://www.bullesdemarseille.fr/quiz-de-la-selection-bulles-2019-moi-et-lautre/",
   "https://www.bullesdemarseille.fr/visite-de-b-carbonnel-au-college-izzo/",
   "https://www.centrale-mediterranee.fr/fr/transformations-responsables/le-labo-societal/le-tutorat-education-prioritaire-echanges-phoceens",
+  "https://www.cgteduc-aixmarseille.org/lecole-de-la-guerre",
   "https://www.clg-izzo.ac-aix-marseille.fr/spip",
   "https://www.colsbleus.defense.gouv.fr/fr/marseille",
   "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
   "https://www.europaeditions.co.uk/author/6/jean-claude-izzo",
+  "https://www.facebook.com/EcoleNationaleMagistrature/posts/dans-le-cadre-des-actions-citoyennes-dans-lesquelles-simplique-chaque-ann%C3%A9e-lenm/1293894516115149",
   "https://www.facebook.com/MartineVassalOfficiel/videos/au-coll%C3%A8ge-jean-claude-izzo-une-visite-autour-de-trois-priorit%C3%A9s-apprendre-prot%C3%A9/28021055084203955",
   "https://www.facebook.com/departement13/posts/-faire-de-la-r%C3%A9ussite-des-coll%C3%A9giens-une-priorit%C3%A9-coll%C3%A8ge-jeanclaudeizzo-%C3%A0-marse/1530203455812717",
   "https://www.facebook.com/departement13?locale=gl_ES",
+  "https://www.facebook.com/groups/1650707931943988/posts/3125559817792118",
+  "https://www.facebook.com/nouvellespublications/posts/la-justice-engendre-les-plus-belles-promesses-pr%C3%AAter-serment-de-ne-plus-r%C3%A9cidive/1848579223940504",
+  "https://www.facebook.com/udi/posts/dans-cet-article-fr%C3%A9d%C3%A9ric-guelle-r%C3%A9f%C3%A9rent-udi-marseille-et-professeur-dhistoire-/1478001567840605",
+  "https://www.gendarmerie.interieur.gouv.fr/reserves/jeunesse-engagement-et-citoyennete/classe-de-defense-et-de-securite-gendarmerie",
+  "https://www.instagram.com/p/DfsRzmulH8V",
   "https://www.instagram.com/reel/DG3CQvihjsC",
+  "https://www.instagram.com/reel/DKKLHTmMREo",
   "https://www.lamarseillaise.fr/societe/lutter-contre-la-delinquance-au-college-rosa-parks-GDLM023603",
   "https://www.laprovence.com/article/actualites/1646820/video-loperation-de-deminage-sest-bien-deroulee-a-marseille.html",
   "https://www.laprovence.com/article/actualites/3182035/la-nouvelle-carte-de-leducation-prioritaire.html",
@@ -55,6 +106,7 @@
   "https://www.laprovence.com/article/societe/45723751308973/vous-naimez-pas-les-legumes-a-marseille-martine-vassal-passe-a-table-au-college-izzo",
   "https://www.laprovence.com/article/sports/1056804742918515/futsal-le-lycee-jean-vilar-villeneuve-qualifie-pour-la-finale-interacademique",
   "https://www.ledauphine.com/archives/2020/06-02",
+  "https://www.ledauphine.com/archives/2023/29-11",
   "https://www.ledauphine.com/archives/2024/04-10",
   "https://www.ledauphine.com/archives/2025/06-10",
   "https://www.ledauphine.com/archives/2025/23-01",
@@ -67,10 +119,21 @@
   "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/litterature/jean-claude-izzo",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/college-jean-claude-izzo",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/college-jean-claude-izzo/classes-de-college",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/aide.html",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11243286/fr/les-classes-defense-de-l-academie-d-aix-marseille",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/index.html",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_10444225/fr/ent-1er-degre",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_10761841/fr/inversons-la-classe",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_10988338/fr/ia-dans-la-classe",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_11228482/fr/enseignant-du-1er-degre",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_11248634/fr/concours-scolaires",
   "https://www.siaes.com/mutations/mouvement_2017/intra_2017/doc/aix_marseille/ZEP.pdf",
   "https://www.site.ac-aix-marseille.fr/clg-izzo/",
+  "https://www.site.ac-aix-marseille.fr/clg-izzo/spip",
   "https://www.site.ac-aix-marseille.fr/clg-izzo/spip/Bienvenue.html",
-  "https://www.site.ac-aix-marseille.fr/clg-izzo/spip/Concours-inter-colleges-de-langue-arabe-une-belle-reussite-pour-nos-eleves-104.html"
+  "https://www.site.ac-aix-marseille.fr/clg-izzo/spip/Concours-inter-colleges-de-langue-arabe-une-belle-reussite-pour-nos-eleves-104.html",
+  "https://www.wereport-atelier.fr/mj13-radio-lemission-du-college-izzo"
  ],
  "etablissement": "Collège Jean-Claude Izzo (Marseille 13e)"
 }
