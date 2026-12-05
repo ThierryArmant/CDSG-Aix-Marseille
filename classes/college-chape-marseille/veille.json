@@ -139,6 +139,17 @@
    "page": "Plan du site Collège Aretha FranklinAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAffic",
    "site": "site.ac-aix-marseille.fr",
    "trouve_le": "2026-11-16"
+  },
+  {
+   "type": "ceremonie",
+   "date": null,
+   "titre": "Réunion des classes de défense",
+   "extrait": "novembre réunissant toutes les classes de défense de Seine-",
+   "resume": "En novembre, le collège Chape a réuni toutes les classes de défense de la zone Seine‑.",
+   "source": "https://www.instagram.com/reel/Dd1l4dCBjqZ",
+   "page": "Le collège Chape porte désormais le nom d'Aretha ...",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-12-05"
   }
  ],
  "recherches": [
@@ -156,12 +167,20 @@
    "date": "2026-11-16",
    "pages": 26,
    "nouveaux": 4
+  },
+  {
+   "date": "2026-12-05",
+   "pages": 19,
+   "nouveaux": 1
   }
  ],
  "exclus": [],
  "pages_lues": [
   "http://monhistgeo.fr/wp-content/uploads/2018/12/synth%C3%A8se-rayonnement-EMIAZDS-Sud-semaine-51_-2019.pdf",
   "http://www.terre.defense.gouv.fr/reserve-citoyenne/actualites/journal-classe-defense-mallarme-fraternite-engagement-au-service-defense",
+  "http://www.terre.defense.gouv.fr/reserve-citoyenne/actualites/marseille-classe-defense-mallarme-fait-vivre-lien-armee-nation",
+  "https://maison-des-blesses.defense.gouv.fr/es/jurisprudences?page=623",
+  "https://parti-udi.fr/actualites/le-11-novembre-a-l-ecole-transmettre-la-memoire-pour-construire-l-avenir",
   "https://www.anmonm.org/news/remise-certificat-de-merite-468",
   "https://www.bouches-du-rhone.gouv.fr/content/download/41996/238490/file/recueil-13-2021-150-recueil-des-actes-administratifs-special%20du%201er%20juin%202021.pdf",
   "https://www.cgteduc-aixmarseille.org/lecole-de-la-guerre",
@@ -173,12 +192,18 @@
   "https://www.facebook.com/MartineVassalOfficiel/videos/-le-coll%C3%A8ge-chape-porte-d%C3%A9sormais-le-nom-daretha-franklinune-nouvelle-d%C3%A9nominati/2576246016169564",
   "https://www.facebook.com/festivalohlesbeauxjours/videos/%C3%A9coutez-les-%C3%A9l%C3%A8ves-du-coll%C3%A8ge-chape-%C3%A0-marseille-pr%C3%A9senter-leur-nouvelle/341819257245274",
   "https://www.facebook.com/rjmarseille/videos/%C3%A0-marseille-le-coll%C3%A8ge-chape-porte-depuis-la-rentr%C3%A9e-le-nom-daretha-franklin-ce-/3397687613744884",
+  "https://www.facebook.com/rjmarseille/videos/%C3%A0-marseille-le-coll%C3%A8ge-chape-porte-depuis-la-rentr%C3%A9e-le-nom-daretha-franklin-ce/3397687613744884",
+  "https://www.facebook.com/udi/posts/dans-cet-article-fr%C3%A9d%C3%A9ric-guelle-r%C3%A9f%C3%A9rent-udi-marseille-et-professeur-dhistoire-/1478001567840605",
   "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400",
+  "https://www.facebook.com/villegarges/videos/la-marseille-par-la-classe-orchestre-du-coll%C3%A8ge-henri-matisse/267135934465371",
+  "https://www.instagram.com/reel/Dd1l4dCBjqZ",
   "https://www.instagram.com/reel/Dd4JY1wgq6Y",
+  "https://www.instagram.com/reel/DfpjY_5OlFS",
   "https://www.laprovence.com/article/edition-marseille/3361908/cajazz-pour-les-eleves-du-college-chape.html",
   "https://www.laprovence.com/article/edition-marseille/3858447/le-college-chape-avait-un-rencard-avec-coluche.html",
   "https://www.laprovence.com/article/edition-marseille/4056488/retraites-et-anciens-militaires-a-lhonneur.html",
   "https://www.laprovence.com/article/edition-marseille/4483727/lecologie-au-coeur-du-college-chape.html",
+  "https://www.laprovence.com/article/region/38182104376417/ceremonies-du-11-novembre-a-14-ans-ces-collegiens-de-marseille-apprennent-a-porter-le-drapeau-tricolore",
   "https://www.laprovence.com/article/region/55828111505443/experimentation-de-l-uniforme-le-projet-suspendu-au-college-chape-a-marseille",
   "https://www.laprovence.com/article/region/589319997047615/marseille-lever-de-bouclier-des-parents-contre-le-president-controverse-du-club-de-voile-de-la-pointe-rouge",
   "https://www.laprovence.com/article/region/95593788809801/marseille-les-eleves-du-college-chateau-forbin-11e-porteront-l-uniforme-a-la-rentree",
@@ -201,7 +226,15 @@
   "https://www.linkedin.com/feed/update/urn:li:activity:7340834377032974336",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/college-chape",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/college-chape/classes-de-college",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/aide.html",
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11243286/fr/les-classes-defense-de-l-academie-d-aix-marseille",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/index.html",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_10444225/fr/ent-1er-degre",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_10761841/fr/inversons-la-classe",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_10988338/fr/ia-dans-la-classe",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_11228482/fr/enseignant-du-1er-degre",
+  "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_11248634/fr/concours-scolaires",
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/spip/",
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/spip/aide.html",
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/spip/index.html",
@@ -218,7 +251,8 @@
   "https://www.site.ac-aix-marseille.fr/clg-chape/spip/Concours-de-l-AFD-Reinventer-le-monde.html",
   "https://www.site.ac-aix-marseille.fr/clg-chape/spip/On-a-encore-gagne-un-prix-Les-eco-delegue-es.html",
   "https://www.site.ac-aix-marseille.fr/clg-chape/spip/Superbe-vitrine-realisee-par-les-6eD-pour-le-PLJM.html",
-  "https://www.site.ac-aix-marseille.fr/clg-chape/spip/spip.php?page=plan&tri_arts=sansnum+titre"
+  "https://www.site.ac-aix-marseille.fr/clg-chape/spip/spip.php?page=plan&tri_arts=sansnum+titre",
+  "https://www.site.ac-aix-marseille.fr/clg-miramaris/spip/Ceremonie-commemorative-de-l-armistice-du-11-novembre.html"
  ],
  "etablissement": "Collège Chape (Marseille)",
  "referents_cites": "Mme Jabra",

@@ -175,6 +175,28 @@
    "page": "La direction du lycée Thiers fait voter en catimini la création ...",
    "site": "facebook.com (extrait public)",
    "trouve_le": "2026-11-11"
+  },
+  {
+   "type": "convention",
+   "date": null,
+   "titre": "Partenariat de trois ans avec la marine nationale",
+   "extrait": "partenariat de trois ans entre l'établissement et la marine nationale",
+   "resume": "Une classe de première du lycée Thiers inaugurera un partenariat de trois ans avec la marine nationale, dans le cadre d'une classe défense où les élèves recueilleront des témoignages militaires et les transformeront en théâtre.",
+   "source": "https://www.instagram.com/p/Daf9pqPF9oH",
+   "page": "À la rentrée prochaine, une classe de première du lycée Thiers (1er), à Marseille, sera choisie pour inaugurer un partenariat de trois ans entre l'établissement et la marine nationale. L'accord a été",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-12-05"
+  },
+  {
+   "type": "ceremonie",
+   "date": null,
+   "titre": "Cérémonie du 11 novembre",
+   "extrait": "Nos élèves sont en pleine préparation de la commémoration du 11 novembre : étude de lettres de poilus, découpage de soldats.",
+   "resume": "Les élèves du lycée Thiers préparent la commémoration du 11 novembre en étudiant des lettres de poilus et en découpant des soldats, dans le cadre d’une cérémonie avec les classes de CM1 et CM2.",
+   "source": "https://www.instagram.com/p/DfosUVIxVuH",
+   "page": "Cérémonie avec les classes de CM1 et CM2 accompagnées de ...",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-12-05"
   }
  ],
  "recherches": [
@@ -192,6 +214,11 @@
    "date": "2026-11-16",
    "pages": 34,
    "nouveaux": 1
+  },
+  {
+   "date": "2026-12-05",
+   "pages": 21,
+   "nouveaux": 2
   }
  ],
  "exclus": [],
@@ -204,6 +231,7 @@
   "https://adherent-snfolc13.fr/article.php?id=1267",
   "https://annuaire-education.fr/etablissement/marseille/college-thiers/0131931D.html",
   "https://annuaire-education.fr/etablissement/marseille/lycee-thiers/0130040Y.html",
+  "https://armee-hors-de-l-ecole.urgence-marseille.fr",
   "https://college-lycee.com/College-Thiers/Marseille-1er-Arrondissement-0131931D",
   "https://departement13.fr/espace-presse/deploiement-du-dispositif-portable-en-pause-un-nouvel-equipement-arrive-dans-trois",
   "https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=2546&typeBac=0&originePc=0",
@@ -227,11 +255,18 @@
   "https://www.ac-aix-marseille.fr/thiers-en-musique-a-la-prefecture-125611",
   "https://www.adherent-snfolc13.fr/article.php?id=1267",
   "https://www.cgteduc-aixmarseille.org/lecole-de-la-guerre",
+  "https://www.clg-thiers.ac-aix-marseille.fr/spip",
   "https://www.colsbleus.defense.gouv.fr/fr/marseille",
+  "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-6",
   "https://www.defense.gouv.fr/lycees-defense-0",
+  "https://www.defense.gouv.fr/sites/default/files/mission-liberation/Livret%20Provence%20-%20GIP%20Mission%20Libe%CC%81ration%20%C2%A9.pdf",
+  "https://www.facebook.com/ensemblescolairesaintetherese/posts/%EF%B8%8F-se-souvenir-pour-ne-jamais-oublier%C3%A0-loccasion-de-la-comm%C3%A9moration-de-larmistic/1517655770414244",
   "https://www.facebook.com/marsactu/posts/bref-la-direction-du-lyc%C3%A9e-thiers-fait-voter-en-catimini-la-cr%C3%A9ation-dune-classe/1471183788366936",
+  "https://www.instagram.com/p/Daf9pqPF9oH",
+  "https://www.instagram.com/p/DfosUVIxVuH",
   "https://www.lamarseillaise.fr/social/a-marseille-les-jeunes-font-front-face-a-la-pression-et-la-repression-AL20902651",
   "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
+  "https://www.lamontagne.fr/thiers-63300/actualites/thiers-des-collegiens-inities-au-port-du-drapeau-francais-lors-d-une-ceremonie-solennelle_15082464",
   "https://www.laprovence.com/article/edition-marseille/4574287/le-college-henri-wallon-inspire-nice-et-la-corse.html",
   "https://www.laprovence.com/article/edition-martigues-istres/4473526/les-torozelles-primes-et-en-mini-tournee.html",
   "https://www.laprovence.com/article/edition-vaucluse/3966643/le-gouverneur-militaire-recompense-la-classe-defense-du-college-paul-gauthier.html",
@@ -240,6 +275,9 @@
   "https://www.laprovence.com/article/region/36097468270323/a-marseille-la-communaute-educative-de-thiers-solidaire-de-gaza",
   "https://www.laprovence.com/article/region/66498367885198/evaluation-des-lycees-pourquoi-thiers-a-marseille-passe-t-il-de-la-1ere-a-la-140e-place-selon-les-classements",
   "https://www.laprovence.com/article/region/83800462244355/marseille-un-campement-de-mineurs-isoles-sinstalle-devant-le-college-thiers",
+  "https://www.laprovence.com/article/societe/2345768620318815/le-lycee-thiers-de-marseille-evacue-ce-mercredi-apres-l-effondrement-d-un-plafond-pendant-les-cours",
+  "https://www.laprovence.com/article/societe/5238641087568415/marseille-des-lycees-en-manque-de-mixite",
+  "https://www.laterreenthiers.org/france/commemorations-du-11-novembre-1918-le-lycee-thiers-au-rang-dhonneur",
   "https://www.ledauphine.com/archives/2026/29-01",
   "https://www.ledauphine.com/archives/2026/30-06",
   "https://www.ledauphine.com/education/2024/03/20/indicateurs-de-resultats-des-colleges-et-lycees-comment-les-interpreter",
@@ -267,7 +305,9 @@
   "https://www.revolutionpermanente.fr/Militarisme-au-lycee-Thiers-de-Marseille-la-direction-acte-l-ouverture-d-une-classe-defense",
   "https://www.site.ac-aix-marseille.fr/clg-thiers/",
   "https://www.site.ac-aix-marseille.fr/clg-thiers/spip/Beit-Project-Session-2023.html",
-  "https://www.site.ac-aix-marseille.fr/clg-thiers/spip/Prix-Tangente-des-Colleges.html"
+  "https://www.site.ac-aix-marseille.fr/clg-thiers/spip/Prix-Tangente-des-Colleges.html",
+  "https://www.site.ac-aix-marseille.fr/lyc-thiers/",
+  "https://www.site.ac-aix-marseille.fr/lyc-thiers/spip"
  ],
  "etablissement": "Lycée Thiers (Marseille)",
  "referents_cites": "Mme Leclerc, Mme Robert",

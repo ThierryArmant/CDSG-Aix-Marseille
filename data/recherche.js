@@ -987,14 +987,14 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Pont‑de"
  },
  "lycee-thiers-marseille": {
-  "date": "16/11/2026",
+  "date": "05/12/2026",
   "resume": "Le conseil d’administration du lycée Thiers a validé le 6 juillet 2026 la création d’une classe défense, officialisant un partenariat de trois ans avec la Marine nationale qui prévoit des sorties pédagogiques dans des installations navales. Cette décision a suscité des manifestations, dont",
   "photo": {
    "url": "https://marsactu.fr/wp-content/uploads/2026/07/photo-thiers.jpg",
    "source": "https://marsactu.fr/bref/la-direction-du-lycee-thiers-fait-voter-en-catimini-la-creation-dune-classe-defense/",
    "manuel": false
   },
-  "nb": 15,
+  "nb": 17,
   "derniere_activite": "2026-10-03",
   "derniers": {
    "sortie": {
@@ -1035,7 +1035,8 @@ window.CDSG_WEB = {
    "https://www.revolutionpermanente.fr/Militarisme-au-lycee-Thiers-de-Marseille-la-direction-acte-l-ouverture-d-une-classe-defense",
    "https://vis-ma-classe.fr/etablissement/13232-marseille/college-thiers-0131931d",
    "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-thiers-13.html",
-   "https://www.facebook.com/marsactu/posts/bref-la-direction-du-lyc%C3%A9e-thiers-fait-voter-en-catimini-la-cr%C3%A9ation-dune-classe/1471183788366936"
+   "https://www.facebook.com/marsactu/posts/bref-la-direction-du-lyc%C3%A9e-thiers-fait-voter-en-catimini-la-cr%C3%A9ation-dune-classe/1471183788366936",
+   "https://www.instagram.com/p/Daf9pqPF9oH"
   ],
   "distinctions": []
  },
@@ -1279,8 +1280,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Stéphane Mallarmé a reçu en 2025 le prix « Armées zone Sud » décerné par le général Laval, récompensant son projet. Elle"
  },
  "college-francois-raspail-carpentras": {
-  "date": "17/11/2026",
-  "nb": 49,
+  "date": "05/12/2026",
+  "nb": 52,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/05/12/classe-chad-carpentras-1778601707_6664a240230a6ba64a240230aee64av_.jpg",
    "source": "https://www.laprovence.com/article/culture-loisirs/56187058366594/les-apprentis-danseurs-de-la-chad-du-college-raspail-de-carpentras-qualifies-au-festival-national-de-danse",
@@ -1301,10 +1302,10 @@ window.CDSG_WEB = {
     "source": "https://www.laprovence.com/article/edition-vaucluse/4715786/cinq-ans-apres-les-anciens-de-la-classe-defense-reviennent-au-college-raspail.html"
    },
    "ceremonie": {
-    "date": "2016-06",
-    "titre": "Remise solennelle d'un diplôme",
-    "resume": "En juin 2016, la mairie de Carpentras a décerné solennellement un diplôme aux élèves de la classe défense, en présence des partenaires.",
-    "source": "https://www.laprovence.com/article/edition-grand-vaucluse/3867289/le-commissariat-etape-privilegiee-de-la-classe-defense.html"
+    "date": "2022-05-08",
+    "titre": "Cérémonie de commémoration du 8 mai 1945",
+    "resume": "Le 8 mai 2022, des représentants de la classe défense du Collège François Raspail ont participé à la cérémonie de commémoration du 8 mai 1945 organisée par la ville de Carpentras.",
+    "source": "https://www.carpentras.fr/actualites/2022/05-mai-2022/ceremonie-de-commemoration-du-8-mai-1945.html"
    },
    "convention": {
     "date": "2021-09-01",
@@ -1347,6 +1348,16 @@ window.CDSG_WEB = {
     ]
    },
    {
+    "date": "2013-06-17",
+    "titre": "Diplôme remis aux 27 élèves de la classe Défense",
+    "resume": "Le 17 juin 2013, vingt‑sept élèves de la classe Défense du collège François Raspail ont reçu un diplôme, marquant la reconnaissance de leurs actions.",
+    "source": "https://www.ledauphine.com/vaucluse/2013/06/17/vingt-sept-eleves-de-la-classe-defense-recoivent-un-diplome",
+    "verifie": "presse",
+    "sources": [
+     "https://www.ledauphine.com/vaucluse/2013/06/17/vingt-sept-eleves-de-la-classe-defense-recoivent-un-diplome"
+    ]
+   },
+   {
     "date": null,
     "titre": "Projet récompensé au Barroux",
     "resume": "Les élèves de 3e du Collège François Raspail ont reçu une distinction pour un projet de longue haleine lors d’une remise de prix au Barroux.",
@@ -1371,12 +1382,12 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.laprovence.com/article/culture-loisirs/56187058366594/les-apprentis-danseurs-de-la-chad-du-college-raspail-de-carpentras-qualifies-au-festival-national-de-danse",
    "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
+   "https://www.carpentras.fr/actualites/2022/05-mai-2022/ceremonie-de-commemoration-du-8-mai-1945.html",
    "https://www.laprovence.com/article/edition-carpentras-comtat/1976797/le-college-raspail-ouvre-la-premiere-classe-defense-du-vaucluse.html",
    "https://www.laprovence.com/article/edition-vaucluse/4715786/cinq-ans-apres-les-anciens-de-la-classe-defense-reviennent-au-college-raspail.html",
    "https://www.laprovence.com/article/edition-grand-vaucluse/3867289/le-commissariat-etape-privilegiee-de-la-classe-defense.html",
    "https://www.laprovence.com/article/edition-grand-vaucluse/3614759/au-college-raspail-la-classe-defense-est-reconduite.html",
-   "https://www.laprovence.com/article/edition-carpentras-comtat/3125897/les-jeunes-dans-le-cortege-pour-le-devoir-de-memoire.html",
-   "https://www.laprovence.com/article/edition-haut-vaucluse/3100943/les-collegiens-de-raspail-lies-aux-militaires-de-la-ba-115.html"
+   "https://www.laprovence.com/article/edition-carpentras-comtat/3125897/les-jeunes-dans-le-cortege-pour-le-devoir-de-memoire.html"
   ]
  },
  "lycee-pierre-gilles-de-gennes-digne-les-bains": {
@@ -2662,8 +2673,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-chape-marseille": {
-  "date": "16/11/2026",
-  "nb": 12,
+  "date": "05/12/2026",
+  "nb": 13,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-04/2015-04-15/20150415_1_5_1_1_0_obj8681876_1.jpg",
    "source": "https://www.laprovence.com/article/edition-marseille/3361908/cajazz-pour-les-eleves-du-college-chape.html",
@@ -2682,6 +2693,12 @@ window.CDSG_WEB = {
     "titre": "Rencontre avec la garde nationale",
     "resume": "Les élèves du collège Chape ont participé à une rencontre avec la garde nationale, sortie de découverte d’une unité de défense.",
     "source": "https://www.site.ac-aix-marseille.fr/clg-chape/spip/spip.php?page=plan&tri_arts=sansnum+titre"
+   },
+   "ceremonie": {
+    "date": null,
+    "titre": "Réunion des classes de défense",
+    "resume": "En novembre, le collège Chape a réuni toutes les classes de défense de la zone Seine‑.",
+    "source": "https://www.instagram.com/reel/Dd1l4dCBjqZ"
    },
    "convention": {
     "date": "2026-03",
@@ -3018,8 +3035,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-saint-charles-prive-arles": {
-  "date": "16/11/2026",
-  "nb": 6,
+  "date": "05/12/2026",
+  "nb": 7,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-04/2015-04-29/20150429_1_2_7_2_1_obj8794197_1.jpg",
    "source": "https://www.laprovence.com/article/edition-arles/3383692/le-lycee-saint-charles-trois-ans-dexigence-scolaire-et-humaine.html",
@@ -3052,7 +3069,8 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/edition-arles/3383692/le-lycee-saint-charles-trois-ans-dexigence-scolaire-et-humaine.html",
    "https://www.facebook.com/StCharlesArles/posts/%EF%B8%8F-nouveaut%C3%A9-%C3%A0-saint-charles-%EF%B8%8F%C3%A0-partir-de-la-rentr%C3%A9e-2026-2027-les-%C3%A9l%C3%A8ves-de-4%C3%A8me/1656796456455252",
    "https://www.laprovence.com/article/edition-arles/4649419/le-voyage-dans-le-temps-des-laureats.html",
-   "https://www.laprovence.com/article/edition-arles/4547667/les-eleves-arlesiens-primes-au-concours-de-la-resistance.html"
+   "https://www.laprovence.com/article/edition-arles/4547667/les-eleves-arlesiens-primes-au-concours-de-la-resistance.html",
+   "https://www.facebook.com/StCharlesArles/posts/nouveaut%C3%A9-%C3%A0-saint-charles-%C3%A0-partir-de-la-rentr%C3%A9e-2026-2027-les-%C3%A9l%C3%A8ves-de-4%C3%A8me-po/1656796456455252"
   ],
   "resume": "En juin 2026, le collège Saint‑Charles d’Arles a renouvelé et signé plusieurs conventions, dont une avec la Gendarmerie du groupement 13, pour mettre en place la Classe Défense. La même période a vu l’annonce, sur la page Facebook de l’établissement, du lancement d’un parcours Classe Défense destiné aux élèves de 4ᵉ"
  },
@@ -3488,8 +3506,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Les Garcins a repris les cours le 24 septembre 2026 avec une vingtaine d’élèves de troisième encadrés par les enseignants Bastien Bertolino et Karine Payen."
  },
  "college-frederic-mistral-rep-port-de-bouc": {
-  "date": "16/11/2026",
-  "nb": 5,
+  "date": "05/12/2026",
+  "nb": 8,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=7,trim.height=353,trim.width=642/media/hermes/2020-09/2020-09-02/20200902_1_2_6_1_1_obj23049449_1.jpg",
    "source": "https://www.laprovence.com/article/edition-martigues-istres/6095128/les-profs-de-mistral-presentent-leurs-projets-au-recteur.html",
@@ -3497,6 +3515,12 @@ window.CDSG_WEB = {
   },
   "derniere_activite": "2026-06",
   "derniers": {
+   "ceremonie": {
+    "date": "2020-10-06",
+    "titre": "Prise de fonctions de la classe de sécurité civile",
+    "resume": "Le 6 octobre 2020, la classe de cadettes et cadets de sécurité civile du collège Frédéric Mistral a officiellement pris ses fonctions.",
+    "source": "https://www.facebook.com/VilledePortdeBouc13110/posts/ca-y-est-la-classe-des-cadettes-et-des-cadets-de-s%C3%A9curit%C3%A9-civile-du-coll%C3%A8ge-fr%C3%A9d/4821714621187186"
+   },
    "convention": {
     "date": "2026-06",
     "titre": "Convention avec la Flottille 31F",
@@ -3513,10 +3537,13 @@ window.CDSG_WEB = {
   "distinctions": [],
   "sources": [
    "https://www.laprovence.com/article/edition-martigues-istres/6095128/les-profs-de-mistral-presentent-leurs-projets-au-recteur.html",
+   "https://www.laprovence.com/article/region/1470094220195314/la-classe-des-cadets-de-la-securite-civile-a-fait-sa-rentree-au-college-frederic-mistral-de-port-de-bouc",
+   "https://www.laprovence.com/article/edition-marseille/6290843/education-la-main-enfin-tendue.html",
    "https://www.lamarseillaise.fr/societe/education-prioritaire-l-etat-va-experimenter-sur-aix-marseille-KI6758972",
+   "https://www.facebook.com/VilledePortdeBouc13110/posts/ca-y-est-la-classe-des-cadettes-et-des-cadets-de-s%C3%A9curit%C3%A9-civile-du-coll%C3%A8ge-fr%C3%A9d/4821714621187186",
    "https://www.lamarseillaise.fr/societe/a-port-de-bouc-la-cite-educative-aide-une-politique-volontariste-EO11970026"
   ],
-  "resume": "En juin 2026, le collège Frédéric Mistral a signé une convention avec la Flottille 31F, qui devient l’unité marraine de la classe défense. Aucun prix ou distinction n’est mentionné, mais les partenaires de la classe sont la Flottille 31F et les sapeurs‑pompiers de Port‑de‑Bouc, qui assurent la formation en sécurité civile. La première promotion, constituée en mars 2021, comptait neuf filles et sept garçons, affichant ainsi une majorité féminine dès le lancement du dispositif."
+  "resume": "En juin 2026,"
  },
  "eboli-jas-de-bouffan-aix-en-provence": {
   "date": "25/11/2026",
