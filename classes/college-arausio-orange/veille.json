@@ -225,6 +225,17 @@
    "page": "Base aérienne 115 Orange",
    "site": "facebook.com (extrait public)",
    "trouve_le": "2026-11-11"
+  },
+  {
+   "type": "sortie",
+   "date": null,
+   "titre": "Visite de la police judiciaire d'Orange",
+   "extrait": "Des élèves de la classe de défense du collège Arausio ont visité la caserne de police judiciaire à Orange, découvrant les services et les bases.",
+   "resume": "Des élèves de la classe de défense du collège Arausio ont effectué une sortie à la police judiciaire d'Orange, où ils ont découvert les missions et les installations de ce service.",
+   "source": "https://www.tiktok.com/@mymy1402.06/photo/7574028713914928386",
+   "page": "Collège Arausio élèves visitent la police judiciaire d'Orange",
+   "site": "tiktok.com (extrait public)",
+   "trouve_le": "2026-12-06"
   }
  ],
  "recherches": [
@@ -242,6 +253,11 @@
    "date": "2026-11-18",
    "pages": 33,
    "nouveaux": 9
+  },
+  {
+   "date": "2026-12-06",
+   "pages": 13,
+   "nouveaux": 1
   }
  ],
  "exclus": [],
@@ -249,18 +265,24 @@
   "http://www.defense.gouv.fr/air/actualites/rencontre-aviateurs-immersion-base-aerienne-dorange",
   "http://www.terre.defense.gouv.fr/centac/nos-activites-rayonnement/classes-defense",
   "https://college-lycee.com/college-arausio/Orange-0840764Z",
+  "https://educanou.fr/annuaire/etablissement/0840764Z-college-arausio",
   "https://tavily.com/knowledge/company/3HtAweJebkFp",
   "https://unssvaucluse.org/wp-content/uploads/2024/02/classement-unss-colleges-2024.pdf",
   "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Note%20aux%20r%C3%A9dations_D%C3%A9placement%20de%20Madame%20Patricia%20Miralles%20dans%20le%20Vaucluse%20au%20coll%C3%A8ge%20Jean%20Giono%20%C3%A0%20la%20veille%20de%20la%20Journ%C3%A9e%20internationale%20des%20droits%20de%20femmes%20%C3%A0%20Orange%20le%20vendredi%207%20mars%202025.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
   "https://www.echodumardi.com/tag/college-arausio/?print=print-search",
   "https://www.education.gouv.fr/ivac/2023/0840764z/college-arausio",
+  "https://www.facebook.com/MairieSerignan84/posts/flash-back-comm%C3%A9moration-du-11-novembrehier-matin-a-eu-lieu-la-c%C3%A9r%C3%A9monie-comm%C3%A9mo/1583534526910227",
   "https://www.facebook.com/PoliceNat84/videos/rallye-s%C3%A9curit%C3%A9-d%C3%A9fense-coll%C3%A8ge-arausio/960911055552632",
   "https://www.facebook.com/baseaerienne115orange/posts/armeenation-une-journ%C3%A9e-de-partage-a-%C3%A9t%C3%A9-organis%C3%A9e-entre-la-ba115-et-la-jeunesse/763531105968431",
   "https://www.facebook.com/bouquins.malins.84/posts/%C3%A7a-y-est-le-prix-bouquins-malins-niveaux-cm2-6e-est-lanc%C3%A9-rous-les-%C3%A9l%C3%A8ves-ont-eu/1357272942865931",
+  "https://www.facebook.com/groups/3041750559406548/posts/3598227310425534",
   "https://www.facebook.com/ville.dorange/posts/-l-%F0%9D%97%96%F0%9D%97%A5%F0%9D%97%A2%F0%9D%97%A6%F0%9D%97%A6-%F0%9D%97%97%F0%9D%97%A8-%F0%9D%97%96%F0%9D%97%A2%F0%9D%97%9F%F0%9D%97%9F%F0%9D%97%98%CC%80%F0%9D%97%9A%F0%9D%97%98-%F0%9D%97%94%F0%9D%97%A5%F0%9D%97%94%F0%9D%97%A8%F0%9D%97%A6%F0%9D%97%9C%F0%9D%97%A2-ce-matin-monsieur-le-maire-jean-dominique-artaud-a-/1586856983473649",
   "https://www.facebook.com/ville.dorange/posts/-l-%F0%9D%97%A5%F0%9D%97%98%F0%9D%97%A0%F0%9D%97%9C%F0%9D%97%A6%F0%9D%97%98-%F0%9D%97%97%F0%9D%97%98%F0%9D%97%A6-%F0%9D%97%97%F0%9D%97%9C%F0%9D%97%A3%F0%9D%97%9F%F0%9D%97%A2%CC%82%F0%9D%97%A0%F0%9D%97%98%F0%9D%97%A6-%F0%9D%97%96%F0%9D%97%A2%F0%9D%97%9F%F0%9D%97%9F%F0%9D%97%98%CC%80%F0%9D%97%9A%F0%9D%97%98-%F0%9D%97%94%F0%9D%97%A5%F0%9D%97%94%F0%9D%97%A8%F0%9D%97%A6%F0%9D%97%9C%F0%9D%97%A2-vendredi-apr%C3%A8s-midi-les-%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%B9%F0%9D%97%B2%CC%81%F0%9D%97%B4%F0%9D%97%B6%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%80-%F0%9D%97%B1%F0%9D%97%94%F0%9D%97%BF/1279010607591623",
+  "https://www.facebook.com/ville.dorange/posts/l-c%C3%A9r%C3%A9monie-coll%C3%A8ges-aujourdhui-%C3%A0-loccasion-de-la-comm%C3%A9moration-de-larmistice-du/1621542480005099",
+  "https://www.facebook.com/ville.dorange/posts/l-remise-des-dipl%C3%B4mes-coll%C3%A8ge-arausio-vendredi-apr%C3%A8s-midi-les-coll%C3%A9giens-darausi/1279010607591623",
   "https://www.instagram.com/reel/DaS1TazNLj1",
+  "https://www.journaldesfemmes.fr/maman/ecole/college-arausio/college-0840764Z",
   "https://www.laprovence.com/article/edition-haut-vaucluse/1403962/ba-115-lavenir-professionnel-peut-decoller-sur-le-tarmac.html",
   "https://www.laprovence.com/article/edition-haut-vaucluse/1673199/de-jeunes-artistes-decorent-un-mur-du-college-arausio.html",
   "https://www.laprovence.com/article/edition-haut-vaucluse/2008666/les-collegiens-darausio-aiment-leffort-sportif.html",
@@ -275,12 +297,15 @@
   "https://www.ledauphine.com/culture-loisirs/2024/04/18/policiers-pompiers-gendarmes-les-collegiens-d-arausio-decouvrent-les-metiers-de-la-securite",
   "https://www.ledauphine.com/culture-loisirs/2025/01/27/prix-godot-les-eleves-du-college-arausio-dans-le-jury",
   "https://www.ledauphine.com/culture-loisirs/2025/03/11/le-campus-securite-routiere-debarque-au-college-arausio",
+  "https://www.ledauphine.com/culture-loisirs/2025/03/23/le-recteur-de-l-academie-remet-un-prix-prestigieux-aux-collegiens",
+  "https://www.ledauphine.com/culture-loisirs/2026/01/25/une-classe-de-5-sup-e-sup-d-arausio-est-invitee-a-ecrire-au-college",
   "https://www.ledauphine.com/defense-guerre-conflit/2025/11/12/pres-de-150-personnes-pour-commemorer-l-armistice-de-1918",
   "https://www.ledauphine.com/defense-guerre-conflit/2026/11/13/arausio-la-classe-defense-cheffe-d-orchestre-du-souvenir",
   "https://www.ledauphine.com/edition-vaucluse/2019/12/14/echecs-un-tournoi-interne-au-college-arausio",
   "https://www.ledauphine.com/education/2021/06/25/18-collegiens-vauclusiens-recompenses-pour-leur-elocution",
   "https://www.ledauphine.com/education/2024/03/15/non-au-harcelement-les-eleves-d-arausio-laureats-du-concours-academique",
   "https://www.ledauphine.com/education/2024/09/06/sandrine-bellavista-une-nouvelle-principale-au-college-arausio",
+  "https://www.ledauphine.com/education/2024/12/04/le-diplome-national-du-brevet-remis-au-college-arausio",
   "https://www.ledauphine.com/education/2025/07/09/college-arausio-et-lycee-de-l-argensol-dix-sept-departs-vers-de-nouveaux-destins",
   "https://www.ledauphine.com/education/2025/11/26/college-arausio-ils-ont-ete-recus-au-brevet-des-colleges",
   "https://www.ledauphine.com/education/2026/02/13/arausio-et-briand-decouvrent-la-base-aerienne-115",
@@ -303,8 +328,11 @@
   "https://www.servicehistorique.sga.defense.gouv.fr/ark/1071999",
   "https://www.site.ac-aix-marseille.fr/clg-arausio/",
   "https://www.site.ac-aix-marseille.fr/clg-arausio/spip",
+  "https://www.tiktok.com/@mymy1402.06/photo/7574028713914928386",
   "https://www.vaucluse.gouv.fr/Demarches/Permis-de-conduire/Passer-le-permis-de-conduire/Permis-de-conduire-trouver-une-ecole-labellisee-pres-de-chez-vous",
-  "https://www.vaucluse.gouv.fr/index.php/Actions-de-l-Etat/Education-et-formation/Education/Carte-scolaire-2025"
+  "https://www.vaucluse.gouv.fr/index.php/Actions-de-l-Etat/Education-et-formation/Education/Carte-scolaire-2025",
+  "https://www.ville-orange.fr/IMG/pdf/magazine_municipal_-_arausio_no2-2.pdf",
+  "https://www.ville-orange.fr/IMG/pdf/magazine_municipal_-_arausio_no2.pdf"
  ],
  "etablissement": "Collège Arausio (Orange)",
  "referents_cites": "Geoffrey",

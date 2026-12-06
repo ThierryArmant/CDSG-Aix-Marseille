@@ -1,9 +1,9 @@
 // Résumés de la veille web — généré par recherche/recherche_web.py (détail : classes/<fiche>/veille.json)
 window.CDSG_WEB = {
  "college-jean-giono-orange": {
-  "date": "17/11/2026",
+  "date": "06/12/2026",
   "resume": "",
-  "nb": 105,
+  "nb": 114,
   "derniere_activite": "2026-11-11",
   "derniers": {
    "distinction": {
@@ -134,6 +134,16 @@ window.CDSG_WEB = {
     "verifie": "presse",
     "sources": [
      "https://www.ledauphine.com/culture-loisirs/2022/03/02/le-drapeau-de-la-2e-division-blindee-remis-au-college-giono"
+    ]
+   },
+   {
+    "date": "2021-11-11",
+    "titre": "Prix du gouverneur militaire de Marseille – classe de 3ème",
+    "resume": "Le 11 novembre 2021, la classe de 3ᵉ du collège Jean Giono a reçu le prix du gouverneur militaire de Marseille, distinction décernée aux projets de défense.",
+    "source": "http://vip-www.pedagogie.ac-aix-marseille.fr/jcms/c_10459505/es/defense-et-securite-nationale",
+    "verifie": "officielle",
+    "sources": [
+     "http://vip-www.pedagogie.ac-aix-marseille.fr/jcms/c_10459505/es/defense-et-securite-nationale"
     ]
    },
    {
@@ -667,13 +677,13 @@ window.CDSG_WEB = {
   "resume": "Le 14 octobre 2026, les élèves du lycée Provence ont suivi un stage de neuroéducation de deux jours et demi à La Ciotat. En 2025, ils ont participé au projet inter‑académique AR 9 Marseille‑Provence,"
  },
  "college-paul-gauthier-cavaillon": {
-  "date": "17/11/2026",
+  "date": "06/12/2026",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=169,trim.height=1125,trim.width=2000/media/2024/05/18/FQ-CITOYENNETE-B.jpg",
    "source": "https://www.laprovence.com/article/region/165721892885615/des-eleves-avignonnais-recoivent-le-prix-de-l-education-citoyenne-des",
    "manuel": false
   },
-  "nb": 18,
+  "nb": 21,
   "derniere_activite": "2024-05-18",
   "derniers": {
    "distinction": {
@@ -743,6 +753,26 @@ window.CDSG_WEB = {
     "sources": [
      "https://www.laprovence.com/article/edition-vaucluse/3966643/le-gouverneur-militaire-recompense-la-classe-defense-du-college-paul-gauthier.html"
     ]
+   },
+   {
+    "date": null,
+    "titre": "Prix du gouverneur militaire",
+    "resume": "La classe de 4ème du collège Paul Gauthier à Cavaillon a reçu le prix du gouverneur militaire dans le cadre de son enseignement défense.",
+    "source": "https://www.facebook.com/ArmeesZoneSud/posts/dans-le-cadre-de-leur-enseignement-d%C3%A9fense-les-jeunes-de-la-classe-de-4%C3%A8me-du-co/2381934751827897",
+    "verifie": "officielle",
+    "sources": [
+     "https://www.facebook.com/ArmeesZoneSud/posts/dans-le-cadre-de-leur-enseignement-d%C3%A9fense-les-jeunes-de-la-classe-de-4%C3%A8me-du-co/2381934751827897"
+    ]
+   },
+   {
+    "date": null,
+    "titre": "Prix du gouverneur militaire de Marseille",
+    "resume": "La Classe Défense du collège Paul Gauthier (Cavaillon) a reçu le prix du gouverneur militaire de Marseille.",
+    "source": "https://www.facebook.com/ville.draguignan/posts/prix-du-gouverneur-de-marseilleles-%C3%A9l%C3%A8ves-de-3e-7-du-coll%C3%A8ge-jean-rostand-ont-re/5397534900361630",
+    "verifie": "a_confirmer",
+    "sources": [
+     "https://www.facebook.com/ville.draguignan/posts/prix-du-gouverneur-de-marseilleles-%C3%A9l%C3%A8ves-de-3e-7-du-coll%C3%A8ge-jean-rostand-ont-re/5397534900361630"
+    ]
    }
   ],
   "sources": [
@@ -751,19 +781,21 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/papier/3961564/la-classe-defense-decouvre-larmee-de-lair.html",
    "https://www.laprovence.com/article/edition-vaucluse/3950959/les-sapeurs-pompiers-au-secours-des-collegiens-de-paul-gauthier.html",
    "https://www.laprovence.com/article/edition-sud-vaucluse/3773811/une-classe-labellisee-defense-et-securite.html",
-   "https://www.echodumardi.com/tag/college-paul-gauthier?print=print-search"
+   "https://www.echodumardi.com/tag/college-paul-gauthier?print=print-search",
+   "https://www.youtube.com/watch?v=A605AvvDujw",
+   "https://www.facebook.com/ArmeesZoneSud/posts/dans-le-cadre-de-leur-enseignement-d%C3%A9fense-les-jeunes-de-la-classe-de-4%C3%A8me-du-co/2381934751827897"
   ]
  },
  "lycee-val-de-durance-pertuis": {
-  "date": "17/11/2026",
+  "date": "06/12/2026",
   "resume": "Le 15 mai 2024, la classe de 1ᵉ générale du lycée Val‑de‑Durance (29 élèves) a reçu le troisième prix du Prix de l’Éducation citoyenne à Avignon pour son mémoire sur le débarquement de Provence et le rôle des tr",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=169,trim.height=1125,trim.width=2000/media/2024/05/18/FQ-CITOYENNETE-B.jpg",
    "source": "https://www.laprovence.com/article/region/165721892885615/des-eleves-avignonnais-recoivent-le-prix-de-l-education-citoyenne-des",
    "manuel": false
   },
-  "nb": 12,
-  "derniere_activite": "2026-10-25",
+  "nb": 15,
+  "derniere_activite": "2026-12-04",
   "derniers": {
    "distinction": {
     "date": "2024-05-15",
@@ -794,6 +826,12 @@ window.CDSG_WEB = {
     "titre": "Classe défense",
     "resume": "Une rubrique dédiée à la classe défense a été mise à jour le 22 septembre 2026.",
     "source": "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/spip/-Les-projets-d-equipe-.html"
+   },
+   "projet": {
+    "date": "2026-12-04",
+    "titre": "Projet Mémoire Citoyenneté Défense",
+    "resume": "Le collège lance le projet « Mémoire, Citoyenneté, Défense » pour initier les élèves aux valeurs républicaines, à la mémoire et à l’esprit Défense, en continuité avec les quatre classes de Défense du lycée Val de Durance.",
+    "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html"
    }
   },
   "distinctions": [
@@ -806,9 +844,20 @@ window.CDSG_WEB = {
     "sources": [
      "https://www.laprovence.com/article/region/165721892885615/des-eleves-avignonnais-recoivent-le-prix-de-l-education-citoyenne-des"
     ]
+   },
+   {
+    "date": null,
+    "titre": "Participation au Prix de la Citoyenneté",
+    "resume": "Le projet prévoit la participation des élèves au Prix de la Citoyenneté, concours national valorisant l’engagement citoyen.",
+    "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",
+    "verifie": "officielle",
+    "sources": [
+     "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html"
+    ]
    }
   ],
   "sources": [
+   "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",
    "https://www.laprovence.com/article/region/20769476207938/un-forum-pour-savoir-si-l-avenir-des-collegiens-de-pertuis-se-conjuguera-via-le-secteur-de-la-defense",
    "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/spip/-Les-projets-d-equipe-.html",
    "https://www.laprovence.com/article/societe/25832799323081/les-lyceens-de-val-de-durance-a-pertuis-decouvrent-les-metiers-de-la-defense",
@@ -1158,8 +1207,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-stephane-mallarme-marseille-13e": {
-  "date": "01/12/2026",
-  "nb": 22,
+  "date": "06/12/2026",
+  "nb": 23,
   "photo": {
    "url": "https://www.lamarseillaise.fr/binrepository/480x640/1c240/480d250/none/150910102/UORI/img_542-8540850_20250604071612.jpg",
    "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
@@ -2815,8 +2864,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-joseph-roumanille-avignon": {
-  "date": "17/11/2026",
-  "nb": 17,
+  "date": "06/12/2026",
+  "nb": 18,
   "photo": {
    "url": "https://www.lamarseillaise.fr/binrepository/480x360/1c74/480d250/none/150910102/MLXH/img_542-8524987_20250528072009.jpg",
    "source": "https://www.lamarseillaise.fr/societe/avignon-des-collegiens-dans-le-train-de-l-histoire-des-cheminots-resistants-DK18210102",
@@ -2862,9 +2911,9 @@ window.CDSG_WEB = {
    "https://ozp.fr/spip.php?article35190=",
    "https://fr.linkedin.com/posts/1er-r%C3%A9giment-%C3%A9tranger-de-g%C3%A9nie_1reg-legionetrangere-classed%C3%A9fense-activity-7444647204553875456-3BZg",
    "https://www.lamarseillaise.fr/societe/avignon-des-collegiens-dans-le-train-de-l-histoire-des-cheminots-resistants-DK18210102",
+   "https://www.instagram.com/p/DfjvQ-giMcq",
    "https://fr.wikipedia.org/wiki/Classes_d%C3%A9fense_et_s%C3%A9curit%C3%A9_globale",
-   "https://www.laprovence.com/article/region/57157942872534/a-avignon-craignant-pour-leur-securite-et-celle-des-eleves-des-professeurs-du-college-roumanille-debrayent",
-   "https://www.ledauphine.com/education/2021/04/02/la-gendarmerie-nationale-au-college-joseph-roumanille"
+   "https://www.laprovence.com/article/region/57157942872534/a-avignon-craignant-pour-leur-securite-et-celle-des-eleves-des-professeurs-du-college-roumanille-debrayent"
   ],
   "resume": "La classe Défense du Collège Joseph Roumanille a réalisé, le 9 novembre 2026, une immersion auprès de son unité marraine, encadrée par Gaëlle Raffaelli. Le collège propose depuis 2023 une option « Défense », officialisée par la convention signée en mars 2023 pour l’atelier défense. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
  },
@@ -3075,8 +3124,8 @@ window.CDSG_WEB = {
   "resume": "En juin 2026, le collège Saint‑Charles d’Arles a renouvelé et signé plusieurs conventions, dont une avec la Gendarmerie du groupement 13, pour mettre en place la Classe Défense. La même période a vu l’annonce, sur la page Facebook de l’établissement, du lancement d’un parcours Classe Défense destiné aux élèves de 4ᵉ"
  },
  "college-arausio-orange": {
-  "date": "18/11/2026",
-  "nb": 18,
+  "date": "06/12/2026",
+  "nb": 19,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/72DC19CA-55C7-46E9-B64C-6A6ACC73DDC1/FB1200/photo-1794594378.jpg",
    "source": "https://www.ledauphine.com/defense-guerre-conflit/2026/11/13/arausio-la-classe-defense-cheffe-d-orchestre-du-souvenir",
@@ -3143,7 +3192,7 @@ window.CDSG_WEB = {
    "https://www.ledauphine.com/culture-loisirs/2023/03/08/le-college-arausio-a-desormais-une-classe-defense-et-securite-en-partenariat-avec-la-gendarmerie",
    "https://www.laprovence.com/article/edition-haut-vaucluse/1403962/ba-115-lavenir-professionnel-peut-decoller-sur-le-tarmac.html"
   ],
-  "resume": "La classe Défense et Sécurité Globale du Collège Arausio a vu sa convention actual"
+  "resume": "Le 13 novembre 2026, la classe défense du collège"
  },
  "lycee-les-alpilles-miramas": {
   "date": "24/11/2026",

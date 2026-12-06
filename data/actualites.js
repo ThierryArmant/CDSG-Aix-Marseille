@@ -1,6 +1,18 @@
 // Dernières nouvelles du réseau — généré par recherche/recherche_web.py
 window.CDSG_ACTUS = [
  {
+  "date": "2026-12-04",
+  "type": "projet",
+  "titre": "Projet Mémoire Citoyenneté Défense",
+  "resume": "Le collège lance le projet « Mémoire, Citoyenneté, Défense » pour initier les élèves aux valeurs républicaines, à la mémoire et à l’esprit Défense, en continuité avec les quatre classes de Défense du lycée Val de Durance.",
+  "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",
+  "image": null,
+  "site": "site.ac-aix-marseille.fr",
+  "fiche": "lycee-val-de-durance-pertuis",
+  "etab": "Lycée Val de Durance",
+  "ville": "Pertuis"
+ },
+ {
   "date": "2026-11-28",
   "type": "article",
   "titre": "Ça donne envie de travailler dans l'armée",
@@ -275,17 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-d-altitude-vauban-briancon",
   "etab": "Collège d'altitude Vauban",
   "ville": "Briançon"
- },
- {
-  "date": "2026-11-09",
-  "type": "sortie",
-  "titre": "Visites de régiment et de base navale prévues",
-  "resume": "La classe de défense prévoit des sorties telles que des visites de régiment, de base navale et des échanges avec des militaires.",
-  "source": "https://www.ledauphine.com/education/2026/11/09/ca-leur-ouvre-l-esprit-la-classe-de-defense-permet-de-decouvrir-les-coulisses-de-l-armee",
-  "image": "https://cdn-s-www.ledauphine.com/images/17D757F7-D2DF-4872-ACA3-65679C825285/FB1200/photo-1794248475.jpg",
-  "site": "ledauphine.com",
-  "fiche": "lycee-saint-joseph-gap",
-  "etab": "Lycée Saint-Joseph",
-  "ville": "Gap"
  }
 ];

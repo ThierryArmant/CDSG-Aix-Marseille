@@ -2,6 +2,28 @@
  "fiche": "lycee-val-de-durance-pertuis",
  "elements": [
   {
+   "type": "projet",
+   "date": "2026-12-04",
+   "titre": "Projet Mémoire Citoyenneté Défense",
+   "extrait": "Le collège Marie Mauron met en place cette année un projet ambitieux intitulé « Mémoire, Citoyenneté, Défense »",
+   "resume": "Le collège lance le projet « Mémoire, Citoyenneté, Défense » pour initier les élèves aux valeurs républicaines, à la mémoire et à l’esprit Défense, en continuité avec les quatre classes de Défense du lycée Val de Durance.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",
+   "page": "Projet MEMOIRE CITOYENNETE DEFENSE - Collège Collège Marie Mauron",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-06"
+  },
+  {
+   "type": "autre",
+   "date": "2026-12-04",
+   "titre": "Quatre classes de Défense au lycée Val de Durance",
+   "extrait": "80 % des élèves du collège poursuivent leur scolarité au lycée Val de Durance, qui compte quatre classes de Défense.",
+   "resume": "La majorité des élèves du collège Marie Mauron intègrent le lycée Val de Durance, établissement qui possède quatre classes de Défense.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",
+   "page": "Projet MEMOIRE CITOYENNETE DEFENSE - Collège Collège Marie Mauron",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-06"
+  },
+  {
    "type": "ceremonie",
    "date": "2026-10-25",
    "titre": "12e Forum sécurité et défense à Pertuis",
@@ -150,6 +172,17 @@
    "page": "3ème Prépa Métiers - Lycée Val de Durance - Henri SilvyAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les ",
    "site": "site.ac-aix-marseille.fr",
    "trouve_le": "2026-11-17"
+  },
+  {
+   "type": "distinction",
+   "date": null,
+   "titre": "Participation au Prix de la Citoyenneté",
+   "extrait": "Participation au Prix de la Citoyenneté",
+   "resume": "Le projet prévoit la participation des élèves au Prix de la Citoyenneté, concours national valorisant l’engagement citoyen.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",
+   "page": "Projet MEMOIRE CITOYENNETE DEFENSE - Collège Collège Marie Mauron",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-06"
   }
  ],
  "recherches": [
@@ -167,6 +200,11 @@
    "date": "2026-11-17",
    "pages": 26,
    "nouveaux": 2
+  },
+  {
+   "date": "2026-12-06",
+   "pages": 15,
+   "nouveaux": 3
   }
  ],
  "exclus": [],
@@ -180,22 +218,32 @@
   "https://fr.linkedin.com/posts/sandy-rolland-4a8184234_deux-classes-de-d%C3%A9fense-du-lycee-polyvalent-activity-7330671679162957824-YMp6",
   "https://www.dsden94.ac-creteil.fr/spip.php?article2686=",
   "https://www.echodumardi.com/actualite/harcelement-scolaire-la-region-sud-remet-un-prix-au-lycee-de-pertuis/",
+  "https://www.facebook.com/100064777566352/posts/dans-le-cadre-des-comm%C3%A9morations-des-80-ans-de-la-lib%C3%A9ration-le-centre-des-archi/976537587848818",
   "https://www.facebook.com/Blangysurbresle/videos/ce-matin-les-%C3%A9l%C3%A8ves-du-coll%C3%A8ge-du-campigny-se-sont-r%C3%A9unis-pour-comm%C3%A9morer-larmis/1089687904072194",
+  "https://www.facebook.com/SDIS35officiel",
+  "https://www.facebook.com/Ville.Broons",
+  "https://www.facebook.com/Ville.de.Pertuis/posts/-%C3%A9change-citoyen-en-mairie-avec-les-%C3%A9l%C3%A8ves-du-lyc%C3%A9e-val-de-durancedes-%C3%A9l%C3%A8ves-du-/1333879238951300",
   "https://www.facebook.com/Ville.de.Pertuis/posts/-50-ans-du-coll%C3%A8ge-marcel-pagnol-une-journ%C3%A9e-m%C3%A9morable-%C3%A0-pertuis-ce-mardi-17-jui/1060901546249072",
   "https://www.facebook.com/Ville.de.Pertuis/posts/-passeurs-de-m%C3%A9moire-une-jeunesse-engag%C3%A9e-pour-ne-jamais-oublierle-lundi-2-juin-/1049692277369999",
   "https://www.facebook.com/Ville.de.Pertuis/posts/-vide-grenier-au-lyc%C3%A9e-val-de-durance-pertuis-samedi-26-avril-de-8h-%C3%A0-13h-lyc%C3%A9e-/1009670031372224",
+  "https://www.facebook.com/acversailles?locale=fr_FR",
   "https://www.facebook.com/auclair.aurelien/posts/%EF%B8%8F-en-cette-journ%C3%A9e-dhommage-aux-professeurs-samuel-paty-et-dominique-bernard-ass/28979583408334029",
+  "https://www.facebook.com/gepeluberon",
   "https://www.facebook.com/laprovence/posts/le-lyc%C3%A9e-val-de-durance-de-pertuis-sest-lanc%C3%A9-dans-laventure-erasmus-depuis-quat/1453590596812100",
   "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-de-la-classe-d%C3%A9fense-du-coll%C3%A8ge-marie-mauron-de-pertuis-ont-particip%C3%A9/1383090087195485",
   "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-des-coll%C3%A8ges-marie-mauron-et-marcel-pagnol-ainsi-que-du-lyc%C3%A9e-val-de-/1481628200675006",
   "https://www.ici.fr/infos/education/le-lycee-val-de-durance-change-de-nom-a-l-occasion-des-80-ans-du-debarquement-de-provence-6816834",
+  "https://www.laprovence.com/article/edition-sud-vaucluse/3019883/les-horaires-de-la-rentree.html",
   "https://www.laprovence.com/article/edition-sud-vaucluse/3021280/changements-au-college-pagnol-et-au-lycee-val-de-durance.html",
   "https://www.laprovence.com/article/edition-vaucluse/4095303/dans-les-colleges-lycee-et-ecoles-de-pertuis.html",
   "https://www.laprovence.com/article/region/165721892885615/des-eleves-avignonnais-recoivent-le-prix-de-l-education-citoyenne-des",
   "https://www.laprovence.com/article/region/20769476207938/un-forum-pour-savoir-si-l-avenir-des-collegiens-de-pertuis-se-conjuguera-via-le-secteur-de-la-defense",
   "https://www.laprovence.com/article/region/30464372523929/mallemort-les-militaires-du-25e-regiment-du-genie-de-lair-aupres-des-eleves-du-college-collines-durance",
+  "https://www.laprovence.com/article/region/3512784727283214/a-mallemort-la-suppression-annoncee-du-cursus-bilangue-italien-du-college-collines-durance-ne-passe-pas",
   "https://www.laprovence.com/article/region/3804164183625214/les-premiers-lyceens-de-l-ensemble-scolaire-notre-dame-a-pertuis-ont-fait-leur-rentree",
+  "https://www.laprovence.com/article/societe/1036329933248314/les-eleves-du-college-marie-mauron-de-pertuis-participent-a-une-sortie-scolaire-sur-l-aeronautique",
   "https://www.laprovence.com/article/societe/25832799323081/les-lyceens-de-val-de-durance-a-pertuis-decouvrent-les-metiers-de-la-defense",
+  "https://www.laprovence.com/article/societe/33384527668513/les-eleves-du-lycee-val-de-durance-a-pertuis-explorent-science-et-culture-en-roumanie-grace-a-erasmus",
   "https://www.laprovence.com/article/societe/65901574538986/au-college-marcel-pagnol-de-pertuis-une-jeunesse-engagee-pour-ne-jamais-oublier",
   "https://www.ledauphine.com/archives/2026/20-09",
   "https://www.ledauphine.com/archives/2026/21-06",
@@ -211,8 +259,12 @@
   "https://www.lucyol.fr/fiches/0840918S",
   "https://www.lyc-valdedurance.ac-aix-marseille.fr",
   "https://www.lyc-valdedurance.ac-aix-marseille.fr/",
+  "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/vaucluse/lycee-polyvalent-val-de-durance-henri-silvy/classe-de-1re-generale",
   "https://www.ouest-france.fr/bretagne/dinan-22100/les-eleves-de-3e-de-roger-vercel-a-dinan-rendent-hommage-aux-victimes-de-la-grande-guerre-5064650c-be5b-11f0-b8fb-6e3fd978b47c",
+  "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/",
+  "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",
   "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/",
+  "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/spip",
   "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/spip/-Les-projets-d-equipe-.html",
   "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/spip/3eme-Prepa-Metiers.html",
   "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/spip/Construction-de-polyedres-a-la-faites-de-la-science.html",
@@ -225,6 +277,8 @@
   "https://x.com/laprovence/status/1976236673122898373"
  ],
  "etablissement": "Lycée Val de Durance (Pertuis)",
- "referents_cites": "Lionel Negre",
+ "referents_cites": [
+  "Armogathe Nadia"
+ ],
  "unite_citee": "BA 115 + commandos de l'air + escadron d'hélicoptères + gendarmerie de Pertuis"
 }
