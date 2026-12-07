@@ -456,7 +456,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Les Gorguettes (Cassis) est par"
  },
  "lycee-frederic-mistral-avignon": {
-  "date": "22/11/2026",
+  "date": "07/12/2026",
   "nb": 12,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-07/2015-07-17/20150717_1_2_7_1_1_obj9397229_1.jpg",
@@ -1154,7 +1154,7 @@ window.CDSG_WEB = {
   ]
  },
  "college-jean-garcin-l-isle-sur-la-sorgue": {
-  "date": "18/11/2026",
+  "date": "07/12/2026",
   "nb": 22,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/98755E81-C2E4-4D73-A62A-DAE4DEBE2BFB/FB1200/photo-1717267774.jpg",
@@ -1204,7 +1204,8 @@ window.CDSG_WEB = {
    "https://www.facebook.com/OnacvgPACA/posts/journ%C3%A9e-m%C3%A9morielle-en-vaucluseen-cette-ann%C3%A9e-2024-lactivit%C3%A9-m%C3%A9morielle-est-foiso/443366391388447",
    "https://www.ledauphine.com/societe/2023/04/16/le-college-jean-garcin-devient-le-gardien-du-drapeau-des-aieux",
    "https://www.site.ac-aix-marseille.fr/clg-jean-garcin/spip/Classe-3e-Defense-au-college-Jean-Garcin-des-eleves-engages-au-service-des.html"
-  ]
+  ],
+  "resume": "La classe Défense du collège Jean‑Garcin a participé le 11 novembre 2026"
  },
  "college-stephane-mallarme-marseille-13e": {
   "date": "06/12/2026",
@@ -1930,7 +1931,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du"
  },
  "college-marcel-pagnol-pertuis": {
-  "date": "18/11/2026",
+  "date": "07/12/2026",
   "nb": 13,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2016-06/2016-06-02/20160602_1_1_4_1_0_obj11908111_1.jpg",
@@ -2354,7 +2355,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée professionnel Martin‑Bret de Manosque a été désignée lauréate bas‑Alpins du Concours national de la Résistance le 27 juin 2026. Depuis 2024, les élèves réalisent des projets de mémoire, dont la confection"
  },
  "lycee-philippe-de-girard-avignon": {
-  "date": "19/11/2026",
+  "date": "07/12/2026",
   "nb": 4,
   "photo": {
    "url": "https://www.campus-avignon.fr/wp-content/uploads/2024/12/campus-actu-BA115.jpg",
@@ -2410,7 +2411,7 @@ window.CDSG_WEB = {
    "https://www.campus-avignon.fr/les-eleves-du-lycee-philippe-de-girard-feront-leur-classe-avec-la-ba115",
    "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514"
   ],
-  "resume": "La classe défense du lycée Philippe de Girard a remporté la première place de la catégorie bac pro du challenge « Passe Ton Hack d’Abord 2026 », l’équipe « Girard » étant primée le 16 mars 2026 au campus cyber"
+  "resume": "La classe défense du lycée Philippe de Girard forme des élèves de 3e aux métiers de l’armée, comme le montre la vidéo diffusée par Réunion la 1ère. En mars 2026, l’équipe « Girard » a remporté la première place du challenge « Passe Ton Hack d’Abord 2026 » dans la catégorie bac professionnel, recevant le prix lors d’une cérémonie au campus cyber de La Défense. Depuis le"
  },
  "lycee-saint-exupery-marseille-15e": {
   "date": "03/12/2026",
@@ -3615,7 +3616,7 @@ window.CDSG_WEB = {
   "resume": "En février 2022, le lycée militaire d’Aix‑en‑Provence, auquel appartient le collège Muriel Hurtis, a été répertorié parmi les six lycées de la Défense du ministère des Armées. Depuis"
  },
  "college-du-pays-de-sault-sault": {
-  "date": "18/11/2026",
+  "date": "07/12/2026",
   "nb": 3,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/09/18/maud-a-invite-les-les-eleves-a-reflechir-sur-le-gaspillage-alimentaire-1789725802_384575de69aa64c4575de69aa10557v_.jpg",
@@ -3649,7 +3650,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/region/3727600961750414/les-eleves-du-college-de-sault-ont-ete-sensibilises-au-gaspillage-alimentaire",
    "https://www.ledauphine.com/vaucluse/2015/02/17/exercice-d-evacuation-reussi-au-college"
   ],
-  "resume": "Le 9 septembre 2026, le Collège du Pays de Sault a présenté sa classe défense, initiant les élèves de 3e aux métiers de l’armée. La convention encadrant cette classe a été actualisée en novembre 2025. Un exercice d’évacuation réussi, réalisé le 17 février 2015, a également démontré la capacité du collège à gérer des situations d’urgence."
+  "resume": "Le 9 septembre 2026, le Collège du Pays de Sault a présenté sa classe défense, initiant les élèves de 3e aux métiers de l’armée. La convention encadrant cette classe a été actualisée en novembre 2025. Un exercice d’évacuation réussi, mené le 17 février 2015, a également démontré la capacité du collège à gérer des situations d’urgence."
  },
  "college-lucie-aubrac-bollene": {
   "date": "19/11/2026",
