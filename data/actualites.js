@@ -13,6 +13,30 @@ window.CDSG_ACTUS = [
   "ville": "Pertuis"
  },
  {
+  "date": "2026-12-01",
+  "type": "sortie",
+  "titre": "Visite du musée de l’Artillerie à Draguignan",
+  "resume": "Le 1 decembre 2026, la classe défense du collège Marie Mauron (Pertuis) a effectué une sortie au musée de l’Artillerie de Draguignan, en compagnie du dispositif ULIS.",
+  "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/",
+  "image": null,
+  "site": "site.ac-aix-marseille.fr",
+  "fiche": "college-marie-mauron-pertuis",
+  "etab": "Collège Marie Mauron",
+  "ville": "Pertuis"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "sortie",
+  "titre": "Visite du cimetière américain de Draguignan",
+  "resume": "Le même jour, la classe défense du même établissement a visité le cimetière américain de Draguignan, toujours avec le dispositif ULIS.",
+  "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/",
+  "image": null,
+  "site": "site.ac-aix-marseille.fr",
+  "fiche": "college-marie-mauron-pertuis",
+  "etab": "Collège Marie Mauron",
+  "ville": "Pertuis"
+ },
+ {
   "date": "2026-11-28",
   "type": "article",
   "titre": "Ça donne envie de travailler dans l'armée",
@@ -263,29 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-joseph-roumanille-avignon",
   "etab": "Collège Joseph Roumanille",
   "ville": "Avignon"
- },
- {
-  "date": "2026-11-09",
-  "type": "article",
-  "titre": "Intervention de la police municipale",
-  "resume": "Le 9 novembre 2026, la police municipale est intervenue au collège Vauban pour une action de sensibilisation à la sécurité auprès des élèves.",
-  "source": "https://www.site.ac-aix-marseille.fr/clg-vauban/spip/",
-  "image": null,
-  "site": "site.ac-aix-marseille.fr",
-  "fiche": "college-d-altitude-vauban-briancon",
-  "etab": "Collège d'altitude Vauban",
-  "ville": "Briançon"
- },
- {
-  "date": "2026-11-09",
-  "type": "article",
-  "titre": "Intervention de la police nationale au collège Vauban",
-  "resume": "Le même jour, 9 novembre 2026, la police nationale a mené une intervention au collège Vauban, présentant ses missions et les gestes de défense aux élèves.",
-  "source": "https://www.site.ac-aix-marseille.fr/clg-vauban/spip/",
-  "image": null,
-  "site": "site.ac-aix-marseille.fr",
-  "fiche": "college-d-altitude-vauban-briancon",
-  "etab": "Collège d'altitude Vauban",
-  "ville": "Briançon"
  }
 ];

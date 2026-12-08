@@ -238,8 +238,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-du-pays-de-banon-banon": {
-  "date": "20/11/2026",
-  "nb": 42,
+  "date": "08/12/2026",
+  "nb": 46,
   "photo": {
    "url": "https://www.frequencemistral.com/photo/art/grande/22805138-25347338.jpg?v=1528305277",
    "source": "https://www.frequencemistral.com/Des-prix-pour-ne-jamais-oublier-la-resistance-et-la-deportation_a6285.html",
@@ -360,11 +360,11 @@ window.CDSG_WEB = {
    "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514",
    "https://www.laprovence.com/article/societe/1981597427492914/des-eleves-du-college-du-pays-de-banon-ont-visite-l-ancien-camp-dinternement-des-milles",
    "https://www.laprovence.com/article/societe/77837623379386/les-defis-de-la-ruralite-et-le-climat-scolaire-local-se-rencontrent-au-college-de-banon",
+   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Les-elus-a-la-rencontre-des-collegiens-de-la-classe-memoire-defense-citoyennete.html",
    "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Presentation-de-l-etablissement.html",
    "https://www.ici.fr/infos/education/le-college-de-banon-maintient-ses-20-minutes-de-lecture-obligatoire-pour-tous-1506616134",
    "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Nouvel-article-No-52.html",
-   "https://banon.fr/wp-content/uploads/2025/07/05.-BanonActus_juin_2025-LIVRET.pdf",
-   "https://www.hauteprovenceinfo.com/actualite-42671-banon-connaissez-vous-les-classes-defense"
+   "https://banon.fr/wp-content/uploads/2025/07/05.-BanonActus_juin_2025-LIVRET.pdf"
   ]
  },
  "college-d-altitude-vauban-briancon": {
@@ -2512,7 +2512,7 @@ window.CDSG_WEB = {
   "resume": "En 2018, les élèves de la classe défense du collège Jean‑Claude Izzo ont réalisé le projet « Mémoire des soldats de Mazargues », présentant la vie des soldats morts pendant la Première Guerre mondiale. Chaque 11 novembre, la classe participe à la cérémonie commémorative organisée par le collège, comme rappelé dans une publication Instagram du lycée. Aucun prix ni partenariat n’est mentionné dans les éléments de veille."
  },
  "college-andre-malraux-mazan": {
-  "date": "19/11/2026",
+  "date": "08/12/2026",
   "nb": 17,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/03/13/la-classe-securite-defense-du-college-andre-malraux-mazan-1741851002_06a88cd681d761aa88cd681d7fda88v_.jpg",
@@ -2590,7 +2590,7 @@ window.CDSG_WEB = {
    "https://www.facebook.com/departementdevaucluse/posts/les-coll%C3%A9giens-reporters-en-herbe-r%C3%A9compens%C3%A9sorganis%C3%A9-par-le-club-de-la-presse-d/1425203299652111",
    "https://www.laprovence.com/article/edition-vaucluse/4204942/mazan-formation-de-secourisme-lexemple-du-college-malraux.html"
   ],
-  "resume": "Le 2 septembre 2024, le collège André‑Malraux de Mazan a créé une classe sécurité‑défense pour 24 élèves de 3e, issue de l’atelier mémoire et citoyenneté. Le collège a signé en juillet 2024, puis le 2 septembre, des conventions de partenariat avec la gendar"
+  "resume": "Le 16 octobre 2025, la gendarmerie de Mormoiron est intervenue dans la classe Défense du collège André‑Malraux à Mazan. Le collège a remporté le premier prix du concours Clemenceau 2025, consacré à l’action des policiers et gendarmes auprès de la jeunesse. Il bénéficie d’un partenariat avec le groupement de gendarmerie du Vaucluse (compagnie de Carpentras), la Mission locale et le Psig, qui assurent visites, démonstrations et stages pour les élèves."
  },
  "college-des-hautes-vallees-guillestre": {
   "date": "23/11/2026",
@@ -2966,8 +2966,8 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du lycée des Métiers de l’Estaque a été mise en avant le 16 novembre 2025 par Imene Koulla sur LinkedIn, qui a présenté les projets réalisés. Depuis septembre 2023, elle collabore officiellement avec le 503e Rég"
  },
  "college-charles-de-gaulle-apt": {
-  "date": "19/11/2026",
-  "nb": 5,
+  "date": "08/12/2026",
+  "nb": 6,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/DB94770D-D0FC-4709-B8A6-6A52F2ECB3E4/FB1200/photo-1634053276.jpg",
    "source": "https://www.ledauphine.com/faits-divers-justice/2021/10/12/alerte-a-la-bombe-a-apt-le-college-evacue",
@@ -2980,14 +2980,21 @@ window.CDSG_WEB = {
     "titre": "Renouvellement de la convention",
     "resume": "Convention de partenariat renouvelée en décembre 2025 pour la classe défense et sécurité globales du collège.",
     "source": "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-charles-de-gaulle-84.html"
+   },
+   "projet": {
+    "date": null,
+    "titre": "Portée par Mme Arnaud, la Classe Défense du collège",
+    "resume": "La classe défense du collège Charles de Gaulle d'Apt, encadrée par Mme Arnaud, rassemble vingt élèves de 4ᵉ et 3ᵉ autour d’un projet éducatif et citoyen.",
+    "source": "https://www.facebook.com/InstitutionSainteMarieRibeauville/videos/port%C3%A9e-par-mme-arnaud-la-classe-d%C3%A9fense-du-coll%C3%A8ge-r%C3%A9unit-vingt-%C3%A9l%C3%A8ves-de-4%E1%B5%89-et-/1308829426903751"
    }
   },
   "distinctions": [],
   "sources": [
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-charles-de-gaulle-84.html",
-   "https://www.ledauphine.com/faits-divers-justice/2021/10/12/alerte-a-la-bombe-a-apt-le-college-evacue"
+   "https://www.ledauphine.com/faits-divers-justice/2021/10/12/alerte-a-la-bombe-a-apt-le-college-evacue",
+   "https://www.facebook.com/InstitutionSainteMarieRibeauville/videos/port%C3%A9e-par-mme-arnaud-la-classe-d%C3%A9fense-du-coll%C3%A8ge-r%C3%A9unit-vingt-%C3%A9l%C3%A8ves-de-4%E1%B5%89-et-/1308829426903751"
   ],
-  "resume": "La classe Défense et Sécurité Globales du collège Charles‑de‑Gaulle d’Apt a vu sa convention de partenariat renouvelée en décembre 2025, confirmant le cadre de coopération avec son unité marraine, le 2e Régiment Étranger de Génie de Saint‑Christol. Cette unité reste le principal partenaire de la classe, assurant un accompagnement technique et pédagogique depuis 2021. Mme Fageot, professeure d’histoire‑géographie, continue d’assurer la coordination académique en tant que référente de la classe."
+  "resume": "La convention de partenariat pour la classe Défense et Sécurité Globales du collège Charles‑de‑Gaulle d’Apt a été renouvelée en décembre 2025. Le 2e Régiment Étranger de Génie de Saint‑Christol reste l’unité marraine, tandis que Mme Fageot est la professeure référente et Mme Arnaud encadre vingt élèves de 4ᵉ et 3ᵉ autour d’un projet éducatif et citoyen. Aucun prix ou distinction n’est mentionné dans les éléments fournis."
  },
  "college-marcel-andre-seyne-les-alpes": {
   "date": "21/11/2026",
@@ -3215,20 +3222,20 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée des métiers Les Alpilles à Miramas a été lancée le 6 octobre 2025, avec une première immersion militaire proposée aux élèves. Aucun prix, distinction ou partenariat n’a été communiqué à ce jour. Aucun autre fait marquant n’est indiqué dans les sources disponibles."
  },
  "college-marie-mauron-pertuis": {
-  "date": "19/11/2026",
-  "nb": 9,
+  "date": "08/12/2026",
+  "nb": 11,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/03/13/la-classe-defense-du-college-marie-mauron-en-sortie-consacree-a-l-aeronautique-photo-d-r-1773398153_3cfdb85292b96200eb85292b9e30ebv_.jpg",
    "source": "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-de-la-classe-d%C3%A9fense-du-coll%C3%A8ge-marie-mauron-de-pertuis-ont-particip%C3%A9/1383090087195485",
    "manuel": false
   },
-  "derniere_activite": "2026-03-13",
+  "derniere_activite": "2026-12-01",
   "derniers": {
    "sortie": {
-    "date": "2026-03-13",
-    "titre": "Sortie pédagogique aéronautique",
-    "resume": "Le 13 mars 2026, les élèves de la classe défense du collège Marie‑Mauron (Pertuis) ont effectué une sortie pédagogique d’aéronautique au musée de l’aviation de Saint‑Victoret.",
-    "source": "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-de-la-classe-d%C3%A9fense-du-coll%C3%A8ge-marie-mauron-de-pertuis-ont-particip%C3%A9/1383090087195485"
+    "date": "2026-12-01",
+    "titre": "Visite du musée de l’Artillerie à Draguignan",
+    "resume": "Le 1 decembre 2026, la classe défense du collège Marie Mauron (Pertuis) a effectué une sortie au musée de l’Artillerie de Draguignan, en compagnie du dispositif ULIS.",
+    "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/"
    },
    "convention": {
     "date": "2025-11",
@@ -3245,6 +3252,7 @@ window.CDSG_WEB = {
   },
   "distinctions": [],
   "sources": [
+   "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/",
    "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-de-la-classe-d%C3%A9fense-du-coll%C3%A8ge-marie-mauron-de-pertuis-ont-particip%C3%A9/1383090087195485",
    "https://www.laprovence.com/article/societe/1036329933248314/les-eleves-du-college-marie-mauron-de-pertuis-participent-a-une-sortie-scolaire-sur-l-aeronautique",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-marie-mauron-84.html",
@@ -3252,7 +3260,7 @@ window.CDSG_WEB = {
    "https://www.youtube.com/watch?v=d39pflpQSzo",
    "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE-VISITE-D-AIRBUS.html"
   ],
-  "resume": "Le 13 mars 2026, les élèves de la classe Défense du collège Marie‑Mauron (Pertuis) ont effectué une sortie pédagogique d’aéronautique au musée de l’aviation de Saint‑Victoret, suivie d’une visite du site d’Airbus à Marignane. La classe est parrainée par le CIRFA d’Aix, unité marraine avec laquelle le collège a renouvelé une convention en novembre 2025. M. Morille (HG) assure la fonction de professeur référent de cette classe."
+  "resume": "La classe Défense du collège Marie Mauron (Pertuis) a effectué le 1 décembre 2026 une sortie au musée de l’Artillerie de Draguignan et au cimetière américain de la même ville, en compagnie du dispositif ULIS. Elle est parrainée par le CIRFA d’Aix, convention renouvelée en novembre 2025, avec M. Morille comme professeur référent et Mme Armogathe comme chef d’établissement. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
  },
  "college-de-la-batie-neuve-la-batie-neuve": {
   "date": "25/11/2026",
@@ -3653,7 +3661,7 @@ window.CDSG_WEB = {
   "resume": "Le 9 septembre 2026, le Collège du Pays de Sault a présenté sa classe défense, initiant les élèves de 3e aux métiers de l’armée. La convention encadrant cette classe a été actualisée en novembre 2025. Un exercice d’évacuation réussi, mené le 17 février 2015, a également démontré la capacité du collège à gérer des situations d’urgence."
  },
  "college-lucie-aubrac-bollene": {
-  "date": "19/11/2026",
+  "date": "08/12/2026",
   "nb": 7,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/BD00710A-430F-4C85-90B5-6920199B6CC4/FB1200/photo-1744308432.jpg",
@@ -3705,7 +3713,7 @@ window.CDSG_WEB = {
    "https://www.ledauphine.com/education/2025/04/10/l-aubrac-confirme-son-bon-niveau-au-classement-des-lycees-vauclusiens",
    "https://www.laprovence.com/article/edition-vaucluse/4445256/les-collegiens-et-lyceens-a-la-recherche-des-poilus.html"
   ],
-  "resume": "En octobre 2026, la classe défense du Collège Lucie‑Aubrac a signé (ou renouvelé) une convention de partenariat avec son unité marraine, la BA 115 « Capitaine"
+  "resume": "En octobre 2026, la classe défense du lycée Lucie‑Aubrac a signé (ou renouvelé)"
  },
  "college-georges-brassens-marignane": {
   "date": "01/12/2026",

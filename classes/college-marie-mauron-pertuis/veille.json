@@ -3,6 +3,28 @@
  "elements": [
   {
    "type": "sortie",
+   "date": "2026-12-01",
+   "titre": "Visite du musée de l’Artillerie à Draguignan",
+   "extrait": "Mardi 1er décembre, les élèves de la classe défense et du dispositif ULIS du collège Marie Mauron de Pertuis ont visité le musée de l’Artillerie",
+   "resume": "Le 1 decembre 2026, la classe défense du collège Marie Mauron (Pertuis) a effectué une sortie au musée de l’Artillerie de Draguignan, en compagnie du dispositif ULIS.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/",
+   "page": "Collège Collège Marie Mauron",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-08"
+  },
+  {
+   "type": "sortie",
+   "date": "2026-12-01",
+   "titre": "Visite du cimetière américain de Draguignan",
+   "extrait": "Le mardi 1er décembre 2026, les élèves de la classe défense et du dispositif ULIS du collège Marie Mauron de Pertuis ont visité le cimetière",
+   "resume": "Le même jour, la classe défense du même établissement a visité le cimetière américain de Draguignan, toujours avec le dispositif ULIS.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/",
+   "page": "Collège Collège Marie Mauron",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-08"
+  },
+  {
+   "type": "sortie",
    "date": "2026-03-13",
    "titre": "Sortie pédagogique aéronautique",
    "extrait": "Les élèves de la classe défense du collège Marie-Mauron de Pertuis ont participé à une sortie pédagogique aéronautique au musée de l’aviation de Saint-Victoret.",
@@ -124,6 +146,11 @@
    "date": "2026-11-19",
    "pages": 34,
    "nouveaux": 1
+  },
+  {
+   "date": "2026-12-08",
+   "pages": 8,
+   "nouveaux": 2
   }
  ],
  "exclus": [],
@@ -133,12 +160,17 @@
   "https://logement.defense.gouv.fr/sites/default/files/2025-03/4_Liste%20coll%C3%A8ge%20public.pdf",
   "https://mariemauron.fr/classe-defense",
   "https://mariemauron.fr/classe-defense/",
+  "https://www.defense.gouv.fr/gendarmerie",
   "https://www.defense.gouv.fr/sites/default/files/chemins-memoire/20170929_CDM-260_septembre-octobre_enseignement-defense-.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
   "https://www.facebook.com/Blangysurbresle/videos/ce-matin-les-%C3%A9l%C3%A8ves-du-coll%C3%A8ge-du-campigny-se-sont-r%C3%A9unis-pour-comm%C3%A9morer-larmis/1089687904072194",
+  "https://www.facebook.com/LaMontagneMoulins/posts/alors-quune-circulaire-impose-une-journ%C3%A9e-de-comm%C3%A9moration-une-c%C3%A9r%C3%A9monie-en-homm/1787491176719974",
   "https://www.facebook.com/Ville.de.Pertuis/posts/-le-coll%C3%A8ge-marie-mauron-de-pertuis-a-accueilli-la-15%E1%B5%89-%C3%A9dition-du-concours-iter-/1347247537614470",
+  "https://www.facebook.com/Ville.de.Pertuis/videos/le-coll%C3%A8ge-marie-mauron-de-pertuis-a-accueilli-la-15e-%C3%A9dition-du-concours-iter/857476244081161",
   "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-de-la-classe-d%C3%A9fense-du-coll%C3%A8ge-marie-mauron-de-pertuis-ont-particip%C3%A9/1383090087195485",
   "https://www.instagram.com/p/DV0boo2jKF5",
+  "https://www.instagram.com/p/DfkijFoDfOk",
+  "https://www.instagram.com/p/DfmFO_RHMoE",
   "https://www.laprovence.com/article/edition-aix-pays-daix/6604814/les-collegiens-de-mauron-recoltent-516-euro-pour-lunicef.html",
   "https://www.laprovence.com/article/edition-sud-vaucluse/2655049/50-jeunes-effectuent-leur-journee-citoyenne.html",
   "https://www.laprovence.com/article/edition-sud-vaucluse/2661149/les-collegiens-de-marie-mauron-recus-par-francois-hollande.html",
@@ -164,6 +196,7 @@
   "https://www.ledauphine.com/vaucluse/2014/02/14/le-college-marie-mauron-a-l-honneur",
   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-marie-mauron-84.html",
   "https://www.nicematin.com/societe/vie-locale/theatre-en-liberte-au-college-mauron-126867",
+  "https://www.onac-vg.fr/actualites/restitution-de-appel-projets-rencontre-avec-les-temoins-de-la-guerre-algerie",
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/",
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/aide.html",
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11059457/de/prix-samuel-paty-sommes-nous-toujours-libres-de-nous-exprimer",
@@ -175,6 +208,7 @@
   "https://www.pedagogie.ac-aix-marseille.fr/jcms/jcms/c_11248634/fr/concours-scolaires",
   "https://www.servicehistorique.sga.defense.gouv.fr/ark/1453924",
   "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/",
+  "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip",
   "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/-Pedagogie-.html",
   "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE-VISITE-D-AIRBUS.html",
   "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",

@@ -96,6 +96,17 @@
    "trouve_le": "2026-11-11"
   },
   {
+   "type": "sortie",
+   "date": "2025-11-17",
+   "titre": "Rencontre avec le maire de l’Hospitalet",
+   "extrait": "Nous avons rencontré Monsieur LAPAILLE maire de l’Hospitalet et sa secrétaire Madame PARENT le 17 novembre 2025",
+   "resume": "Les collégiens ont échangé avec le maire de l’Hospitalet, M. Lapaille, et sa secrétaire pour découvrir le rôle d’un maire.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Les-elus-a-la-rencontre-des-collegiens-de-la-classe-memoire-defense-citoyennete.html",
+   "page": "Les élus à la rencontre des collégiens de la classe mémoire (…) - Collège du Pays de BanonAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAffi",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-08"
+  },
+  {
    "type": "autre",
    "date": "2025-11-01",
    "titre": "Option Mémoires, Défense et Citoyenneté",
@@ -120,6 +131,17 @@
    "autres_sources": [
     "https://www.laprovence.com/article/societe/77837623379386/les-defis-de-la-ruralite-et-le-climat-scolaire-local-se-rencontrent-au-college-de-banon"
    ]
+  },
+  {
+   "type": "sortie",
+   "date": "2025-09-29",
+   "titre": "Rencontre avec le maire de La Rochegiron",
+   "extrait": "Le 29 septembre 2025, nous avons rencontré Monsieur PELLISSIER maire de la Rochegiron et conseiller communautaire accompagné de sa collaboratrice Madame MARTINS",
+   "resume": "Les élèves de la classe Mémoire Défense Citoyenneté ont rencontré le maire de La Rochegiron, M. Pellissier, et sa collaboratrice pour comprendre la gestion des déchets.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Les-elus-a-la-rencontre-des-collegiens-de-la-classe-memoire-defense-citoyennete.html",
+   "page": "Les élus à la rencontre des collégiens de la classe mémoire (…) - Collège du Pays de BanonAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAffi",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-08"
   },
   {
    "type": "ceremonie",
@@ -490,6 +512,28 @@
    "page": "Plan du site Collège du Pays de BanonAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAffi",
    "site": "site.ac-aix-marseille.fr",
    "trouve_le": "2026-11-20"
+  },
+  {
+   "type": "sortie",
+   "date": null,
+   "titre": "Rencontre avec les élus",
+   "extrait": "Les élus à la rencontre des collégiens de la classe mémoire défense citoyenneté.",
+   "resume": "Les élèves de la classe Défense ont été reçus par des élus locaux dans le cadre du projet Mémoire, Défense et Citoyenneté.",
+   "source": "https://www.site.ac-aix-marseille.fr/clg-banon/spip/",
+   "page": "Collège du Pays de BanonAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-08"
+  },
+  {
+   "type": "sortie",
+   "date": null,
+   "titre": "Journée sportive de la classe Défense",
+   "extrait": "Une journée très sportive pour les élèves de la classe Défense ! Une expérience immersive ... Une belle occasion de faire vivre la citoyenneté au",
+   "resume": "Les élèves de la classe Défense du Collège du Pays de Banon ont participé à une journée très sportive et immersive, visant à faire vivre la citoyenneté et à encourager l’engagement au sein de l’établissement.",
+   "source": "https://www.instagram.com/reel/C76hLJLikEd",
+   "page": "\"Une journée très sportive pour les élèves de la classe Défense ! Une expérience immersive ...",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-12-08"
   }
  ],
  "recherches": [
@@ -507,24 +551,36 @@
    "date": "2026-11-20",
    "pages": 26,
    "nouveaux": 17
+  },
+  {
+   "date": "2026-12-08",
+   "pages": 15,
+   "nouveaux": 4
   }
  ],
  "exclus": [],
  "pages_lues": [
   "https://annuaire-education.fr/bassin/pays-de-banon-du/004002.html",
   "https://annuaire-education.fr/etablissement/banon/college-du-pays-de-banon/0040002F.html",
+  "https://banon.fr/wp-content/uploads/2024/01/05.-BanonActus_decembre_2023.pdf",
   "https://banon.fr/wp-content/uploads/2025/07/05.-BanonActus_juin_2025-LIVRET.pdf",
   "https://copainsdavant.linternaute.com/photo/4-a-college-910621",
   "https://theatre-mandin.fr/mardi-10-et-jeudi-12-novembre/",
   "https://weekly.fr/article/des-distributeurs-de-lecture-une-piscine-a-balles-geante-et-un-college-exemplaire_3860.html",
   "https://www.alpes-de-haute-provence.gouv.fr/content/download/10147/57298/file/Palmar",
+  "https://www.alpes-de-haute-provence.gouv.fr/euismod-ex-ideo-illum-jugis-nisl-plaga-suscipit-ymo/recueil-des-actes-administratifs/2017-de-juillet-octobre",
+  "https://www.alpes-de-haute-provence.gouv.fr/euismod-ex-ideo-illum-jugis-nisl-plaga-suscipit-ymo/recueil-des-actes-administratifs/2018-de-juillet-octobre",
+  "https://www.alpes-de-haute-provence.gouv.fr/euismod-ex-ideo-illum-jugis-nisl-plaga-suscipit-ymo/recueil-des-actes-administratifs/2020-de-juillet-decembre",
+  "https://www.alpes-de-haute-provence.gouv.fr/euismod-ex-ideo-illum-jugis-nisl-plaga-suscipit-ymo/recueil-des-actes-administratifs/2021-de-juillet-decembre",
   "https://www.clg-banon.ac-aix-marseille.fr/spip",
+  "https://www.defense.gouv.fr/chemins-memoire/actions-pedagogiques-enseignement-defense/soutenir-projet-pedagogique/appel-projets-pedagogiques",
   "https://www.defense.gouv.fr/lycees-defense-0",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
   "https://www.education.gouv.fr/ivac/2022/0040002f/college-pays-de-banon-du",
   "https://www.facebook.com/GendarmerieAlpesDeHauteProvence/posts/visite-de-la-classe-de-seconde-option-defensece-19-mai-la-classe-de-2nde-option-/1309086378076281",
   "https://www.facebook.com/MairieBanon/posts/-c%C3%A9r%C3%A9monie-de-comm%C3%A9moration-du-8-mai-la-c%C3%A9r%C3%A9monie-de-comm%C3%A9moration-du-77e-annive/518888653109336",
   "https://www.facebook.com/MairieBanon/posts/commemoration-du-11-novembrelundi-11-novembre-les-%C3%A9l%C3%A8ves-de-3%C3%A8me-de-la-classe-m%C3%A9/981608517344426",
+  "https://www.facebook.com/MairieBanon/posts/les-%C3%A9l%C3%A8ves-de-la-classe-d%C3%A9fense-du-coll%C3%A8ge-du-pays-de-banon/1592443509594254",
   "https://www.facebook.com/Prefet60/posts/-des-%C3%A9l%C3%A8ves-de-noyon-laur%C3%A9ats-dun-concours-national-%C3%A0-loccasion-des-80-ans-du-8-/1386990713456516",
   "https://www.facebook.com/lexpress.mu/posts/zubeida-hafsah-banon-dahoo-centre-laur%C3%A9ate-du-coll%C3%A8ge-droopnath-ramphul-science-/10156165129879540",
   "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514",
@@ -532,8 +588,11 @@
   "https://www.hauteprovenceinfo.com/actualite-2233-banon-les-eleves-du-college-re-ccedil-oivent-le-drapeau-du-souvenir",
   "https://www.hauteprovenceinfo.com/actualite-42671-banon-connaissez-vous-les-classes-defense",
   "https://www.ici.fr/infos/education/le-college-de-banon-maintient-ses-20-minutes-de-lecture-obligatoire-pour-tous-1506616134",
+  "https://www.instagram.com/cdi_collegebanon",
+  "https://www.instagram.com/reel/C76hLJLikEd",
   "https://www.laprovence.com/article/edition-alpes/2929610/les-collegiens-se-distinguent-au-concours-academique.html",
   "https://www.laprovence.com/article/edition-alpes/3561686/une-nouvelle-principale-fait-sa-rentree-au-college.html",
+  "https://www.laprovence.com/article/edition-alpes/3673651/changement-de-fournisseur-a-la-cantine-de-lecole.html",
   "https://www.laprovence.com/article/edition-alpes/4015544/college-11-eleves-primes-au-niveau-local-et-national.html",
   "https://www.laprovence.com/article/edition-alpes/4108977/du-mouvement-pour-la-rentree-des-collegiens.html",
   "https://www.laprovence.com/article/food/4801374378681314/serveurs-cuisiniers-maitres-dhotel-un-restaurant-de-165-couverts-dans-la-salle-de-la-bugadiere-a-banon",
@@ -542,6 +601,7 @@
   "https://www.laprovence.com/article/societe/1389723252176215/l-education-nationale-distribue-ses-notes-decouvrez-levaluation-annuelle-des-lycees-et-colleges-en-provence",
   "https://www.laprovence.com/article/societe/1981597427492914/des-eleves-du-college-du-pays-de-banon-ont-visite-l-ancien-camp-dinternement-des-milles",
   "https://www.laprovence.com/article/societe/77837623379386/les-defis-de-la-ruralite-et-le-climat-scolaire-local-se-rencontrent-au-college-de-banon",
+  "https://www.ledauphine.com/archives/2021/20-05",
   "https://www.ledauphine.com/culture-loisirs/2025/05/17/c-est-la-fete-du-fromage",
   "https://www.ledauphine.com/defense-guerre-conflit/2023/09/29/eleves-professeurs-et-militaires-retirent-des-kilos-de-dechets-du-toulourenc",
   "https://www.ledauphine.com/economie/2023/05/30/le-gaec-de-la-bellimure-obtient-la-medaille-d-or-banon-2023",
@@ -557,6 +617,9 @@
   "https://www.servicehistorique.sga.defense.gouv.fr/ark/1444895",
   "https://www.servicehistorique.sga.defense.gouv.fr/ark/578692",
   "https://www.site.ac-aix-marseille.fr/clg-banon/",
+  "https://www.site.ac-aix-marseille.fr/clg-banon/spip",
+  "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Ceremonie-commemorative-autour-du-11-novembre.html",
+  "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Les-elus-a-la-rencontre-des-collegiens-de-la-classe-memoire-defense-citoyennete.html",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Nouvel-article-No-52.html",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Presentation-de-l-etablissement.html",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/spip.php?lang=fr&page=plan",
@@ -564,8 +627,6 @@
   "https://www.trombi.com/Ecoles/Banon/College/Charles-Vial-de-Banon-S-2U4D-S"
  ],
  "etablissement": "Collège du Pays de Banon (Banon)",
- "referents_cites": [
-  "Devrieux Corinne"
- ],
- "unite_citee": "2e REG (Saint-Christol)"
+ "referents_cites": "Devrieux Corinne",
+ "unite_citee": "2e REG (Saint‑Christol)"
 }
