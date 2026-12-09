@@ -133,6 +133,18 @@ window.CDSG_ACTUS = [
   "ville": "Orange"
  },
  {
+  "date": "2026-11-13",
+  "type": "ceremonie",
+  "titre": "Cérémonie commémorative du 11 novembre",
+  "resume": "Le 13 novembre 2026, la classe défense du Collège Marcel André, encadrée par M. Maurin et M. Borghini, a organisé une cérémonie commémorative du 11 novembre avec lectures, diaporama et la présence de représentants du souvenir français, de la gendarmerie, des pompiers et du rectorat.",
+  "source": "https://www.site.ac-aix-marseille.fr/clg-andre/spip/Ceremonie-commemorative-de-l-armistice-du-11-novembre.html",
+  "image": null,
+  "site": "site.ac-aix-marseille.fr",
+  "fiche": "college-marcel-andre-seyne-les-alpes",
+  "etab": "Collège Marcel André",
+  "ville": "Seyne-les-Alpes"
+ },
+ {
   "date": "2026-11-12",
   "type": "ceremonie",
   "titre": "Remise du drapeau de l’association ACPG‑CATM",
@@ -275,17 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "mfr-de-lambesc-3e-lambesc",
   "etab": "MFR de Lambesc (3e)",
   "ville": "Lambesc"
- },
- {
-  "date": "2026-11-09",
-  "type": "sortie",
-  "titre": "Immersion auprès de son unité marraine",
-  "resume": "La classe Défense du Collège Joseph Roumanille a réalisé une immersion auprès de son unité marraine, encadrée par Gaëlle Raffaelli.",
-  "source": "https://www.site.ac-aix-marseille.fr/clg-roumanille/spip/La-classe-Defense-du-college-Roumanille-en-immersion-aupres-de-son-unite.html",
-  "image": null,
-  "site": "site.ac-aix-marseille.fr",
-  "fiche": "college-joseph-roumanille-avignon",
-  "etab": "Collège Joseph Roumanille",
-  "ville": "Avignon"
  }
 ];

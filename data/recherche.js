@@ -1441,20 +1441,26 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-pierre-gilles-de-gennes-digne-les-bains": {
-  "date": "20/11/2026",
-  "nb": 10,
+  "date": "09/12/2026",
+  "nb": 12,
   "photo": {
    "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/57O-x8UIVk7DL7Ld-er3B2pLIkY=/0x0:1280x720/1280x0/images/Une-nouvelle-classe-defense-a-Digne-Les-Bains-1040649.jpg",
    "source": "https://www.bfmtv.com/bfm-dici/replay-emissions/bonjour-dici/une-nouvelle-classe-defense-a-digne-les-bains_VN-202106040071.html",
    "manuel": false
   },
-  "derniere_activite": "2022-09-01",
+  "derniere_activite": "2026-09-28",
   "derniers": {
    "sortie": {
     "date": null,
     "titre": "Visite de la classe de seconde option défense",
     "resume": "Le 19 mai, la classe de seconde option défense du lycée Pierre‑Gilles de Gennes a reçu la visite de la Gendarmerie des Alpes de Haute‑Provence.",
     "source": "https://www.facebook.com/GendarmerieAlpesDeHauteProvence/posts/visite-de-la-classe-de-seconde-option-defensece-19-mai-la-classe-de-2nde-option-/1309086378076281"
+   },
+   "ceremonie": {
+    "date": "2026-09-28",
+    "titre": "Présentation des armées",
+    "resume": "Le mardi 28 septembre, les élèves ont participé à la présentation des armées, testant leurs connaissances en histoire‑géographie et culture générale.",
+    "source": "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/Topographie-et-CO-au-programme-de-la-classe-Defense.html"
    },
    "convention": {
     "date": "2022-09-01",
@@ -1471,14 +1477,16 @@ window.CDSG_WEB = {
   },
   "distinctions": [],
   "sources": [
+   "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/Topographie-et-CO-au-programme-de-la-classe-Defense.html",
    "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-pierre-gilles-de-gennes-04.html",
    "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/La-classe-Defense-est-creee.html",
+   "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/La-Provence-13062021-_-Classe-Defense.html",
    "https://www.facebook.com/BFMDICI/videos/une-nouvelle-classe-d%C3%A9fense-%C3%A0-digne-les-bains/567955724367491",
    "https://www.bfmtv.com/bfm-dici/replay-emissions/bonjour-dici/une-nouvelle-classe-defense-a-digne-les-bains_VN-202106040071.html",
    "https://www.facebook.com/GendarmerieAlpesDeHauteProvence/posts/visite-de-la-classe-de-seconde-option-defensece-19-mai-la-classe-de-2nde-option-/1309086378076281",
    "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/"
   ],
-  "resume": "La classe « Défense & Citoyenneté »"
+  "resume": "La classe Défense du lycée Pierre‑Gilles de Gennes a participé le 28 septembre 2026 à la présentation des armées, où les élèves ont testé leurs connaissances en histoire‑géographie et culture générale. Elle entretient des partenariats avec les forces armées"
  },
  "lpp-latecoere-istres": {
   "date": "22/11/2026",
@@ -1790,8 +1798,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-jean-giono-manosque": {
-  "date": "20/11/2026",
-  "nb": 25,
+  "date": "09/12/2026",
+  "nb": 29,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/11/11/les-classes-cdsg-du-college-giono-ont-participe-a-la-ceremonie-aux-monuments-aux-morts-1762883413_43f850c843196d7f850c843197cf85v_.jpg",
    "source": "https://www.laprovence.com/article/societe/1080358257656814/11-novembre-les-eleves-du-college-jean-giono-dorange-rendent-hommage-aux-poilus",
@@ -1844,7 +1852,8 @@ window.CDSG_WEB = {
     "source": "https://www.facebook.com/nonauharcelementalecole/posts/prix-cycle-3-bravo-au-coll%C3%A8ge-jean-giono-de-lacad%C3%A9mie-de-nice-nonauharcelement/3148014958609454",
     "verifie": "a_confirmer",
     "sources": [
-     "https://www.facebook.com/nonauharcelementalecole/posts/prix-cycle-3-bravo-au-coll%C3%A8ge-jean-giono-de-lacad%C3%A9mie-de-nice-nonauharcelement/3148014958609454"
+     "https://www.facebook.com/nonauharcelementalecole/posts/prix-cycle-3-bravo-au-coll%C3%A8ge-jean-giono-de-lacad%C3%A9mie-de-nice-nonauharcelement/3148014958609454",
+     "https://fr.linkedin.com/posts/academie-d-aix-marseille_grande-fiert%C3%A9-au-coll%C3%A8ge-jean-giono-dorange-activity-7308071412689178624-n-5r"
     ]
    },
    {
@@ -2307,8 +2316,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée professionnel Pierre‑Paul Saint‑André a officialisé son partenariat le 29 août 2022 en signant une convention avec l’unité marraine du 1er REC. Auparavant, les élèves avaient participé le 11 juin 2022 à une immersion au sein des services de l’État, organisée par la préfecture. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
  },
  "lp-martin-bret-manosque": {
-  "date": "20/11/2026",
-  "nb": 3,
+  "date": "09/12/2026",
+  "nb": 6,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/A2378B2D-CD19-4A06-A676-D47BF8B6643A/FB1200/photo-1782580617.jpg",
    "source": "https://www.ledauphine.com/education/2026/06/27/concours-national-de-la-resistance-les-jeunes-laureats-recompenses",
@@ -2321,6 +2330,12 @@ window.CDSG_WEB = {
     "titre": "Concours national de la Résistance : les jeunes lauréats récompensés",
     "resume": "Le 27 /06 /2026, les élèves du lycée professionnel Martin‑Bret de Manosque ont été désignés lauréats bas‑Alpins du Concours national de la Résistance, distinction attribuée à la classe défense.",
     "source": "https://www.ledauphine.com/education/2026/06/27/concours-national-de-la-resistance-les-jeunes-laureats-recompenses"
+   },
+   "sortie": {
+    "date": "2018-05-27",
+    "titre": "Visite de la frégate Auvergne",
+    "resume": "Dans le même déplacement à Toulon, les collégiens ont découvert la frégate Auvergne, renforçant leur connaissance du milieu naval.",
+    "source": "https://www.laprovence.com/article/papier/4991585/la-parole-a-la-defense-pour-les-collegiens-de-giono.html"
    },
    "convention": {
     "date": "2022-09-01",
@@ -2350,9 +2365,10 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.ledauphine.com/education/2026/06/27/concours-national-de-la-resistance-les-jeunes-laureats-recompenses",
    "https://www.bfmtv.com/bfm-dici/replay-emissions/bonjour-dici/manosque-des-lyceens-derriere-la-confection-de-plaques-commemoratives_VN-202404050463.html",
-   "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-professionnel-louis-martin-bret-lycee-des-metiers-de-lhotellerie-restauration-des-secteurs-tertiaire-et-industriel-04.html"
+   "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-professionnel-louis-martin-bret-lycee-des-metiers-de-lhotellerie-restauration-des-secteurs-tertiaire-et-industriel-04.html",
+   "https://www.laprovence.com/article/papier/4991585/la-parole-a-la-defense-pour-les-collegiens-de-giono.html"
   ],
-  "resume": "La classe défense du lycée professionnel Martin‑Bret de Manosque a été désignée lauréate bas‑Alpins du Concours national de la Résistance le 27 juin 2026. Depuis 2024, les élèves réalisent des projets de mémoire, dont la confection"
+  "resume": "En juin 2026, la classe défense du lycée professionnel Martin‑Bret de Manosque a été désignée la"
  },
  "lycee-philippe-de-girard-avignon": {
   "date": "07/12/2026",
@@ -2613,7 +2629,7 @@ window.CDSG_WEB = {
   "resume": "Le collège des Hautes Vallées (Guillestre) a créé une classe défense pour les élèves de 3e, afin de les initier aux métiers de l’armée, comme indiqué dans un article de Réunion la 1ère"
  },
  "college-itard-oraison": {
-  "date": "20/11/2026",
+  "date": "09/12/2026",
   "nb": 24,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/A2378B2D-CD19-4A06-A676-D47BF8B6643A/FB1200/photo-1782580617.jpg",
@@ -2997,14 +3013,14 @@ window.CDSG_WEB = {
   "resume": "La convention de partenariat pour la classe Défense et Sécurité Globales du collège Charles‑de‑Gaulle d’Apt a été renouvelée en décembre 2025. Le 2e Régiment Étranger de Génie de Saint‑Christol reste l’unité marraine, tandis que Mme Fageot est la professeure référente et Mme Arnaud encadre vingt élèves de 4ᵉ et 3ᵉ autour d’un projet éducatif et citoyen. Aucun prix ou distinction n’est mentionné dans les éléments fournis."
  },
  "college-marcel-andre-seyne-les-alpes": {
-  "date": "21/11/2026",
-  "nb": 15,
+  "date": "09/12/2026",
+  "nb": 17,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/25/un-bel-echange-transgenerationnel-sur-les-traces-du-debarquement-en-provence-1750845340_c0fbd7dc30586c4fbd7dc3058c8fbdv_.jpg",
    "source": "https://www.laprovence.com/article/region/7113780774025414/des-eleves-du-college-marcel-andre-de-seyne-les-alpes-sur-les-traces-du-debarquement-en-provence",
    "manuel": false
   },
-  "derniere_activite": "2026-11-06",
+  "derniere_activite": "2026-11-13",
   "derniers": {
    "sortie": {
     "date": "2025-06-25",
@@ -3013,10 +3029,10 @@ window.CDSG_WEB = {
     "source": "https://www.laprovence.com/article/region/7113780774025414/des-eleves-du-college-marcel-andre-de-seyne-les-alpes-sur-les-traces-du-debarquement-en-provence"
    },
    "ceremonie": {
-    "date": "2026-11-06",
-    "titre": "Invitation à la cérémonie commémorative de l’armistice du 11 novembre 1918",
-    "resume": "Le collège Marcel André invite les élèves et les familles à la cérémonie du 11 novembre 2026 commémorant l’armistice de 1918.",
-    "source": "https://www.site.ac-aix-marseille.fr/clg-andre/spip/"
+    "date": "2026-11-13",
+    "titre": "Cérémonie commémorative du 11 novembre",
+    "resume": "Le 13 novembre 2026, la classe défense du Collège Marcel André, encadrée par M. Maurin et M. Borghini, a organisé une cérémonie commémorative du 11 novembre avec lectures, diaporama et la présence de représentants du souvenir français, de la gendarmerie, des pompiers et du rectorat.",
+    "source": "https://www.site.ac-aix-marseille.fr/clg-andre/spip/Ceremonie-commemorative-de-l-armistice-du-11-novembre.html"
    },
    "convention": {
     "date": "2024-09",
@@ -3033,6 +3049,7 @@ window.CDSG_WEB = {
   },
   "distinctions": [],
   "sources": [
+   "https://www.site.ac-aix-marseille.fr/clg-andre/spip/Ceremonie-commemorative-de-l-armistice-du-11-novembre.html",
    "https://www.site.ac-aix-marseille.fr/clg-andre/spip/",
    "https://www.laprovence.com/article/region/7113780774025414/des-eleves-du-college-marcel-andre-de-seyne-les-alpes-sur-les-traces-du-debarquement-en-provence",
    "https://www.site.ac-aix-marseille.fr/clg-andre/spip/Classe-defense.html",
@@ -3041,7 +3058,7 @@ window.CDSG_WEB = {
    "https://www.instagram.com/p/DWq7GrfjPAt",
    "https://www.ledauphine.com/haute-provence/2015/02/20/la-responsabilite-penale-des-mineurs-expliquee-aux-collegiens"
   ],
-  "resume": "La classe Défense du collège Marcel André"
+  "resume": "La classe défense du Collège Marcel André a organisé, le 13 novembre"
  },
  "lycee-joliot-curie-aubagne": {
   "date": "23/11/2026",
