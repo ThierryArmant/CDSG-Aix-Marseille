@@ -82,6 +82,63 @@
    "trouve_le": "2026-11-21"
   },
   {
+   "type": "sortie",
+   "date": "2026-06-17",
+   "titre": "Visite du SDIS de Gap",
+   "extrait": "Visite du SDIS (Service Départemental d’Incendie et de Secours) de Gap",
+   "resume": "Le groupe défense a visité le SDIS de Gap le 17 juin 2026, rencontrant les professionnels du secours.",
+   "source": "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/",
+   "page": "Une année d'immersion et de découvertes - Lycée Poutrain",
+   "site": "Lycée professionnel privé Pierre et Louis Poutrain",
+   "trouve_le": "2026-12-10"
+  },
+  {
+   "type": "sortie",
+   "date": "2026",
+   "titre": "Visite du 4e Régiment de Chasseurs",
+   "extrait": "visite de la base du 4ème Régiment de Chasseurs (4e RC)",
+   "resume": "Les élèves du groupe défense ont visité la base du 4e RC, officialisant un partenariat avec l’établissement.",
+   "source": "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/",
+   "page": "Une année d'immersion et de découvertes - Lycée Poutrain",
+   "site": "Lycée professionnel privé Pierre et Louis Poutrain",
+   "image": "https://lyceepoutrain.fr/wp-content/uploads/2026/06/PXL_20251210_135557181-1-1024x771.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-10"
+  },
+  {
+   "type": "partenaire",
+   "date": "2026",
+   "titre": "Partenariat avec le 2ème Escadron",
+   "extrait": "les élèves ont fait la connaissance du 2ème Escadron, l’unité qui parrainera et accompagnera les groupes défense",
+   "resume": "Le 2ème Escadron du 4e RC devient l’unité marraine du groupe défense du lycée Poutrain.",
+   "source": "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/",
+   "page": "Une année d'immersion et de découvertes - Lycée Poutrain",
+   "site": "Lycée professionnel privé Pierre et Louis Poutrain",
+   "trouve_le": "2026-12-10"
+  },
+  {
+   "type": "sortie",
+   "date": "2026",
+   "titre": "Délégation de la 2ème division",
+   "extrait": "les élèves ont eu l’honneur d’accueillir une délégation de la 2ème division directement au sein de l’établissement",
+   "resume": "Une délégation de la 2ème division s’est rendue au lycée pour un temps d’échange direct avec les élèves du groupe défense.",
+   "source": "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/",
+   "page": "Une année d'immersion et de découvertes - Lycée Poutrain",
+   "site": "Lycée professionnel privé Pierre et Louis Poutrain",
+   "trouve_le": "2026-12-10"
+  },
+  {
+   "type": "sortie",
+   "date": "2026",
+   "titre": "Visite du Musée des Troupes de Montagne",
+   "extrait": "visite culturelle et historique au Musée des Troupes de Montagne, situé à Grenoble",
+   "resume": "Les élèves ont découvert le patrimoine militaire au Musée des Troupes de Montagne à Grenoble.",
+   "source": "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/",
+   "page": "Une année d'immersion et de découvertes - Lycée Poutrain",
+   "site": "Lycée professionnel privé Pierre et Louis Poutrain",
+   "trouve_le": "2026-12-10"
+  },
+  {
    "type": "article",
    "date": "2025-03-15",
    "titre": "Le groupe défense du lycée Poutrain en entraînement de survie avec le 4e RCH",
@@ -104,6 +161,28 @@
    "page": "Le groupe défense en entrainement de survie en milieu montagnard - Lycée professionnel Privé Pierre et Louis Poutrain",
    "site": "Lycée professionnel Privé Pierre et Louis Poutrain",
    "trouve_le": "2026-11-21"
+  },
+  {
+   "type": "projet",
+   "date": "2023-08-31",
+   "titre": "CLASSE DEFENSE",
+   "extrait": "CLASSE DEFENSE 2 690.00",
+   "resume": "Le compte de résultat de l'exercice 2023 indique une ligne « CLASSE DEFENSE » d'un montant de 2 690 €.",
+   "source": "https://www.journal-officiel.gouv.fr/telechargements/ASSOCIATIONS/DCA/PDF/2023/3108/782449110_31082023.pdf",
+   "page": "782449110_31082023.pdf",
+   "site": "journal-officiel.gouv.fr (PDF)",
+   "trouve_le": "2026-12-10"
+  },
+  {
+   "type": "projet",
+   "date": "2023-08-31",
+   "titre": "PROJET CLASSE DEFENSE",
+   "extrait": "PROJET CLASSE DEFENSE 1 270.00",
+   "resume": "Une dépense de 1 270 € est enregistrée sous « PROJET CLASSE DEFENSE » dans les charges de 2023.",
+   "source": "https://www.journal-officiel.gouv.fr/telechargements/ASSOCIATIONS/DCA/PDF/2023/3108/782449110_31082023.pdf",
+   "page": "782449110_31082023.pdf",
+   "site": "journal-officiel.gouv.fr (PDF)",
+   "trouve_le": "2026-12-10"
   },
   {
    "type": "projet",
@@ -174,6 +253,17 @@
    "site": "Annuaire de l’éducation",
    "image": "https://annuaire-education.fr/partage.png",
    "trouve_le": "2026-11-11"
+  },
+  {
+   "type": "ceremonie",
+   "date": null,
+   "titre": "Cérémonie d'ouverture de la classe défense",
+   "extrait": "Cérémonie d'ouverture de la classe défense au lycée Poutrain.",
+   "resume": "Le lycée Poutrain a organisé une cérémonie d'ouverture de sa classe défense.",
+   "source": "https://www.instagram.com/p/Cl8x2oLsULI",
+   "page": "Cérémonie d'ouverture de la classe défense au lycée Poutrain.",
+   "site": "instagram.com (extrait public)",
+   "trouve_le": "2026-12-10"
   }
  ],
  "recherches": [
@@ -191,6 +281,11 @@
    "date": "2026-11-21",
    "pages": 25,
    "nouveaux": 10
+  },
+  {
+   "date": "2026-12-10",
+   "pages": 20,
+   "nouveaux": 8
   }
  ],
  "exclus": [],
@@ -208,19 +303,33 @@
   "https://lyceepoutrain.fr/le-groupe-defense-en-entrainement-de-survie-en-milieu-montagnard/",
   "https://lyceepoutrain.fr/trois-eleves-du-lycee-poutrain-recompenses-par-le-prix-de-lhonneur-en-action",
   "https://lyceepoutrain.fr/trois-eleves-du-lycee-poutrain-recompenses-par-le-prix-de-lhonneur-en-action/",
+  "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee",
   "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/",
   "https://tavily.com/knowledge/company/3RPUyUy6CVb8",
   "https://tavily.com/knowledge/company/7SJ9CmzVNJTG",
   "https://viadeo.journaldunet.com/p/franck-montagnon-260353",
+  "https://www.colsbleus.defense.gouv.fr/sites/default/files/2018-12/SIRPAMER_COLB_1967_985-compressed.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/art-patrimoine-terre/DELPAT_20220428_Lycee_militaire_Saint-Cyr_Pol_Lapeyre.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/ministere-armees/LPM%2024-30%20LOIRE-ATLANTIQUE.pdf",
+  "https://www.dircam.dsae.defense.gouv.fr/images/Stories/Doc/MIAC1/miac1_saint_etienne_lfmh.pdf",
   "https://www.doresetdeja-architectes.com/projets/equipements/r%C3%A9novation-internat-1/",
+  "https://www.ekole.fr/nos-realisations/brochure-lycee-professionnel-pierre-et-louis-poutrain",
   "https://www.facebook.com/100065134805156/mentions",
   "https://www.facebook.com/100065134805156/posts/1405652601615887",
   "https://www.facebook.com/100065134805156/posts/7215ee9c/1405651571615990",
+  "https://www.facebook.com/100065134805156/posts/toutes-nos-f%C3%A9licitations-%C3%A0-tristan-r%C3%A9compens%C3%A9-au-niveau-national-du-prix-de-lhon/1514529250728221",
   "https://www.facebook.com/100065134805156/videos/lyc%C3%A9e-pierre-et-louis-poutrain/2435467596684637",
   "https://www.facebook.com/100065134805156?locale=ka_GE",
+  "https://www.facebook.com/61562491241503/posts/jai-eu-le-plaisir-de-rencontrer-les-%C3%A9quipes-p%C3%A9dagogiques-et-les-%C3%A9l%C3%A8ves-du-lyc%C3%A9e/122159862074416374",
+  "https://www.facebook.com/lpjeanrostand/posts/le-10-novembre-le-lyc%C3%A9e-se-mobilise-autour-dune-c%C3%A9r%C3%A9monie-de-comm%C3%A9morationde-la-/1808319901298368",
   "https://www.facebook.com/p/Lyc%C3%A9e-Professionnel-Pierre-et-Louis-Poutrain-100065134805156",
+  "https://www.facebook.com/prefet05/posts/un-exercice-militaire-dampleur-dans-les-hautes-alpes-jeudi-10-septembre-jeudi-10/1385454557096879",
+  "https://www.facebook.com/sisteronalpesprovencales/posts/%F0%9D%97%9F%F0%9D%97%AE-%F0%9D%97%99%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%BA%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%9D%F0%9D%97%AE%F0%9D%98%80%F0%9D%98%80%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%AE-%F0%9D%97%AF%F0%9D%97%B2%F0%9D%98%80%F0%9D%97%BC%F0%9D%97%B6%F0%9D%97%BB-%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%98%83%F0%9D%97%BC%F0%9D%98%82%F0%9D%98%80-la-ferme-des-jassines-situ%C3%A9-%C3%A0-moydans-par/1624580199683170",
   "https://www.hautes-alpes.gouv.fr/Actualites/Actualites-des-services-de-l-Etat/Journee-nationale-de-lutte-contre-le-harcelement",
   "https://www.instagram.com/lpppoutrain",
+  "https://www.instagram.com/p/Cl8x2oLsULI",
+  "https://www.instagram.com/p/Df7JbTIDpoC",
+  "https://www.journal-officiel.gouv.fr/telechargements/ASSOCIATIONS/DCA/PDF/2023/3108/782449110_31082023.pdf",
   "https://www.laprovence.com/article/echoplanete/3930336/fiche-metier-chauffagiste-fabrice-met-du-soleil-dans-ses-chaudieres.html",
   "https://www.laprovence.com/article/edition-alpes/3999289/le-centre-jean-escudie-a-ouvert-ses-portes-aux-visiteurs.html",
   "https://www.laprovence.com/article/edition-arles/2946971/florian-recoit-un-prix-de-la-legion-dhonneur.html",
@@ -229,24 +338,30 @@
   "https://www.laprovence.com/article/edition-salon/3235357/le-lycee-saint-jean-tourne-vers-linternational.html",
   "https://www.laprovence.com/article/publicite/4787684/un-nouvel-ensemble-scolaire-a-salon-de-provence.html",
   "https://www.laprovence.com/article/societe/62307497210982/dans-les-etablissements-scolaires-du-secondaire-de-gemenos-pas-de-smartphones-mais-des-projets",
+  "https://www.ledauphine.com/edition-gap-alpes-du-sud/2020/06/07/portes-ouvertes-sur-rendez-vous-au-lycee-poutrain",
   "https://www.ledauphine.com/education/2022/12/11/la-seule-classe-defense-du-departement-au-lycee-poutrain",
   "https://www.ledauphine.com/education/2023/03/27/avec-et-pour-les-eleves-le-lycee-poutrain-se-renouvelle",
   "https://www.ledauphine.com/education/2023/11/30/les-eleves-du-lycee-poutrain-realisent-les-trophees-de-l-agriculture-2023",
   "https://www.ledauphine.com/education/2024/02/03/qui-seront-les-meilleurs-eleves",
   "https://www.ledauphine.com/education/2024/11/13/le-groupe-defense-du-lycee-poutrain-fait-sa-premiere-au-4e-rch",
   "https://www.ledauphine.com/education/2025/03/27/les-eleves-du-lycee-poutrain-realisent-les-trophees-de-competition-d-escalade",
+  "https://www.ledauphine.com/education/2025/10/10/au-lycee-poutrain-une-formation-aux-energies-renouvelables",
   "https://www.ledauphine.com/education/2025/12/02/le-lycee-poutrain-a-ouvert-ses-portes",
   "https://www.ledauphine.com/education/2026/02/05/le-lycee-poutrain-ouvre-ses-portes-ce-samedi",
   "https://www.ledauphine.com/education/2026/02/08/portes-ouvertes-du-lycee-poutrain-une-frequentation-record",
   "https://www.ledauphine.com/education/2026/09/05/au-lycee-poutrain-une-rentree-servie-sur-un-plateau",
   "https://www.ledauphine.com/education/2026/10/16/les-eleves-du-lycee-poutrain-dans-les-coulisses-du-btp",
+  "https://www.ledauphine.com/education/2026/11/15/au-lycee-poutrain-une-expo-pour-s-approprier-l-histoire",
+  "https://www.ledauphine.com/hautes-alpes/2018/03/16/temoignage-symbolique-au-lycee-poutrain",
   "https://www.ledauphine.com/hautes-alpes/2019/09/05/le-lycee-poutrain-s-ouvre-a-l-international",
   "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-professionnel-prive-pierre-et-louis-poutrain-05.html",
   "https://www.linternaute.com/ville/lycee/lycee-professionnel-pierre-et-louis-poutrain/lycee-0050039R",
+  "https://www.linternaute.com/ville/lycee/saint-jean-saint-nicolas/ville-05145",
+  "https://www.memoiredeshommes.defense.gouv.fr/actualites-culturelles-2/actualites-archivees/actualites-archivees-2021/musees-et-services-darchives/journeesdupatrimoine-j-4--focus-sur-5-nouveaux-sites",
   "https://www.metiers-foret-bois.org/etablissement/lycee-professionnel-prive-poutrain",
   "https://www.net1901.org/association/CREAJEUNES,764917.html"
  ],
  "etablissement": "LPP Poutrain (Saint-Jean-Saint-Nicolas)",
  "referents_cites": "Marie‑Cécile Thomas",
- "unite_citee": "4e Régiment de chasseurs"
+ "unite_citee": "2ème Escadron (4e Régiment de Chasseurs)"
 }

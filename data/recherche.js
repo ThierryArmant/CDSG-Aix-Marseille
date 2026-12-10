@@ -368,11 +368,17 @@ window.CDSG_WEB = {
   ]
  },
  "college-d-altitude-vauban-briancon": {
-  "date": "21/11/2026",
-  "nb": 8,
+  "date": "10/12/2026",
+  "nb": 9,
   "photo": null,
   "derniere_activite": "2026-11-19",
   "derniers": {
+   "distinction": {
+    "date": "2026-03-19",
+    "titre": "Participation au Prix Armées Zone Ouest 2025-2026",
+    "resume": "Le Collège Vauban de Briançon a annoncé le 19 mars 2026 le lancement de sa participation au Prix Armées Zone Ouest 2025‑2026, concours dédié aux projets de défense.",
+    "source": "https://www.facebook.com/100090451230218/posts/s%C3%A9curit%C3%A9ce-jeudi-19-mars-2026-le-coll%C3%A8ge-vauban-de-brian%C3%A7on-%C3%A0-linitiative-du-pro/896696980022002"
+   },
    "ceremonie": {
     "date": "2023-11-08",
     "titre": "Hommage aux poilus",
@@ -392,9 +398,21 @@ window.CDSG_WEB = {
     "source": "https://www.site.ac-aix-marseille.fr/clg-vauban/spip/"
    }
   },
-  "distinctions": [],
+  "distinctions": [
+   {
+    "date": "2026-03-19",
+    "titre": "Participation au Prix Armées Zone Ouest 2025-2026",
+    "resume": "Le Collège Vauban de Briançon a annoncé le 19 mars 2026 le lancement de sa participation au Prix Armées Zone Ouest 2025‑2026, concours dédié aux projets de défense.",
+    "source": "https://www.facebook.com/100090451230218/posts/s%C3%A9curit%C3%A9ce-jeudi-19-mars-2026-le-coll%C3%A8ge-vauban-de-brian%C3%A7on-%C3%A0-linitiative-du-pro/896696980022002",
+    "verifie": "a_confirmer",
+    "sources": [
+     "https://www.facebook.com/100090451230218/posts/s%C3%A9curit%C3%A9ce-jeudi-19-mars-2026-le-coll%C3%A8ge-vauban-de-brian%C3%A7on-%C3%A0-linitiative-du-pro/896696980022002"
+    ]
+   }
+  ],
   "sources": [
    "https://www.site.ac-aix-marseille.fr/clg-vauban/spip/",
+   "https://www.facebook.com/100090451230218/posts/s%C3%A9curit%C3%A9ce-jeudi-19-mars-2026-le-coll%C3%A8ge-vauban-de-brian%C3%A7on-%C3%A0-linitiative-du-pro/896696980022002",
    "https://www.facebook.com/villedebriancon/posts/la-le%C3%A7on-de-citoyennet%C3%A9-des-coll%C3%A9giens-brian%C3%A7onnaisles-7-et-8-novembre-180-coll%C3%A9/2621077484643772",
    "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-polyvalent-daltitude-05.html",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-climatique-vauban-05.html"
@@ -1554,7 +1572,7 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-des-metiers-sevigne-gap": {
-  "date": "21/11/2026",
+  "date": "10/12/2026",
   "nb": 6,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/FB1DB2D6-E4CC-4D1A-A44E-A34B93511F24/FB1200/photo-1673721988.jpg",
@@ -3391,8 +3409,8 @@ window.CDSG_WEB = {
   "resume": "En septembre 2022, la classe défense du Collège Grande Bastide a signé une convention d’atelier défense, l’unité BMPM étant désignée comme marraine. Elle a ensuite participé à la compétition « Prix armées zone Sud », où elle était l’une des 14 classes de la zone à concourir. Aucun autre prix ou distinction n’est mentionné dans les éléments de veille."
  },
  "lpp-poutrain-saint-jean-saint-nicolas": {
-  "date": "21/11/2026",
-  "nb": 13,
+  "date": "10/12/2026",
+  "nb": 21,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/D8455D69-3EA7-4423-9FF2-7130B7140BF9/FB1200/photo-1670782070.jpg",
    "source": "https://www.ledauphine.com/education/2022/12/11/la-seule-classe-defense-du-departement-au-lycee-poutrain",
@@ -3405,6 +3423,12 @@ window.CDSG_WEB = {
     "titre": "Accueil d’une délégation de la 2e division",
     "resume": "Une délégation de la 2e division s’est rendue au lycée pour échanger avec les élèves du groupe défense.",
     "source": "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/"
+   },
+   "ceremonie": {
+    "date": null,
+    "titre": "Cérémonie d'ouverture de la classe défense",
+    "resume": "Le lycée Poutrain a organisé une cérémonie d'ouverture de sa classe défense.",
+    "source": "https://www.instagram.com/p/Cl8x2oLsULI"
    },
    "convention": {
     "date": "2022-12-11",
@@ -3432,9 +3456,9 @@ window.CDSG_WEB = {
    "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/",
    "https://lyceepoutrain.fr/le-groupe-defense-au-sdis/",
    "https://lyceepoutrain.fr/le-groupe-defense-en-entrainement-de-survie-en-milieu-montagnard/",
+   "https://www.journal-officiel.gouv.fr/telechargements/ASSOCIATIONS/DCA/PDF/2023/3108/782449110_31082023.pdf",
    "https://www.ledauphine.com/education/2022/12/11/la-seule-classe-defense-du-departement-au-lycee-poutrain",
-   "https://www.laprovence.com/article/echoplanete/3930336/fiche-metier-chauffagiste-fabrice-met-du-soleil-dans-ses-chaudieres.html",
-   "https://lyceepoutrain.fr"
+   "https://www.laprovence.com/article/echoplanete/3930336/fiche-metier-chauffagiste-fabrice-met-du-soleil-dans-ses-chaudieres.html"
   ],
   "resume": "Le groupe Défense du lycée Pierre‑et‑Louis Poutrain a clôturé son « année d’immersion et de découvertes » le 24 juin 2026, avec notamment la visite du Musée des Troupes de Montagne à Grenoble et l’accueil d’une délégation de la 2ᵉ division. Depuis la signature d’une convention le 11 décembre 2022, le 4ᵉ Rég"
  },
@@ -3527,8 +3551,8 @@ window.CDSG_WEB = {
   "resume": "Le 11 novembre 2026, les élèves de la classe Défense du collège Jean Jaurès ont participé à la cérémonie commémorative du devoir de mémoire organisée par la commune de Peyrolles‑en‑Provence. En juin 2023, la classe a reçu le 2ᵉ prix d’honneur des Armées Zone Sud. Depuis le 9 septembre 2022, l"
  },
  "college-les-garcins-briancon": {
-  "date": "21/11/2026",
-  "nb": 35,
+  "date": "10/12/2026",
+  "nb": 36,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/762D3FE6-FDC0-4973-8ADE-A4AF1415F720/FB1200/photo-1793989579.jpg",
    "source": "https://www.ledauphine.com/societe/2026/11/06/la-classe-defense-se-prepare-pour-le-11-novembre",
@@ -3576,9 +3600,9 @@ window.CDSG_WEB = {
    "https://www.ledauphine.com/societe/2026/04/06/des-militaires-du-4-sup-e-sup-rch-en-visite-au-college-les-garcins",
    "https://www.ledauphine.com/societe/2025/10/04/la-classe-defense-des-garcins-au-fort-du-randouillet",
    "https://www.facebook.com/Gendarmeriedeshautesalpes/posts/prise-de-commandement-ccie-brian%C3%A7onpr%C3%A9sentez-armeslors-dune-c%C3%A9r%C3%A9monie-militaire-/941981761304436",
-   "https://www.ledauphine.com/societe/2024/01/19/les-eleves-de-la-nouvelle-classe-defense-au-contact-des-valeurs-republicaines"
+   "https://www.sudeduc05.org/wp-content/uploads/2026/04/tract-militarisation-v3.pdf"
   ],
-  "resume": "La classe défense du collège Les Garcins a repris les cours le 24 septembre 2026 avec une vingtaine d’élèves de troisième encadrés par les enseignants Bastien Bertolino et Karine Payen."
+  "resume": "La classe défense du collège Les Garcins a repris les cours le 24 septembre 2026 avec une première séance de 16 élèves, encadr"
  },
  "college-frederic-mistral-rep-port-de-bouc": {
   "date": "05/12/2026",
@@ -3932,7 +3956,7 @@ window.CDSG_WEB = {
   "sources": []
  },
  "college-fernand-leger-berre-l-etang": {
-  "date": "22/11/2026",
+  "date": "10/12/2026",
   "resume": "La classe défense du Collège Fernand Léger a récemment organisé une cérémonie de clôture, accompagnée d’interventions et de visites des différents corps de la défense et de la sécurité. Son unique partenaire déclaré est le Groupement de gendarmerie, unité marraine depuis au moins 201",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/2014/12/17/_iva9477.jpg",
