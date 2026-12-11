@@ -1507,8 +1507,8 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du lycée Pierre‑Gilles de Gennes a participé le 28 septembre 2026 à la présentation des armées, où les élèves ont testé leurs connaissances en histoire‑géographie et culture générale. Elle entretient des partenariats avec les forces armées"
  },
  "lpp-latecoere-istres": {
-  "date": "22/11/2026",
-  "resume": "La classe Défense du lycée professionnel Latécoère d’Istres a été renouvelée le 4 juillet 2024 grâce à une convention signée avec la base aérienne 125 d’Istres, sous la tutelle de la BA 125 et en présence du commandant de l’Escadron de Protection. Depuis, les élèves ont accueilli l’adjudant Anthony Vilain le 4 octobre 2024, ont participé aux Journées Portes Ouvertes de la base et, le 11 novembre 2024, ont visité une exposition au musée de la base aérienne 125 lors d’une cérémonie commémorative. Aucun prix ou distinction n’est mentionné dans les éléments de veille.",
+  "date": "11/12/2026",
+  "resume": "<|start|>assistant",
   "nb": 13,
   "derniere_activite": "2026-10-07",
   "derniers": {
@@ -1699,7 +1699,7 @@ window.CDSG_WEB = {
   ]
  },
  "college-collines-durance-mallemort": {
-  "date": "22/11/2026",
+  "date": "11/12/2026",
   "nb": 10,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2014-06/2014-06-18/20140618_1_2_3_1_1_obj6669670_1.jpg",
@@ -1758,7 +1758,7 @@ window.CDSG_WEB = {
    "https://www.site.ac-aix-marseille.fr/clg-durance/spip/La-classe-defense-passe-dans-le-journal.html",
    "https://www.mallemortdeprovence.com/fr/agenda/commemoration-de-la-fin-de-la-2nde-guerre-mondiale-574"
   ],
-  "resume": "Le 11 novembre 2026, les élèves de la classe défense ont participé à la commémoration à Sainte‑Anne et ont été félicités par la maire d Mallemort, Hélène Gente. En 2014, Anaïs Pauwlak, élève de la classe, a été"
+  "resume": "Le 11 novembre 2026, les élèves de la classe défense du Collège Collines‑Durance ont participé à la commémoration à Sainte‑Anne et ont été félicités par la maire Hélène Gente pour leur engagement citoyen. En 2014, l’élève Anaïs Pauwlak a été lauréate"
  },
  "college-clair-soleil-marseille-14e": {
   "date": "01/12/2026",
@@ -2309,7 +2309,7 @@ window.CDSG_WEB = {
   "resume": "Le 19 novembre 2026, le lycée L’Empéri a inauguré sa classe de défense en présence d’élèves, de représentants de l’É"
  },
  "lpp-saint-andre-marseille-16e": {
-  "date": "22/11/2026",
+  "date": "11/12/2026",
   "nb": 2,
   "photo": null,
   "derniere_activite": "2022-08-29",
@@ -2331,7 +2331,7 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.facebook.com/prefetaube/posts/classed%C3%A9fense-une-immersion-au-c%C5%93ur-de-l%C3%A9tat-jeudi-11-juin-charles-no%C3%AFn-sous-pr%C3%A9/1626614756130626"
   ],
-  "resume": "La classe défense du lycée professionnel Pierre‑Paul Saint‑André a officialisé son partenariat le 29 août 2022 en signant une convention avec l’unité marraine du 1er REC. Auparavant, les élèves avaient participé le 11 juin 2022 à une immersion au sein des services de l’État, organisée par la préfecture. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
+  "resume": "La classe défense du lycée professionnel Pierre‑Paul Saint‑André a officialisé son partenariat le 29 août 2022 en signant une convention avec l’unité marraine du 1er REC. Elle a déjà mené une immersion au cœur des services de l’État le 11 juin 2022, organisée par la préfecture. Aucun prix ou distinction n’est signalé dans les éléments disponibles."
  },
  "lp-martin-bret-manosque": {
   "date": "09/12/2026",
@@ -4067,13 +4067,13 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-alphonse-silve-monteux": {
-  "date": "22/11/2026",
+  "date": "11/12/2026",
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/6B0F49EA-F921-4A2C-8FD2-33DC7CAD8B08/FB1200/photo-1778441283.jpg",
    "source": "https://www.ledauphine.com/societe/2026/05/10/le-comite-de-jumelage-recompense-la-classe-defense-du-college-silve",
    "manuel": false
   },
-  "nb": 14,
+  "nb": 16,
   "derniere_activite": "2026-05-10",
   "derniers": {
    "distinction": {
@@ -4118,6 +4118,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/societe/2230921476116214/monteux-des-collegiens-plonges-dans-l-histoire-du-camp-de-gurs-lors-d-une-journee-solennelle",
    "https://www.ledauphine.com/education/2026/02/08/la-resistance-racontee-dans-une-piece-de-theatre-au-college-silve",
    "https://www.ledauphine.com/societe/2023/05/09/deux-collegiens-ont-ete-promus-porte-drapeaux",
+   "https://www.monteux.fr/mes-infos-quotidiennes/actualites/un-atelier-citoyennete-au-college-silve",
    "https://www.laprovence.com/article/edition-carpentras-comtat/2621653/au-college-silve-les-eleves-de-3e-sinteressent-au-patrimoine.html"
   ]
  },
@@ -4349,8 +4350,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-ubelka-auriol": {
-  "date": "23/11/2026",
-  "resume": "Le collège Ubelka d’Auriol a pour unité marraine la Légion étrangère, via la Maison du légionnaire d’Auriol. Aucun autre élément de veille (activité récente, distinctions ou prix) n’est disponible pour le moment.",
+  "date": "11/12/2026",
+  "resume": "Le collège Ubelka d’Auriol a pour unité marraine la Légion étrangère, via la Maison du légionnaire d’Auriol. Aucun autre élément d’activité récente, de distinction ou de fait marquant n’est fourni dans les données disponibles.",
   "nb": 1,
   "sources": [
    "https://www.journaldesfemmes.fr/maman/ecole/college-ubelka/college-0133510V"
