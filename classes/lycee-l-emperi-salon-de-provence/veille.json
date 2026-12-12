@@ -3,6 +3,28 @@
  "elements": [
   {
    "type": "ceremonie",
+   "date": "2026-11-22",
+   "titre": "Inauguration classe de défense",
+   "extrait": "Le lycée de l’Empéri a inauguré une classe de défense, qui a pour vocation de sensibiliser les élèves volontaires aux questions militaires.",
+   "resume": "Le lycée de l’Empéri a inauguré une classe de défense le 22 novembre 2026, visant à sensibiliser les élèves aux questions militaires.",
+   "source": "https://www.facebook.com/SalonDeProvenceOfficiel/posts/%EF%B8%8F-une-classe-de-d%C3%A9fense-au-lyc%C3%A9e-de-lemp%C3%A9ri-le-lyc%C3%A9e-de-lemp%C3%A9ri-a-inaugur%C3%A9-une-c/1608416647996561",
+   "page": "Ville de Salon de Provence on Facebook: \"🎖️ Une classe de défense au lycée de l’Empéri ! Le lycée de l’Empéri a inauguré une classe de défens…\"",
+   "site": "facebook.com (extrait public)",
+   "trouve_le": "2026-12-12"
+  },
+  {
+   "type": "partenaire",
+   "date": "2026-11-22",
+   "titre": "Partenariat avec la base aérienne",
+   "extrait": "mis en place en partenariat avec la base aérienne.",
+   "resume": "La classe de défense du lycée de l’Empéri est mise en place en partenariat avec la base aérienne locale.",
+   "source": "https://www.facebook.com/SalonDeProvenceOfficiel/posts/%EF%B8%8F-une-classe-de-d%C3%A9fense-au-lyc%C3%A9e-de-lemp%C3%A9ri-le-lyc%C3%A9e-de-lemp%C3%A9ri-a-inaugur%C3%A9-une-c/1608416647996561",
+   "page": "Ville de Salon de Provence on Facebook: \"🎖️ Une classe de défense au lycée de l’Empéri ! Le lycée de l’Empéri a inauguré une classe de défens…\"",
+   "site": "facebook.com (extrait public)",
+   "trouve_le": "2026-12-12"
+  },
+  {
+   "type": "ceremonie",
    "date": "2026-11-19",
    "titre": "Cérémonie d’inauguration de la classe de défense",
    "extrait": "Lors de la cérémonie inaugurale, élèves, représentants de l'Education nationale et de l'Armée ont posé pour la photo souvenir.",
@@ -35,6 +57,17 @@
    "page": "Une classe de défense créée au lycée de l'Empéri à Salon-de-Provence",
    "site": "laprovence.com",
    "trouve_le": "2026-11-23"
+  },
+  {
+   "type": "partenaire",
+   "date": "2026-11-12",
+   "titre": "Partenaires et intervenants",
+   "extrait": "Merci à l’ensemble des participants, partenaires et intervenants qui ont contribué à la réussite de cette cérémonie.",
+   "resume": "Les partenaires, dont le Souvenir français et la base aérienne, ont soutenu l’inauguration de la classe Défense.",
+   "source": "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/Inauguration-Classe-Defense.html",
+   "page": "Inauguration Classe Défense - Lycée L'EmperiAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriq",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-12"
   },
   {
    "type": "ceremonie",
@@ -96,6 +129,17 @@
    "trouve_le": "2026-11-29"
   },
   {
+   "type": "article",
+   "date": "2026",
+   "titre": "Classe défense – Journée Portes Ouvertes",
+   "extrait": "Classe défense Journée Portes Ouvertes - Plaquette de Rentrée 2026",
+   "resume": "Le lycée L'Empéri propose une journée portes ouvertes dédiée à la classe défense, présentée dans la plaquette de rentrée 2026.",
+   "source": "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/spip.php?page=plan&tri_arts=sansnum+titre",
+   "page": "Plan du site Lycée L'EmperiAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les s",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-12"
+  },
+  {
    "type": "projet",
    "date": "2025-2026",
    "titre": "Thème CNRD 2025‑2026",
@@ -118,6 +162,85 @@
    "image": "https://www.anmonm.org/ressources/temp/images/100_1000x1000_926653805_2025181938-le-president-et-le-drapeau.jpg",
    "image_nature": "illustration_article",
    "trouve_le": "2026-11-23"
+  },
+  {
+   "type": "projet",
+   "date": "2024-06-05",
+   "titre": "Devoir de mémoire – passeurs de mémoire",
+   "extrait": "1 000 élèves de Salon-de-Provence engagés pour le devoir de mémoire.",
+   "resume": "Environ 1 000 élèves, dont ceux du lycée L'Empéri, ont été mobilisés pour le projet « passeurs de mémoire ».",
+   "source": "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire",
+   "page": "\"Vous devez être des passeurs de mémoire\" : 1 000 élèves de Salon-de-Provence engagés pour le devoir de mémoire",
+   "site": "laprovence.com",
+   "trouve_le": "2026-12-12"
+  },
+  {
+   "type": "distinction",
+   "date": "2024",
+   "titre": "Cérémonie du concours national de la Résistance et de la Déportation (CNRD)",
+   "extrait": "310 élèves récompensés lors de la cérémonie du concours national de la Résistance et la Déportation des Bouches-du-Rhône.",
+   "resume": "En 2024, le lycée L'Empéri a vu 310 de ses élèves recevoir des prix lors de la cérémonie départementale du CNRD.",
+   "source": "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire",
+   "page": "\"Vous devez être des passeurs de mémoire\" : 1 000 élèves de Salon-de-Provence engagés pour le devoir de mémoire",
+   "site": "laprovence.com",
+   "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=169,trim.height=1119,trim.width=2000/media/2024/06/05/PHOTOCONCOURSRSISTANCE.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-12"
+  },
+  {
+   "type": "ceremonie",
+   "date": "2024",
+   "titre": "Remise des prix du CNRD au lycée L'Empéri",
+   "extrait": "Le lycée l’Empéri accueille la cérémonie de remise des prix du concours national de la Résistance et de la Déportation (CNRD) pour le département.",
+   "resume": "Le lycée a accueilli la cérémonie de remise des prix du CNRD, marquant la participation de ses élèves au concours.",
+   "source": "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire",
+   "page": "\"Vous devez être des passeurs de mémoire\" : 1 000 élèves de Salon-de-Provence engagés pour le devoir de mémoire",
+   "site": "laprovence.com",
+   "trouve_le": "2026-12-12"
+  },
+  {
+   "type": "sortie",
+   "date": "2024",
+   "titre": "Exposition au château et au musée de l’Empéri",
+   "extrait": "exposition au château et au musée de l’Empéri",
+   "resume": "Les élèves ont visité une exposition au Château et au Musée de l’Empéri dans le cadre du devoir de mémoire.",
+   "source": "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire",
+   "page": "\"Vous devez être des passeurs de mémoire\" : 1 000 élèves de Salon-de-Provence engagés pour le devoir de mémoire",
+   "site": "laprovence.com",
+   "trouve_le": "2026-12-12"
+  },
+  {
+   "type": "article",
+   "date": null,
+   "titre": "Inauguration Classe Défense – La Provence",
+   "extrait": "Inauguration Classe Défense - La Provence",
+   "resume": "Un article de La Provence rapporte l’inauguration de la classe défense au lycée L'Empéri.",
+   "source": "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/spip.php?page=plan&tri_arts=sansnum+titre",
+   "page": "Plan du site Lycée L'EmperiAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les s",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-12"
+  },
+  {
+   "type": "sortie",
+   "date": null,
+   "titre": "Ateliers hors les murs du Mémorial de la Shoah",
+   "extrait": "Le lycée l'Empéri accueille les ateliers hors les murs du Mémorial de la Shoah à Paris",
+   "resume": "Les élèves de la classe défense participent à des ateliers hors les murs organisés au Mémorial de la Shoah à Paris.",
+   "source": "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/spip.php?page=plan&tri_arts=sansnum+titre",
+   "page": "Plan du site Lycée L'EmperiAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les s",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-12"
+  },
+  {
+   "type": "ceremonie",
+   "date": null,
+   "titre": "Journée de la Résistance – Métiers de la défense",
+   "extrait": "Journée de la Résistance A la découverte des métiers de la défense",
+   "resume": "Une journée de la Résistance a été organisée pour faire découvrir aux élèves les métiers de la défense.",
+   "source": "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/spip.php?page=plan&tri_arts=sansnum+titre",
+   "page": "Plan du site Lycée L'EmperiAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les s",
+   "site": "site.ac-aix-marseille.fr",
+   "trouve_le": "2026-12-12"
   }
  ],
  "recherches": [
@@ -135,6 +258,11 @@
    "date": "2026-11-23",
    "pages": 26,
    "nouveaux": 5
+  },
+  {
+   "date": "2026-12-12",
+   "pages": 26,
+   "nouveaux": 11
   }
  ],
  "exclus": [],
@@ -150,13 +278,29 @@
   "https://linkedin.com/company/l'emperi",
   "https://linkedin.com/school/lyc%C3%A9emilitaired'aixenprovence",
   "https://www.ac-aix-marseille.fr/ceremonie-de-remise-des-prix-du-concours-cnrd-des-bouches-du-rhone-125331",
+  "https://www.ac-aix-marseille.fr/memoire-citoyennete-et-engagement-au-college-caroline-aigle-de-lancon-de-provence-126685",
   "https://www.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896",
   "https://www.atrium-sud.fr/web/lgt-emperi-136571/projets-et-actions-pedagogiques",
   "https://www.atrium-sud.fr/web/lgt-emperi-136571/revue-de-presse",
+  "https://www.bouches-du-rhone.gouv.fr/Publications/Publications-environnementales/Enquetes-publiques-hors-ICPE/Salon-de-Provence",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/2025/12006/file/La%20guerre%20de%201870-1871.pdf",
   "https://www.bouches-du-rhone.gouv.fr/content/download/25487/153156/file/recueil-13-2017-284-recueil-des-actes-administratifs%20du%2012%20d%C3%A9cembre%202017.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/29288/173077/file/2018-11-23%20Piece%20jointe%20arr%C3%AAt%C3%A9%2026%20112018.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/6852/41112/file/SALON-DE-PROVENCE.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/contenu/telechargement/2024/12002/file/Jean%20Moulin.pdf",
   "https://www.bouches-du-rhone.gouv.fr/contenu/telechargement/33388/192218/file/Lyc%C3%A9e%20P%C3%A9rier%20DA%2020190516.pdf",
+  "https://www.defense.gouv.fr/academ/ecole-lair-lespace",
+  "https://www.defense.gouv.fr/commissariat/actualites/ceremonie-dadoubement-bapteme-promotion-2024-lecole-commissaires-armees",
+  "https://www.defense.gouv.fr/commissariat/actualites/promotion-2025-lecole-commissaires-armees-baptisee-intendant-general-menguy",
+  "https://www.defense.gouv.fr/commissariat/nos-deux-ecoles/lecole-commissaires-armees/actualites-lecole-commissaires-armees",
+  "https://www.defense.gouv.fr/commissariat/recrutement/autres-personnels-militaires-restauration/mieux-nous-connaitre/organismes/nos-ecoles-65",
   "https://www.facebook.com/Collège-lempéri-Salon-de-Provence-317569301447633/",
   "https://www.facebook.com/IsnardNicolas/posts/%C3%A0-linacceptable-sajoute-aujourdhui-linexcusablece-matin-des-individus-se-sont-in/1719713136176722",
+  "https://www.facebook.com/LeRegional/posts/-lan%C3%A7on-provence-le-coll%C3%A8ge-caroline-aigle-ouvre-une-classe-d%C3%A9fense-d%C3%A8s-septembr/988098663321495",
+  "https://www.facebook.com/MartialAlvarezOfficiel/posts/aujourdhui-a-eu-lieu-la-c%C3%A9r%C3%A9monie-de-remise-des-r%C3%A9compenses-aux-coll%C3%A9giens-m%C3%A9rit/1588295113298030",
+  "https://www.facebook.com/SalonDeProvenceOfficiel/posts/%EF%B8%8F-une-classe-de-d%C3%A9fense-au-lyc%C3%A9e-de-lemp%C3%A9ri-le-lyc%C3%A9e-de-lemp%C3%A9ri-a-inaugur%C3%A9-une-c/1608416647996561",
+  "https://www.facebook.com/armeeszne/posts/-c%C3%A9r%C3%A9monie-de-remise-du-prix-arm%C3%A9es-jeunest-et-des-certificats-d%C3%A9fense-le-4-juin/1115628900589426",
+  "https://www.facebook.com/siteactuArmee.Forcesdelordre.pompiers/posts/ecole-des-commissaires-des-arm%C3%A9es-eca-%F0%9D%97%9F%F0%9D%97%AE-%F0%9D%97%BD%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%BC%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB-%F0%9D%9F%AE%F0%9D%9F%AC%F0%9D%9F%AE%F0%9D%9F%B1-%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%97%B9%F0%9D%97%98%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%BA%F0%9D%97%B6%F0%9D%98%80%F0%9D%98%80%F0%9D%97%AE%F0%9D%97%B6%F0%9D%97%BF/1415528507239376",
   "https://www.journaldesfemmes.fr/maman/ecole/lycee-de-l-emperi/lycee-0130160D",
   "https://www.laprovence.com/actu/en-direct/5010900/marseille-le-college-arthur-rimbaud-remporte-le-concours-des-colleges-fleuris.html",
   "https://www.laprovence.com/article/culture-loisirs/9412678715152114/mort-de-thierry-ardisson-cetait-un-bon-eleve-lanimateur-avait-frequente-le-college-et-le-lycee-de-lemperi-a-salon",
@@ -164,12 +308,17 @@
   "https://www.laprovence.com/article/edition-salon/4373747/le-lycee-de-lemperi-a-fait-ses-portes-ouvertes.html",
   "https://www.laprovence.com/article/edition-salon/4600090/collegiens-et-lyceens-de-retour-sur-les-bancs-de-lecole.html",
   "https://www.laprovence.com/article/faits-divers-justice/26158337865221/une-reprise-de-lincendie-est-en-cours-a-la-maison-abandonnee-du-boulevard-de-la-reine-jeanne-a-salon-de-provence",
+  "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire",
   "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
   "https://www.laprovence.com/article/region/1434002894526314/vague-d-emotions-devant-le-lycee-l-emperi-a-salon-de-provence-pour-les-resultats-du-bac-2026",
+  "https://www.laprovence.com/article/region/151580232190315/dans-le-pays-salonais-d-excellents-resultats-au-bac-mais-un-brevet-decevant",
   "https://www.laprovence.com/article/region/1763035294323914/incendie-au-lycee-emperi-a-salon-5-personnes-evacuees-2-tentatives-dintrusion-dejouees-dans-la-nuit-de-vendredi",
   "https://www.laprovence.com/article/region/40744875303327/la-metteuse-en-scene-salonaise-barbara-lamballais-refait-le-proces-de-bobigny-a-avignon",
+  "https://www.laprovence.com/article/region/5262413139337814/au-lycee-lemperi-de-salon-de-provence-les-programmes-dechanges-font-progresser-les-eleves",
   "https://www.laprovence.com/article/region/74476376773707/la-rentree-de-novembre-assuree-au-lycee-l-emperi-de-salon-apres-l-incendie-volontaire",
   "https://www.laprovence.com/article/societe/1230586789467215/la-premiere-classe-de-defense-de-salon-de-provence-a-ete-creee-au-lycee-de-l-emperi",
+  "https://www.laprovence.com/article/societe/24035388596899/six-lyceens-salonais-de-l-emperi-sont-finalistes-d-un-concours-de-nouvelles-organise-par-l-institut-polytechnique",
+  "https://www.laprovence.com/article/societe/5376795732350414/un-sejour-a-paris-en-recompense-de-l-engagement-de-37-lyceens-salonais",
   "https://www.ledauphine.com/archives/2018/11-05",
   "https://www.ledauphine.com/archives/2021/31-07",
   "https://www.ledauphine.com/archives/2026/16-07",
@@ -181,6 +330,7 @@
   "https://www.letudiant.fr/etudes/annuaire-enseignement-superieur/etablissement/etablissement-lycee-l-emperi-3763.html",
   "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-lemperi-13.html",
   "https://www.linternaute.com/ville/lycee/lycee-de-l-emperi/lycee-0130160D",
+  "https://www.salondeprovence.fr/bouger-et-decouvrir/culture/musee-de-lemperi",
   "https://www.sengager.fr/assets/Lycees_de_la_Defense_80445bf4bd.pdf",
   "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/2023-06/Table_analytique_RHA_309.pdf",
   "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/2026-09/Luc-RapportRechercheHistoriqueMinArm-2020-2025.pdf",
@@ -188,14 +338,15 @@
   "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip",
   "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/",
   "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/Concours-national-de-la-Resistance-et-de-la-Deportation-Epreuve-individuelle-ce.html",
+  "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/Inauguration-Classe-Defense.html",
   "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/RESULTATS-DU-CONCOURS-BULLES-DE-MEMOIRE-2025-FELICITATIONS-AUX-LAUREATS-DU.html",
   "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/spip.php?page=plan",
+  "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/spip.php?page=plan&tri_arts=sansnum+titre",
   "https://www.terre.defense.gouv.fr/lycee-militaire-aix/qui-sommes-nous/lycee-militaire-daix",
-  "https://www.unsa-education.com/article-/les-classes-defense-doivent-etre-exclusivement-un-levier-au-service-de-la-citoyennete"
+  "https://www.unsa-education.com/article-/les-classes-defense-doivent-etre-exclusivement-un-levier-au-service-de-la-citoyennete",
+  "https://www.visitsalondeprovence.co.uk/the-highlights/travel-back-in-time/chateau-de-lemperi"
  ],
  "etablissement": "Lycée L'Empéri (Salon-de-Provence)",
- "referents_cites": [
-  "Sarah CLAVE",
-  "Laurent SURET"
- ]
+ "referents_cites": "Sarah Clavé",
+ "unite_citee": "base aérienne 701 de Salon-de-Provence"
 }

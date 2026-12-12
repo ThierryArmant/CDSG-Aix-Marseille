@@ -61,6 +61,30 @@ window.CDSG_ACTUS = [
   "ville": "Marseille"
  },
  {
+  "date": "2026-11-22",
+  "type": "ceremonie",
+  "titre": "Inauguration classe de défense",
+  "resume": "Le lycée de l’Empéri a inauguré une classe de défense le 22 novembre 2026, visant à sensibiliser les élèves aux questions militaires.",
+  "source": "https://www.facebook.com/SalonDeProvenceOfficiel/posts/%EF%B8%8F-une-classe-de-d%C3%A9fense-au-lyc%C3%A9e-de-lemp%C3%A9ri-le-lyc%C3%A9e-de-lemp%C3%A9ri-a-inaugur%C3%A9-une-c/1608416647996561",
+  "image": null,
+  "site": "facebook.com (extrait public)",
+  "fiche": "lycee-l-emperi-salon-de-provence",
+  "etab": "Lycée L'Empéri",
+  "ville": "Salon-de-Provence"
+ },
+ {
+  "date": "2026-11-22",
+  "type": "partenaire",
+  "titre": "Partenariat avec la base aérienne",
+  "resume": "La classe de défense du lycée de l’Empéri est mise en place en partenariat avec la base aérienne locale.",
+  "source": "https://www.facebook.com/SalonDeProvenceOfficiel/posts/%EF%B8%8F-une-classe-de-d%C3%A9fense-au-lyc%C3%A9e-de-lemp%C3%A9ri-le-lyc%C3%A9e-de-lemp%C3%A9ri-a-inaugur%C3%A9-une-c/1608416647996561",
+  "image": null,
+  "site": "facebook.com (extrait public)",
+  "fiche": "lycee-l-emperi-salon-de-provence",
+  "etab": "Lycée L'Empéri",
+  "ville": "Salon-de-Provence"
+ },
+ {
   "date": "2026-11-19",
   "type": "article",
   "titre": "Présentation des CRS de montagne",
@@ -157,6 +181,18 @@ window.CDSG_ACTUS = [
   "ville": "Pertuis"
  },
  {
+  "date": "2026-11-12",
+  "type": "partenaire",
+  "titre": "Partenaires et intervenants",
+  "resume": "Les partenaires, dont le Souvenir français et la base aérienne, ont soutenu l’inauguration de la classe Défense.",
+  "source": "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/Inauguration-Classe-Defense.html",
+  "image": null,
+  "site": "site.ac-aix-marseille.fr",
+  "fiche": "lycee-l-emperi-salon-de-provence",
+  "etab": "Lycée L'Empéri",
+  "ville": "Salon-de-Provence"
+ },
+ {
   "date": "2026-11-11",
   "type": "ceremonie",
   "titre": "Félicitations du maire de Mallemort",
@@ -251,41 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-charloun-rieu-saint-martin-de-crau",
   "etab": "Collège Charloun Rieu",
   "ville": "Saint-Martin-de-Crau"
- },
- {
-  "date": "2026-11-10",
-  "type": "projet",
-  "titre": "Lancement du programme de découverte des métiers de la Défense",
-  "resume": "À partir du 10 novembre 2026, une trentaine d’élèves de terminale du lycée Saint-Joseph suivront un programme mensuel de rencontres avec des militaires et de visites de sites militaires.",
-  "source": "https://alpesdusud.laradioplus.com/news/hautes-alpes/15902/a-gap-le-lycee-saint-joseph-lance-un-programme-de-decouverte-des-metiers-de-la-defense",
-  "image": null,
-  "site": "La Radio Plus - Là La Radio",
-  "fiche": "lycee-saint-joseph-gap",
-  "etab": "Lycée Saint-Joseph",
-  "ville": "Gap"
- },
- {
-  "date": "2026-11-10",
-  "type": "sortie",
-  "titre": "Visites de régiment",
-  "resume": "Dans le cadre de la classe de défense, les élèves effectueront des visites de régiments ainsi que d’éventuelles bases aériennes ou navales.",
-  "source": "https://alpesdusud.laradioplus.com/news/hautes-alpes/15902/a-gap-le-lycee-saint-joseph-lance-un-programme-de-decouverte-des-metiers-de-la-defense",
-  "image": null,
-  "site": "La Radio Plus - Là La Radio",
-  "fiche": "lycee-saint-joseph-gap",
-  "etab": "Lycée Saint-Joseph",
-  "ville": "Gap"
- },
- {
-  "date": "2026-11-09",
-  "type": "ceremonie",
-  "titre": "Cérémonie commémorative le 09/11/2026",
-  "resume": "Le collège Jean Guehenno organise, le 9 novembre 2026, une cérémonie commémorative conformément à la circulaire du 2 juillet 2026.",
-  "source": "https://www.site.ac-aix-marseille.fr/clg-guehenno/spip/",
-  "image": null,
-  "site": "site.ac-aix-marseille.fr",
-  "fiche": "mfr-de-lambesc-3e-lambesc",
-  "etab": "MFR de Lambesc (3e)",
-  "ville": "Lambesc"
  }
 ];

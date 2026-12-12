@@ -1786,8 +1786,8 @@ window.CDSG_WEB = {
   "resume": "La promotion 2024/2025 de la Classe Défense du collège Stéphane Mallarmé a été invitée le 15 mai 2025 par Valérie Boyer au Sénat. Depuis 2018, la classe est parrainée par les Marins Pompiers de Marseille. Aucun prix ou distinction n’est mentionné dans les éléments fournis."
  },
  "lycee-d-ormesson-chateaurenard": {
-  "date": "23/11/2026",
-  "resume": "La classe défense du lycée Jean d’Ormesson de Châteaurenard a vu, le 16 mai 2025, la Gendarmerie proposée comme unité marraine. Le 28 mars 2025, le président de la Région PACA, Renaud Muselier, a présenté le projet Agora Défense en citant le lycée dans le cadre de la tenue unique, et l’État ainsi que la Région ont confirmé la reconduction d’une année supplémentaire de l’expérimentation de cette tenue. Aucun prix ou distinction n’a été signalé dans les informations disponibles.",
+  "date": "12/12/2026",
+  "resume": "La classe défense du lycée Jean d’Ormesson de Châteaurenard a récemment vu la reconduction, pour une année supplémentaire, de l’expérimentation de la tenue unique, confirmée par l’État et la Région le 28 mars 2025. Le même jour, le président de la Région PACA a présenté le projet Agora Défense, citant le lycée comme exemple de tenue unique. La Gendarmerie a été proposée comme unité marraine pour la classe, selon le communiqué du 16 mai 2025.",
   "photo": {
    "url": "https://www.ici.fr/pikapi/images/8d6b5504-accc-4155-93ee-173ce2c669b2/1200x630?webp=false",
    "source": "https://www.ici.fr/emissions/l-invite-de-7h45-d-ici-provence/je-maintiens-la-tenue-unique-au-lycee-d-ormesson-a-chateaurenard-dit-renaud-muselier-6759480",
@@ -2234,14 +2234,14 @@ window.CDSG_WEB = {
   "resume": "En décembre 2024, le lycée Pierre Mendès France a signé (ou renouvelé) une convention pour sa classe défense avec"
  },
  "lycee-l-emperi-salon-de-provence": {
-  "date": "29/11/2026",
-  "nb": 10,
+  "date": "12/12/2026",
+  "nb": 21,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/06/01/les-laureats-du-concours-ont-ete-recompenses-au-lycee-l-emperi-pour-leur-remarquable-travail-de-rech-1780291849_aa229d79fa1a69e229d79fa1a62329v_.jpg",
    "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
    "manuel": false
   },
-  "derniere_activite": "2026-11-19",
+  "derniere_activite": "2026-11-22",
   "derniers": {
    "distinction": {
     "date": "2026-06-01",
@@ -2249,11 +2249,17 @@ window.CDSG_WEB = {
     "resume": "Le 1 juin 2026, lors d’une cérémonie dans la cour du lycée L'Empéri, les lauréats du Concours national de la résistance et de la déportation ont reçu leurs prix pour leurs travaux sur la fin de la Shoah.",
     "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation"
    },
+   "sortie": {
+    "date": "2024",
+    "titre": "Exposition au château et au musée de l’Empéri",
+    "resume": "Les élèves ont visité une exposition au Château et au Musée de l’Empéri dans le cadre du devoir de mémoire.",
+    "source": "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire"
+   },
    "ceremonie": {
-    "date": "2026-11-19",
-    "titre": "Cérémonie d’inauguration de la classe de défense",
-    "resume": "Le 19 novembre 2026, une cérémonie d’inauguration a eu lieu au lycée de l’Empéri avec la présence d’élèves, de représentants de l’Éducation nationale et de l’armée.",
-    "source": "https://www.laprovence.com/article/societe/1230586789467215/la-premiere-classe-de-defense-de-salon-de-provence-a-ete-creee-au-lycee-de-l-emperi"
+    "date": "2026-11-22",
+    "titre": "Inauguration classe de défense",
+    "resume": "Le lycée de l’Empéri a inauguré une classe de défense le 22 novembre 2026, visant à sensibiliser les élèves aux questions militaires.",
+    "source": "https://www.facebook.com/SalonDeProvenceOfficiel/posts/%EF%B8%8F-une-classe-de-d%C3%A9fense-au-lyc%C3%A9e-de-lemp%C3%A9ri-le-lyc%C3%A9e-de-lemp%C3%A9ri-a-inaugur%C3%A9-une-c/1608416647996561"
    },
    "article": {
     "date": "2026-06-01",
@@ -2298,13 +2304,27 @@ window.CDSG_WEB = {
     "sources": [
      "https://www.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896"
     ]
+   },
+   {
+    "date": "2024",
+    "titre": "Cérémonie du concours national de la Résistance et de la Déportation (CNRD)",
+    "resume": "En 2024, le lycée L'Empéri a vu 310 de ses élèves recevoir des prix lors de la cérémonie départementale du CNRD.",
+    "source": "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire",
+    "verifie": "presse",
+    "sources": [
+     "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire"
+    ]
    }
   ],
   "sources": [
+   "https://www.facebook.com/SalonDeProvenceOfficiel/posts/%EF%B8%8F-une-classe-de-d%C3%A9fense-au-lyc%C3%A9e-de-lemp%C3%A9ri-le-lyc%C3%A9e-de-lemp%C3%A9ri-a-inaugur%C3%A9-une-c/1608416647996561",
    "https://www.laprovence.com/article/societe/1230586789467215/la-premiere-classe-de-defense-de-salon-de-provence-a-ete-creee-au-lycee-de-l-emperi",
+   "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/Inauguration-Classe-Defense.html",
    "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/",
    "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
-   "https://www.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896"
+   "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/spip.php?page=plan&tri_arts=sansnum+titre",
+   "https://www.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896",
+   "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire"
   ],
   "resume": "Le 19 novembre 2026, le lycée L’Empéri a inauguré sa classe de défense en présence d’élèves, de représentants de l’É"
  },
@@ -2627,8 +2647,8 @@ window.CDSG_WEB = {
   "resume": "Le 16 octobre 2025, la gendarmerie de Mormoiron est intervenue dans la classe Défense du collège André‑Malraux à Mazan. Le collège a remporté le premier prix du concours Clemenceau 2025, consacré à l’action des policiers et gendarmes auprès de la jeunesse. Il bénéficie d’un partenariat avec le groupement de gendarmerie du Vaucluse (compagnie de Carpentras), la Mission locale et le Psig, qui assurent visites, démonstrations et stages pour les élèves."
  },
  "college-des-hautes-vallees-guillestre": {
-  "date": "23/11/2026",
-  "nb": 2,
+  "date": "12/12/2026",
+  "nb": 3,
   "photo": null,
   "derniere_activite": "2015-01-22",
   "derniers": {
@@ -2637,14 +2657,21 @@ window.CDSG_WEB = {
     "titre": "Classe défense : des élèves de 3e formés aux métiers de l'armée",
     "resume": "Le collège des Hautes Vallées (Guillestre) a présenté, via un post de Réunion la 1ère, sa classe défense où les élèves de 3e sont initiés aux métiers de l'armée.",
     "source": "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514"
+   },
+   "projet": {
+    "date": null,
+    "titre": "Portée par Mme Arnaud, la Classe Défense du collège",
+    "resume": "Sous la direction de Mme Arnaud, la classe défense du Collège des Hautes Vallées rassemble vingt élèves de 4e et 3e autour d’un projet éducatif et citoyen.",
+    "source": "https://www.facebook.com/InstitutionSainteMarieRibeauville/videos/port%C3%A9e-par-mme-arnaud-la-classe-d%C3%A9fense-du-coll%C3%A8ge-r%C3%A9unit-vingt-%C3%A9l%C3%A8ves-de-4%E1%B5%89-et-/1308829426903751"
    }
   },
   "distinctions": [],
   "sources": [
    "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_10340165/it/college-des-hautes-vallees",
-   "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514"
+   "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514",
+   "https://www.facebook.com/InstitutionSainteMarieRibeauville/videos/port%C3%A9e-par-mme-arnaud-la-classe-d%C3%A9fense-du-coll%C3%A8ge-r%C3%A9unit-vingt-%C3%A9l%C3%A8ves-de-4%E1%B5%89-et-/1308829426903751"
   ],
-  "resume": "Le collège des Hautes Vallées (Guillestre) a créé une classe défense pour les élèves de 3e, afin de les initier aux métiers de l’armée, comme indiqué dans un article de Réunion la 1ère"
+  "resume": "La classe défense du Collège des Hautes Vallées (Guillestre) a été présentée dans un post de Réunion la 1ère, où les élèves de 3e sont initiés aux métiers de l’armée. Sous la direction de Mme Arnaud, elle réunit aujourd’hui une vingtaine d’élèves de 4e et 3e autour d’un projet éducatif et citoyen. Depuis 2015, le collège intègre les Journées défense"
  },
  "college-itard-oraison": {
   "date": "09/12/2026",
@@ -3079,7 +3106,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du Collège Marcel André a organisé, le 13 novembre"
  },
  "lycee-joliot-curie-aubagne": {
-  "date": "23/11/2026",
+  "date": "12/12/2026",
   "nb": 0,
   "photo": null,
   "derniere_activite": null,
@@ -3238,7 +3265,7 @@ window.CDSG_WEB = {
   "resume": "Le 13 novembre 2026, la classe défense du collège"
  },
  "lycee-les-alpilles-miramas": {
-  "date": "24/11/2026",
+  "date": "12/12/2026",
   "nb": 1,
   "photo": null,
   "derniere_activite": "2025-10-06",
@@ -3254,7 +3281,7 @@ window.CDSG_WEB = {
   "sources": [
    "https://fr.linkedin.com/posts/sylvie-andre-754a6a263_lyc%C3%A9e-des-m%C3%A9tiers-les-alpilles-miramas-activity-7380925602046062592-vrKR"
   ],
-  "resume": "La classe défense du lycée des métiers Les Alpilles à Miramas a été lancée le 6 octobre 2025, avec une première immersion militaire proposée aux élèves. Aucun prix, distinction ou partenariat n’a été communiqué à ce jour. Aucun autre fait marquant n’est indiqué dans les sources disponibles."
+  "resume": "La classe défense a été lancée le 6 octobre 2025 au lycée des métiers Les Alpilles à Miramas, avec une immersion militaire prévue pour les élèves. Aucun prix, distinction ou partenariat n’est mentionné dans les sources disponibles. Aucun autre fait marquant n’est répertorié à ce jour."
  },
  "college-marie-mauron-pertuis": {
   "date": "08/12/2026",
