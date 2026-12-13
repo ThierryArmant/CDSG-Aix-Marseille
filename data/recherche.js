@@ -1226,7 +1226,7 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du collège Jean‑Garcin a participé le 11 novembre 2026"
  },
  "college-stephane-mallarme-marseille-13e": {
-  "date": "06/12/2026",
+  "date": "13/12/2026",
   "nb": 23,
   "photo": {
    "url": "https://www.lamarseillaise.fr/binrepository/480x640/1c240/480d250/none/150910102/UORI/img_542-8540850_20250604071612.jpg",
@@ -3348,8 +3348,8 @@ window.CDSG_WEB = {
   "resume": "Activité la plus récente : le 11 mars 2022, les collégiens du collège Simone‑Veil de La Bâtie‑Neuve ont organisé une collecte de dons en faveur de l’Ukraine, mobilisant chaque classe. Aucun prix, distinction ou partenariat n’est mentionné dans les éléments de veille. Aucun autre fait marquant n’est répertorié."
  },
  "college-grande-bastide-marseille-9e": {
-  "date": "03/12/2026",
-  "nb": 15,
+  "date": "13/12/2026",
+  "nb": 16,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
    "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
@@ -3388,9 +3388,9 @@ window.CDSG_WEB = {
     "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358"
    },
    "projet": {
-    "date": "2025",
-    "titre": "Jeu de plateau sur les zones Sud",
-    "resume": "Les élèves du Collège Grande Bastide ont réalisé un jeu de plateau pédagogique sur la géopolitique des zones Sud, présenté lors de la remise du prix.",
+    "date": "2025-06-03",
+    "titre": "Diaporama prévention incendies",
+    "resume": "Lors de la remise du prix, les élèves du collège Grande Bastide ont présenté un diaporama destiné à sensibiliser à la prévention des incendies, s’inspirant notamment de l’incendie de Luminy en 2016.",
     "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud"
    }
   },
@@ -3490,8 +3490,8 @@ window.CDSG_WEB = {
   "resume": "Le groupe Défense du lycée Pierre‑et‑Louis Poutrain a clôturé son « année d’immersion et de découvertes » le 24 juin 2026, avec notamment la visite du Musée des Troupes de Montagne à Grenoble et l’accueil d’une délégation de la 2ᵉ division. Depuis la signature d’une convention le 11 décembre 2022, le 4ᵉ Rég"
  },
  "college-saint-louis-prive-orange": {
-  "date": "24/11/2026",
-  "nb": 3,
+  "date": "13/12/2026",
+  "nb": 5,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/E5DB99FE-97B1-4DE3-B47C-059B49E5F38E/FB1200/photo-1788109017.jpg",
    "source": "https://www.ledauphine.com/education/2026/08/30/1-300-eleves-vont-faire-leur-rentree-a-saint-louis",
@@ -3499,19 +3499,32 @@ window.CDSG_WEB = {
   },
   "derniere_activite": "2026-08-30",
   "derniers": {
+   "sortie": {
+    "date": "2023-11-08",
+    "titre": "Formation des 3e de la classe défense au Puy‑en‑Velay",
+    "resume": "Le mercredi 8 novembre 2023, les élèves de 3e de la classe défense se sont rendus au Puy‑en‑Velay pour une séance pratique avec des réservistes de l'Armée de terre, apprenant le rang serré, le garde‑à‑vous et la manipulation du drapeau.",
+    "source": "https://www.zoomdici.fr/actualite/rang-serre-garde-vous-la-classe-defense-de-st-louis-devient-operationnelle"
+   },
    "convention": {
     "date": "2025-06-24",
     "titre": "Convention avec l'Union départementale des sapeurs‑pompiers",
     "resume": "Le dispositif de formation aux gestes qui sauvent est encadré par une convention annuelle entre le collège Saint‑Louis et l'Union départementale des sapeurs‑pompiers du Vaucluse.",
     "source": "https://www.laprovence.com/article/societe/23036480529890/les-eleves-du-college-saint-louis-a-orange-formes-aux-gestes-de-premiers-secours"
+   },
+   "article": {
+    "date": "2023-11-10",
+    "titre": "Rang serré, garde à vous,… la classe défense de St Louis devient opérationnelle",
+    "resume": "Article publié le 10 novembre 2023 présentant la mise en service de la classe défense du collège Saint‑Louis et détaillant les récentes activités des élèves.",
+    "source": "https://www.zoomdici.fr/actualite/rang-serre-garde-vous-la-classe-defense-de-st-louis-devient-operationnelle"
    }
   },
   "distinctions": [],
   "sources": [
    "https://www.ledauphine.com/education/2026/08/30/1-300-eleves-vont-faire-leur-rentree-a-saint-louis",
-   "https://www.laprovence.com/article/societe/23036480529890/les-eleves-du-college-saint-louis-a-orange-formes-aux-gestes-de-premiers-secours"
+   "https://www.laprovence.com/article/societe/23036480529890/les-eleves-du-college-saint-louis-a-orange-formes-aux-gestes-de-premiers-secours",
+   "https://www.zoomdici.fr/actualite/rang-serre-garde-vous-la-classe-defense-de-st-louis-devient-operationnelle"
   ],
-  "resume": "Le 30 août 2026, le collège Saint‑Louis d’Orange a ouvert une classe défense en partenariat avec la Délégation militaire départementale. Cette initiative s’appuie également sur une convention annuelle avec l’Union départementale des sapeurs‑pompiers du Vaucluse pour la formation aux gestes qui sauvent. Aucun prix ou distinction n’a été signalé à ce jour."
+  "resume": "Le 30 août 2026, le collège Saint‑Louis d’Orange a ouvert une classe défense en partenariat avec la Délégation militaire départementale. Le dispositif bénéficie également d’une convention annuelle avec l’Union départementale des sapeurs‑pompiers du Vaucluse pour"
  },
  "college-jean-jaures-peyrolles-en-provence": {
   "date": "03/12/2026",
@@ -4035,8 +4048,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-francois-mitterrand-veynes": {
-  "date": "24/11/2026",
-  "nb": 3,
+  "date": "13/12/2026",
+  "nb": 4,
   "photo": {
    "url": "https://feminisonslaeronautique.fr/wp-content/uploads/2022/05/ah-gkbqhqyg-2.png",
    "source": "https://feminisonslaeronautique.fr/portfolio/college-francois-mitterrand-veynes-airbus-helicopters-paca/",
@@ -4067,12 +4080,24 @@ window.CDSG_WEB = {
     "sources": [
      "https://feminisonslaeronautique.fr/portfolio/college-francois-mitterrand-veynes-airbus-helicopters-paca/"
     ]
+   },
+   {
+    "date": null,
+    "titre": "1er prix du concours avec Airbus Helicopters",
+    "resume": "Le Collège François Mitterrand de Veynes a reçu le premier prix d’un concours organisé en partenariat avec Airbus Helicopters.",
+    "source": "https://www.facebook.com/PresseOcean/posts/camarades-de-classe-coll%C3%A8gues-en-alternance-et-amis-alexis-faichaud-et-alban-pig/1614110180724502",
+    "verifie": "officielle",
+    "sources": [
+     "https://www.facebook.com/PresseOcean/posts/camarades-de-classe-coll%C3%A8gues-en-alternance-et-amis-alexis-faichaud-et-alban-pig/1614110180724502",
+     "https://feminisonslaeronautique.fr?p=18303"
+    ]
    }
   ],
   "sources": [
-   "https://feminisonslaeronautique.fr/portfolio/college-francois-mitterrand-veynes-airbus-helicopters-paca/"
+   "https://feminisonslaeronautique.fr/portfolio/college-francois-mitterrand-veynes-airbus-helicopters-paca/",
+   "https://www.facebook.com/PresseOcean/posts/camarades-de-classe-coll%C3%A8gues-en-alternance-et-amis-alexis-faichaud-et-alban-pig/1614110180724502"
   ],
-  "resume": "En février 2022, le collège François Mitterrand de Veynes a participé au Forum des métiers et des formations à Gap, sur le stand de l’E.A.E.A., avec la présence d’une pilote d’Air France. Le 19 février 2022, il"
+  "resume": "Le collège François Mitterrand de Veynes a remporté le 1er prix du concours « Féminisons les métiers de l’aéronautique », organisé avec Airbus Helic"
  },
  "college-philibert-le-puy-sainte-reparade": {
   "date": "26/11/2026",
@@ -4342,16 +4367,22 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-jules-verne-le-pontet": {
-  "date": "24/11/2026",
-  "resume": "La classe défense du collège Jules Verne a mené, le 11 octobre 2013, une activité pédagogique commémorant le centenaire de la Première Guerre mondiale, en collaboration avec l’association des Poilus du Vaucluse et des professeurs d’histoire. Aucun prix ni distinction n’est mentionné dans les sources disponibles. Le principal partenaire identifié pour cette action est l’association des Poilus du Vaucluse, qui a animé la séance du 8 octobre 2013 sur le quotidien des soldats de 1914‑1918.",
+  "date": "13/12/2026",
+  "resume": "<|start|>",
   "photo": {
    "url": "https://i.servimg.com/u/f58/17/51/81/51/100_0210.jpg",
    "source": "https://www.passionmilitaria.com/t58212-college-jules-vernes-a-avignon-le-pontet",
    "manuel": false
   },
-  "nb": 4,
+  "nb": 5,
   "derniere_activite": "2013-10-11",
   "derniers": {
+   "distinction": {
+    "date": null,
+    "titre": "Remise des prix du Concours national de la résistance et de la déportation (CNDR)",
+    "resume": "Le mercredi 11 juin, les élèves de la classe du collège Jules Verne (Le Pontet) ont reçu les prix du Concours national de la résistance et de la déportation pour leurs travaux collectifs.",
+    "source": "https://www.facebook.com/legard30/posts/-remise-des-prix-du-concours-national-de-la-r%C3%A9sistance-et-de-la-d%C3%A9portation-cndr/1169062781924930"
+   },
    "sortie": {
     "date": "2013-10-08",
     "titre": "Visite de l'association des Poilus du Vaucluse",
@@ -4372,9 +4403,21 @@ window.CDSG_WEB = {
    }
   },
   "sources": [
-   "https://www.passionmilitaria.com/t58212-college-jules-vernes-a-avignon-le-pontet"
+   "https://www.passionmilitaria.com/t58212-college-jules-vernes-a-avignon-le-pontet",
+   "https://www.facebook.com/legard30/posts/-remise-des-prix-du-concours-national-de-la-r%C3%A9sistance-et-de-la-d%C3%A9portation-cndr/1169062781924930"
   ],
-  "distinctions": []
+  "distinctions": [
+   {
+    "date": null,
+    "titre": "Remise des prix du Concours national de la résistance et de la déportation (CNDR)",
+    "resume": "Le mercredi 11 juin, les élèves de la classe du collège Jules Verne (Le Pontet) ont reçu les prix du Concours national de la résistance et de la déportation pour leurs travaux collectifs.",
+    "source": "https://www.facebook.com/legard30/posts/-remise-des-prix-du-concours-national-de-la-r%C3%A9sistance-et-de-la-d%C3%A9portation-cndr/1169062781924930",
+    "verifie": "a_confirmer",
+    "sources": [
+     "https://www.facebook.com/legard30/posts/-remise-des-prix-du-concours-national-de-la-r%C3%A9sistance-et-de-la-d%C3%A9portation-cndr/1169062781924930"
+    ]
+   }
+  ]
  },
  "college-ubelka-auriol": {
   "date": "11/12/2026",
@@ -4505,7 +4548,7 @@ window.CDSG_WEB = {
   "sources": []
  },
  "college-victor-sch-lcher-sainte-cecile-les-vignes": {
-  "date": "24/11/2026",
+  "date": "13/12/2026",
   "nb": 0,
   "photo": null,
   "derniere_activite": null,
@@ -4542,8 +4585,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-joseph-vernet-avignon": {
-  "date": "25/11/2026",
-  "resume": "La convention de la classe défense du Collège Joseph Vernet est prête depuis octobre 2026. L’unité marraine de ce dispositif est le DMD 84, qui souhaite notamment une frégate de Toulon. Une vidéo de Réunion la 1ère montre que les élèves de 3e sont formés aux métiers de l’armée.",
+  "date": "13/12/2026",
+  "resume": "La convention de la classe défense du Collège Joseph Vernet est prête depuis octobre 2026. L’unité marraine de la classe est le DMD 84, qui souhaite notamment une frégate de Toulon. Une vidéo de Réunion la 1ère montre les élèves de 3e du collège formés aux métiers de l’armée.",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/07/15/avignon-festival-off-radio-broutage-au-college-vernet-avec-les-acteurs-sebastien-bouchet-et-sylvain-1752598842_b7f2efd692786abf2efd692787ff2ev_.jpg",
    "source": "https://www.journaldesfemmes.fr/maman/ecole/college-joseph-vernet/college-0840697B",

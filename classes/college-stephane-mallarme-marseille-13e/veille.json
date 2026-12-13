@@ -98,6 +98,19 @@
      "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
      "image_nature": "illustration_article",
      "trouve_le": "2026-11-22"
+    },
+    {
+     "type": "article",
+     "date": "2025-06-03",
+     "titre": "« Ça donne envie de travailler dans l'armée »",
+     "extrait": "« Ça donne envie de travailler dans l'armée » : des collégiens marseillais lauréats des Prix Armées zone Sud.",
+     "resume": "L’article de La Provence du 3 juin 2025 rapporte la victoire des collégiens du Mallarmé aux Prix Armées zone Sud et décrit leurs projets.",
+     "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+     "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
+     "site": "laprovence.com",
+     "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
+     "image_nature": "illustration_article",
+     "trouve_le": "2026-12-13"
     }
    ]
   },
@@ -400,7 +413,8 @@
   "https://www.terre.defense.gouv.fr/reserve-citoyenne/actualites?ID=1018460&page=5",
   "https://www.terre.defense.gouv.fr/reserve-citoyenne/actualites?page=3",
   "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20250117_colle%CC%80ge%20S.%20Mallarme%CC%81%20Marseille_%20Journal%20CD%20n%C2%B02.pdf",
-  "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf"
+  "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf",
+  "https://x.com/armees_zone_sud/status/1929949138109771934"
  ],
  "etablissement": "Collège Stéphane Mallarmé (Marseille 13e)",
  "referents_cites": "Florence Mespiedre",
