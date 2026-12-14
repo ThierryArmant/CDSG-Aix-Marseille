@@ -2502,7 +2502,7 @@ window.CDSG_WEB = {
   "resume": "Le 15 mai 2025, la promotion 2024‑2025 de la classe défense du lycée Saint‑Exupéry a été invitée par Valérie Boyer à une visite du Sénat. La classe bénéficie depuis 2018 du parrainage des Marins Pompiers de Marseille, est marraine du 4e Régiment de chasseurs de Gap et a signé (et renouvelé) une convention de partenariat en novembre 2023 et octobre 2024. Un article récent souligne son rôle de lien entre les élèves de Saint‑Dizier et les forces armées."
  },
  "lycee-professionnel-la-floride-marseille": {
-  "date": "25/11/2026",
+  "date": "14/12/2026",
   "resume": "La classe défense du lycée professionnel La Floride, encadrée par le lieutenant Royer, est parrainée par le 503e Régiment du train. Le 30 septembre 2026, cinq élèves de cette classe",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/09/30/lycee-paul-langevin-martigues-mobilisation-lyceens-blocus-lycee-1790758866_ae0f411fccba6821f411fccba761f4v_.jpg",
@@ -2855,8 +2855,8 @@ window.CDSG_WEB = {
   "resume": "En mars 2026, le Collège Chape a signé une convention de classe défense et une convention de partenariat pour son atelier défense avec le BRF Jacques Chevallier, brigade de fusiliers marins de la base navale de Toulon, qui constitue son unité marraine. Aucun prix ou distinction n’est mentionné dans les éléments de veille. Le BRF Jacques Chevallier reste le principal partenaire de la classe défense"
  },
  "college-alphonse-daudet-carpentras": {
-  "date": "25/11/2026",
-  "resume": "En avril 2026, la classe Défense du collège Alphonse",
+  "date": "14/12/2026",
+  "resume": "En avril 2026, la classe Défense du collège Alphonse‑Daudet a participé au premier forum des métiers, réunissant 38 intervenants dont des représentants du",
   "photo": {
    "url": "https://www.ici.fr/pikapi/images/62e54915-9e31-42c7-adc0-ea4bb2b6fbf3/1200x630?webp=false",
    "source": "https://www.ici.fr/infos/education/une-classe-defense-au-college-de-carpentras-pour-apprendre-les-valeurs-de-la-republique-1581610385",
@@ -3325,15 +3325,21 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du collège Marie Mauron (Pertuis) a effectué le 1 décembre 2026 une sortie au musée de l’Artillerie de Draguignan et au cimetière américain de la même ville, en compagnie du dispositif ULIS. Elle est parrainée par le CIRFA d’Aix, convention renouvelée en novembre 2025, avec M. Morille comme professeur référent et Mme Armogathe comme chef d’établissement. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
  },
  "college-de-la-batie-neuve-la-batie-neuve": {
-  "date": "25/11/2026",
-  "nb": 1,
+  "date": "14/12/2026",
+  "nb": 2,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/0A7CC40B-4EB9-41DD-A510-C9331800A2F9/FB1200/photo-1647004053.jpg",
    "source": "https://www.ledauphine.com/defense-guerre-conflit/2022/03/11/les-collegiens-se-mobilisent-pour-l-ukraine",
    "manuel": false
   },
-  "derniere_activite": "2022-03-11",
+  "derniere_activite": "2026-10-01",
   "derniers": {
+   "distinction": {
+    "date": "2026-10-01",
+    "titre": "Prix du Concours national de la Résistance et de la Déportation – catégorie Collège",
+    "resume": "Manon Goetz, élève du collège Simone Veil de La Bâtie‑Neuve, a reçu un prix du CNRD 2025‑2026 dans la catégorie Collège – rédaction d’un devoir individuel.",
+    "source": "https://eduscol.education.gouv.fr/sites/default/files/document/palmares-du-concours-national-de-la-resistance-et-de-la-deportation-2025-2026pdf-130150.pdf"
+   },
    "article": {
     "date": "2022-03-11",
     "titre": "Les collégiens se mobilisent pour l’Ukraine",
@@ -3341,11 +3347,23 @@ window.CDSG_WEB = {
     "source": "https://www.ledauphine.com/defense-guerre-conflit/2022/03/11/les-collegiens-se-mobilisent-pour-l-ukraine"
    }
   },
-  "distinctions": [],
+  "distinctions": [
+   {
+    "date": "2026-10-01",
+    "titre": "Prix du Concours national de la Résistance et de la Déportation – catégorie Collège",
+    "resume": "Manon Goetz, élève du collège Simone Veil de La Bâtie‑Neuve, a reçu un prix du CNRD 2025‑2026 dans la catégorie Collège – rédaction d’un devoir individuel.",
+    "source": "https://eduscol.education.gouv.fr/sites/default/files/document/palmares-du-concours-national-de-la-resistance-et-de-la-deportation-2025-2026pdf-130150.pdf",
+    "verifie": "officielle",
+    "sources": [
+     "https://eduscol.education.gouv.fr/sites/default/files/document/palmares-du-concours-national-de-la-resistance-et-de-la-deportation-2025-2026pdf-130150.pdf"
+    ]
+   }
+  ],
   "sources": [
+   "https://eduscol.education.gouv.fr/sites/default/files/document/palmares-du-concours-national-de-la-resistance-et-de-la-deportation-2025-2026pdf-130150.pdf",
    "https://www.ledauphine.com/defense-guerre-conflit/2022/03/11/les-collegiens-se-mobilisent-pour-l-ukraine"
   ],
-  "resume": "Activité la plus récente : le 11 mars 2022, les collégiens du collège Simone‑Veil de La Bâtie‑Neuve ont organisé une collecte de dons en faveur de l’Ukraine, mobilisant chaque classe. Aucun prix, distinction ou partenariat n’est mentionné dans les éléments de veille. Aucun autre fait marquant n’est répertorié."
+  "resume": "En octobre 2026, la classe défense du collège Simone‑Veil a été distinguée lorsque Manon Goetz a reçu le prix du Concours national de la Résistance et de la Déportation (catégorie collège) pour son devoir individuel. Cette reconnaissance suit une mobilisation en mars 202"
  },
  "college-grande-bastide-marseille-9e": {
   "date": "13/12/2026",
@@ -3685,7 +3703,7 @@ window.CDSG_WEB = {
   "resume": "En juin 2026,"
  },
  "eboli-jas-de-bouffan-aix-en-provence": {
-  "date": "25/11/2026",
+  "date": "14/12/2026",
   "nb": 3,
   "photo": null,
   "derniere_activite": "2022-02-15",
@@ -3702,7 +3720,7 @@ window.CDSG_WEB = {
    "https://www.defense.gouv.fr/sga/au-service-nation-du-public/jeunesse/vous-avez-entre-13-18-ans/lycees-militaires-defense",
    "https://www.site.ac-aix-marseille.fr/clg-jasdebouffan/spip/"
   ],
-  "resume": "En février 2022, le lycée militaire d’Aix‑en‑Provence, auquel appartient le collège Muriel Hurtis, a été répertorié parmi les six lycées de la Défense du ministère des Armées. Depuis"
+  "resume": "En 2022, le Collège Muriel Hurtis (Jas de Bouffan) à Aix‑en‑Provence a été identifié comme l’un des six établissements de la Défense répertoriés par le ministère des Armées. Il participe depuis 2018 au « plan lycées », visant à élargir l’offre de formation, rénover les infrastructures et renforcer l’excellence comportementale. Une réunion d’information a récemment été organisée pour la classe des cadets de la sécurité, témoignant d’une activité continue de sensibilisation et de recrutement."
  },
  "college-du-pays-de-sault-sault": {
   "date": "07/12/2026",
@@ -4175,14 +4193,14 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-mediterranee-la-ciotat": {
-  "date": "26/11/2026",
-  "resume": "En juin 2026, la classe défense du lycée polyvalent de la Méditerranée poursuit les démarches pour signer une convention de classe défense. L’unité marraine de la classe est le Groupe de plongeurs démineurs de la Méditerranée, désignée depuis avril 2025. Aucune distinction ou prix n’a été signalé à ce jour.",
+  "date": "14/12/2026",
+  "resume": "La classe défense du lycée Méditerranée à La Ciotat est en cours de finalisation d’une convention prévue pour juin 2026. Son unité marraine est le Groupe de plongeurs démineurs de la Méditerranée. Il s’agit de la toute première classe défense du lycée, mise en place après une année de préparation et accompagnée d’un par",
   "photo": {
    "url": "https://www.upsti.fr/static/fav/mstile-310x310.png",
    "source": "https://www.site.ac-aix-marseille.fr/lyc-mediterranee/spip/Non-Au-Harcelement.html",
    "manuel": false
   },
-  "nb": 3,
+  "nb": 4,
   "derniere_activite": "2026-06",
   "derniers": {
    "convention": {
@@ -4194,7 +4212,8 @@ window.CDSG_WEB = {
   },
   "sources": [
    "https://www.site.ac-aix-marseille.fr/lyc-mediterranee/spip/Non-Au-Harcelement.html",
-   "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-polyvalent-de-la-mediterranee-13.html"
+   "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-polyvalent-de-la-mediterranee-13.html",
+   "https://www.instagram.com/p/Dgcel-jFwtW"
   ],
   "distinctions": []
  },
