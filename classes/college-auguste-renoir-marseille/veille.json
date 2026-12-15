@@ -2,6 +2,17 @@
  "fiche": "college-auguste-renoir-marseille",
  "elements": [
   {
+   "type": "sortie",
+   "date": "2025-09-19",
+   "titre": "Forum des métiers de la Défense et de la sécurité",
+   "extrait": "Le 19 septembre, la classe défense a assisté à un forum sur les métiers de la défense et de la sécurité.",
+   "resume": "Les élèves ont visité le forum à la Place Bargemon‑Hôtel de Ville, rencontré la brigade maritime, l’école des Porte‑Drapeaux et d’autres acteurs de la sécurité.",
+   "source": "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf",
+   "page": "20251117_Journal n°1 de la 8ème promotion classe défense année scolaire 2025-2026.pdf",
+   "site": "terre.defense.gouv.fr (PDF)",
+   "trouve_le": "2026-12-15"
+  },
+  {
    "type": "article",
    "date": "2024-01-26",
    "titre": "Création de la classe défense",
@@ -22,6 +33,17 @@
    "page": "Classe défense - Collège Henri BarnierAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAfficher les sous-rubriquesMasquer les sous-rubriquesAff",
    "site": "site.ac-aix-marseille.fr",
    "trouve_le": "2026-11-11"
+  },
+  {
+   "type": "partenaire",
+   "date": null,
+   "titre": "Partenaires du projet écrivain de guerre",
+   "extrait": "Partenaires : BMPM, Souvenir Français, ONaCVG, SMLH, DMD13, CSNJ, CLJ / BND13, Customshop.",
+   "resume": "Le projet « écrivains de guerre » est soutenu par plusieurs partenaires institutionnels et associatifs, dont le BMPM et le Souvenir Français.",
+   "source": "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf",
+   "page": "20251117_Journal n°1 de la 8ème promotion classe défense année scolaire 2025-2026.pdf",
+   "site": "terre.defense.gouv.fr (PDF)",
+   "trouve_le": "2026-12-15"
   }
  ],
  "recherches": [
@@ -34,16 +56,30 @@
    "date": "2026-11-26",
    "pages": 26,
    "nouveaux": 0
+  },
+  {
+   "date": "2026-12-15",
+   "pages": 26,
+   "nouveaux": 2
   }
  ],
  "exclus": [],
  "pages_lues": [
   "http://www.terre.defense.gouv.fr/reserve-citoyenne/actualites/journal-classe-defense-mallarme-fraternite-engagement-au-service-defense",
+  "http://www.terre.defense.gouv.fr/reserve-citoyenne/actualites/marseille-classe-defense-mallarme-fait-vivre-lien-armee-nation",
+  "http://www.terre.defense.gouv.fr/reserve-citoyenne/actualites/peripeties-classe-defense-journal-qui-fait-vivre-lengagement-eleves",
   "https://annuaire-education.fr/etablissement/marseille/college-auguste-renoir/0131261A.html",
   "https://classement-colleges.fr/ville/marseille/",
+  "https://clg-renoir-asnieres.ac-versailles.fr/pedagogie/anglais/langlais/the-big-challenge",
   "https://cnt-so.org/mouvement-inedit-de-greve-en-chaine-dans-leducation-a-marseille/",
+  "https://copainsdavant.linternaute.com/e/college-auguste-renoir-10872",
   "https://eduscol.education.gouv.fr/sites/default/files/document/2026guidecommemorationsexemplesceremoniescommemorativespdf-129274.pdf",
+  "https://ledauphine.com/faits-divers-justice/2026/02/03/a-marseille-la-justice-saisie-sur-les-chantiers-du-plan-ecoles-de-macron-et-payan",
+  "https://lumigo.app/fr/fr/schools/provence-alpes-cote-d-azur/bouches-du-rhone/marseille-13e-arrondissement/colleges/college-auguste-renoir",
+  "https://mairie13-14.marseille.fr/lieu/college-public-auguste-renoir",
+  "https://maison-des-blesses.defense.gouv.fr/jurisprudences?page=143",
   "https://marsactu.fr/bref/la-direction-du-lycee-thiers-fait-voter-en-catimini-la-creation-dune-classe-defense",
+  "https://npa-revolutionnaires.org/articles/marseille-se-defendre-contre-les-classes-defense",
   "https://solidaires78.org/2024/11/03/repression-au-college-auguste-renoir-de-chatou-soutien-a-laetitia-salini/",
   "https://tavily.com/knowledge/company/h64NSymeoQsC",
   "https://trousseaprojets.fr/projet/2966-stage-chorale-black-note",
@@ -51,14 +87,21 @@
   "https://www.ac-aix-marseille.fr/la-cordee-reussir-avec-les-sciences-125509",
   "https://www.ac-aix-marseille.fr/personnels-de-direction-postes-rep-et-erea-vacants-ou-susceptibles-de-l-etre-121742",
   "https://www.bayardeducation.com/nouveautes/bravo-aux-gagnants-du-grand-concours-des-jeunes-ecrivains-2021-2022/",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/17362/108211/file/rapport.pdf",
   "https://www.cgteduc-aixmarseille.org/lecole-de-la-guerre",
+  "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
   "https://www.facebook.com/100067918411792/photos/d41d8cd9/825467318405720",
   "https://www.facebook.com/100067918411792/posts/souvenir-dune-tr%C3%A8s-belle-matin%C3%A9e-avec-les-jeunes-reporters-de-peppernews-le-m%C3%A9di/840590553560063",
   "https://www.facebook.com/100082614036759/posts/-le-combat-de-la-vie-se-d%C3%A9place-pour-une-journ%C3%A9e-de-sensibilisation-dans-la-vill/1003995395697586/",
+  "https://www.facebook.com/ArmeesZoneSud/posts/-remise-du-prix-du-gouverneur-de-la-zone-de-d%C3%A9fense-et-de-s%C3%A9curit%C3%A9-sud-2022-pour/408465951327458",
+  "https://www.facebook.com/ArmeesZoneSud/posts/dans-le-cadre-de-leur-enseignement-d%C3%A9fense-les-jeunes-de-la-classe-de-4%C3%A8me-du-co/2381934751827897",
+  "https://www.facebook.com/ArmeesZoneSud/posts/prix-arm%C3%A9es-zone-sud-les-minots-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-%C3%A0-lhonneurle-g%C3%A9n%C3%A9ra/1141939894646723",
   "https://www.facebook.com/JournalOrne/posts/le-dispositif-inqui%C3%A8te-et-pourrait-%C3%AAtre-%C3%A9tendu-%C3%A0-tous-les-coll%C3%A8ges-de-lorne-lann/1336680277883316/",
   "https://www.facebook.com/felixdelmarle59620/posts/la-culture-et-le-sport-ne-sont-pas-dissociables-les-%C3%A9l%C3%A8ves-du-coll%C3%A8ge-felix-del/926026306198915/",
   "https://www.facebook.com/friche.labelledemai/posts/jeu-set-match-demain-lassociation-marseillaise-as-time-organise-un-tournoi-de-te/1579068044248263/",
   "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400",
+  "https://www.facebook.com/ville.draguignan/posts/prix-du-gouverneur-de-marseilleles-%C3%A9l%C3%A8ves-de-3e-7-du-coll%C3%A8ge-jean-rostand-ont-re/5397534900361630",
   "https://www.franceinfo.fr/france/provence-alpes-cote-d-azur/marseille-le-college-auguste-renoir-un-symbole-de-reussite_4643885.html",
   "https://www.google.com/goto?url=CAES2AEBxCJF11Iqu70j_eOb09lJpNYohvMf-PdoKoKVagEOGk5SgvBp3IW-Mof6HwnUpWgm3_HTrOEz9r1Ilx2YZ_C6S9eAsDZ0o5azGvKz0IOK1cAQQG07tH7Ccm-qPubi_WJrMoiDNLZt7TZqaCBNrZadUJcjOc9wiOvQWiFnoLA1Apv2bHfqt-SZU5PV0Frp_IuTD9kgiNChV6VnJ3Mo_8UHIrZewojc03yCOMd2FsfYoh1FRd7sYDfguZ9cUAKFCt3JkG1TksSQPrFkl4KBJXjQGSp4LoeXJGc&gsessionid=koDm0mTGn9gtXKYjnh5nmlIb-9jMDntjPW_ZJMcoupvUxmHZ5DDeIA",
   "https://www.google.com/goto?url=CAES6QEBxCJF1wcU2Iw50GA0L2L2XsAt3GMHhjUidQLaqSuNpUQMbwlhROKruZqkm6iOk0rBhUBT-1PtpuasnZMgKgOGsBedL7V1oUtGinFWocuDOPXvUB8VkhQ6P8a4c0uaGWQvNgzEKt9eftd6fWsaGFCnXLcd4bP-BKxyDhZ9jAhoxZEDQKEP-gmYMbGTJ0B0JCuqPQj1Mb2Q8monXVWF1saDd0ntT7n5T-4fmeA1N0yMySHJrcg8S6k06jKGmWc7vauObe5QejW9vSqkUGBaRUpvmRbf7x5U8q415SRs5qQabAos2rGVTQiX5Q&gsessionid=5aUzA_zn6kVoAqJyj3x-e9xpqVF-lMYIWp0joQpmmdH4KDqWih5oAA",
@@ -69,15 +112,22 @@
   "https://www.google.com/goto?url=CAESswEBxCJF1xMhIsqnrh1IpKLJHn1sh8EhJcSP8zyYmiBwg2e9B2amdePnaiJ8mvGL5JPpgg_FYxcxCy3CQefrAr4LWiGmcwBj0S4_EqTD5mI3qGpq8Xc67uLBWVgtnAwenQvPw6TjUXDHLo-XcXEqBW7Rq3bHuJfWI9RZ1zycZTHojOTf2IIGE34t0mpbRzvJLvGQ3I6vekP8OZFMypV1pXWxHdJ8LBWIGWT-UkAKH4ZIGqEoOQ&gsessionid=5aUzA_zn6kVoAqJyj3x-e9xpqVF-lMYIWp0joQpmmdH4KDqWih5oAA",
   "https://www.google.com/goto?url=CAEStgEBxCJF1xULZkN7QdTg7dmjdrR_XZUhddWwhRRoOKglsuawLJXwwq5LsxU2JfA0HC7864ew_fvHfQCyoaxPeO0ZAlRfBwwXHfsno9YlQEobGMwpPaY2wavbl4UiAaKt7xWPL1m3wj0G_zDei_Xn2cc5JzxcILKJCfNJg38UqWnIMZv5j2Ju32gNFclCQh1iMaZi8cj-3X8_w5WS-Wru2J6swyShl9pcgQCaJ0Tk5Bq2XjytnTD6hQ&gsessionid=I4aKCQ7jbsA4OGUtTtxHhQIOFaQTMfYKGogL8LE5rlAJwv-IP-JNRw",
   "https://www.google.com/goto?url=CAESxAUBxCJF1-W0dxQD96kbPruzPedf-QJQalKKgtj831poRWH3nU38wkfoM9CtKreHK7ElMIHoaiqEkExOEuuzqpcEyfy1icJ_914yeHO7tv58nsrcfB43ehQATzApuaH8KeGCBaoku6zWqLmv-R8gzg_U6WZqAecq13pon-zs4DmIae4PKfFPlJMmQG6_KExV3fXL4hHtYH3g3mCqNcVA3AzSPXhEt8Ac9SygqtbqtI_xISrV8eGv2hFF1iS1lZK7jHSo9qO2AMG-hUhABDCxGTs0H_h6ykvnUT7cjl7NZwoQ-QTk2YG_qpP62qx1GbELtU-fM0OcK9w75pSA4foEBeahnET5Sq_s6oZPXNdMkVrHR_Sx87FPkJ1r9iXz3InfGm9BVfAEXOz1qpNUtf9XHzIWswMSjtnBK0E5U0xmezwxcP_To6laZlsGRHuHHQtxOMzOe5EI5U5g5u0t8FE-XVlB2P3pLna4IMT9q64i41rvkBRRImR_Bhiwm5fa5dLJuHNcCbaYYVPMQx8wdgNqZh5lnfVHRE3r8OiEcvpNwvEGbG9txD1pP6LUbFvKf6t_aclcBKGhuB02svTZyaKfRJ-5g8v7ux__OXQqFxtiB751iuiCncQre2SQ-Az_Y39J1tuKdEYHrgBOl_14wpai5SJ2IfxSfTDliaLK6jnYO8M-RQKUVpgBIsgS5pJ0tdSBrNiyF9nk2kcOtkLRi_PHAVt4PgDaKO3G6yhp8d0UB4v5xim8RnKmb1918ASVTAQqKaSY1ISK6DOZ94dj5vIlyFgysznIP2Hj6ZYc6xvTaYBP62RHbT-3bhLZ2WLK0IcIVwwmr23YnIScEdcdFO58BzPaB2db454-J9428jPnosz-43zqYr9g4Q18VCZJAHHWjU1WK49Mijz8nyNcccrsvYG9m0_UDfKHqgH9xDJYpS0PaUWc4m8&gsessionid=ElYlaJPuIhsOLN_l9z618A-T8hGy5DJGcbspOU1tF1kwhGoT_kfjgQ",
+  "https://www.journaldesfemmes.fr/maman/ecole/college-auguste-renoir/college-0131261A",
   "https://www.laprovence.com/actu/en-direct/5010900/marseille-le-college-arthur-rimbaud-remporte-le-concours-des-colleges-fleuris.html",
   "https://www.laprovence.com/actu/en-direct/6693490/video-marseille-la-greve-des-colleges-deducation-prioritaire-se-prolonge.html",
   "https://www.laprovence.com/article/economie/3165609/avec-lacademie-daix-marseille-et-la-sacem-les-eleves-vont-connaitre-la-chanson.html",
   "https://www.laprovence.com/article/edition-marseille/3596975/le-soir-le-sport-change-la-cite.html",
   "https://www.laprovence.com/article/edition-marseille/3990170/a-malpasse-les-profs-crient-leur-ras-le-bol-de-la-violence.html",
   "https://www.laprovence.com/article/edition-marseille/5134588/une-dictee-rassemble-600-marseillais-au-college-renoir.html",
+  "https://www.laprovence.com/article/edition-marseille/5420765/au-lycee-artaud-la-mixite-fait-ses-preuves-depuis-40-ans.html",
+  "https://www.laprovence.com/article/edition-martigues-istres/6693085/greves-en-chaine-dans-trois-colleges-deducation-prioritaire.html",
   "https://www.laprovence.com/article/politique/72556054439316/jean-castex-se-rend-utile-loin-de-matignon",
   "https://www.ledauphine.com/archives/2026/19-01",
   "https://www.ledauphine.com/archives/2026/25-06",
+  "https://www.ledauphine.com/education/2022/05/17/40-eleves-du-college-francois-mitterrand-en-visite-a-marseille",
+  "https://www.ledauphine.com/education/2023/06/27/college-de-8h-a-18h-pour-la-rentree-2023-ce-n-est-pas-possible",
+  "https://www.ledauphine.com/education/2024/09/26/tirs-sur-un-college-a-marseille-genetet-organise-une-reunion-sur-la-securite",
+  "https://www.ledauphine.com/education/2025/06/03/une-escapade-a-marseille-pour-les-collegiens-de-notre-dame",
   "https://www.ledauphine.com/faits-divers-justice/2026/10/01/colere-des-lyceens-les-tensions-se-multiplient-avec-les-forces-de-l-ordre",
   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-auguste-renoir-13.html",
   "https://www.liberation.fr/debats/2020/05/20/l-ecole-d-apres-ne-s-en-laissera-pas-compter_1788944/",
@@ -89,7 +139,10 @@
   "https://www.site.ac-aix-marseille.fr/clg-renoir/",
   "https://www.site.ac-aix-marseille.fr/clg-renoir/spip",
   "https://www.site.ac-aix-marseille.fr/clg-renoir/spip/spip.php?page=plan&tri_arts=sansnum%20titre",
-  "https://www.site.ac-aix-marseille.fr/clg-renoir/spip/spip.php?page=plan&tri_arts=sansnum+titre"
+  "https://www.site.ac-aix-marseille.fr/clg-renoir/spip/spip.php?page=plan&tri_arts=sansnum+titre",
+  "https://www.terre.defense.gouv.fr/reserve-citoyenne/peripeties-classe-defense-journal-qui-fait-vivre-lengagement-eleves",
+  "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf"
  ],
- "etablissement": "Collège Auguste Renoir (Marseille)"
+ "etablissement": "Collège Auguste Renoir (Marseille)",
+ "referents_cites": "Madame Babou"
 }

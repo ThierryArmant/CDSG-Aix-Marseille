@@ -4118,8 +4118,8 @@ window.CDSG_WEB = {
   "resume": "Le collège François Mitterrand de Veynes a remporté le 1er prix du concours « Féminisons les métiers de l’aéronautique », organisé avec Airbus Helic"
  },
  "college-philibert-le-puy-sainte-reparade": {
-  "date": "26/11/2026",
-  "resume": "Le 9 septembre 2026, le collège Philibert a présenté une classe défense destinée aux élèves de 3e, avec une initiation aux métiers de l’armée, diffusée dans un post vidéo de Réunion la 1ère. Aucun prix, distinction ou récompense n’a été signalé pour cette",
+  "date": "15/12/2026",
+  "resume": "Le 9 septembre 2026, le collège Philibert a présenté une classe défense où les élèves de 3e ont été initiés aux métiers de l’armée, diffusion réalisée dans un post vidéo de Réunion la 1ère. Aucun prix, distinction ou partenaire n",
   "nb": 1,
   "derniere_activite": "2026-09-09",
   "derniers": {
@@ -4300,8 +4300,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-arthur-rimbaud-marseille": {
-  "date": "27/11/2026",
-  "resume": "Les élèves de 6e et 4e ont participé le 24 novembre 2026 à une activité d’hommage pour le 11 novembre et le Remembrance Day. En juin 2026, le Collège Arthur‑Rimbaud a reçu le prix NAH dans la catégorie collège. Le projet de classe",
+  "date": "15/12/2026",
+  "resume": "La dernière activité signalée est le 24 novembre 2026, où les élèves de 6e et 4e ont participé à un hommage",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=21,trim.height=353,trim.width=642/media/hermes/2018-10/2018-10-08/20181008_1_5_1_1_0_obj18603226_1.jpg",
    "source": "https://www.laprovence.com/article/edition-marseille/5187106/de-la-cite-consolat-a-lonu-les-ailes-de-hamza.html",
@@ -4361,16 +4361,16 @@ window.CDSG_WEB = {
   ]
  },
  "college-auguste-renoir-marseille": {
-  "date": "26/11/2026",
-  "resume": "La classe défense du collège Auguste Renoir a été créée le 26 janvier 2024, avec la mise en ligne d’une rubrique d’articles et d’un lien vers le site du ministère de la Défense. La première sortie marquante a été la visite de la base aérienne 701, encadrée par VUIDOT G. Aucun prix ni distinction n’a encore été attribué à la classe.",
-  "nb": 2,
-  "derniere_activite": "2024-01-26",
+  "date": "15/12/2026",
+  "resume": "La classe Défense du collège Auguste Renoir a participé le 19 septembre 2025 au Forum des métiers de la Défense et de la sécurité à la Place Bargemon‑Hôtel de Ville, où les élèves ont rencontré la brigade maritime, l’école des Porte‑Drapeaux et d’autres acteurs du secteur. Elle a également effectué une visite de la base aérienne 701, encadrée par VUIDOT G. Le projet « écrivains de guerre », porté par la classe, bénéficie du soutien du BMPM et du Souvenir Français.",
+  "nb": 4,
+  "derniere_activite": "2025-09-19",
   "derniers": {
    "sortie": {
-    "date": null,
-    "titre": "Visite de la base aérienne 701",
-    "resume": "Des élèves de la classe défense ont effectué une visite de la base aérienne 701, encadrés par VUIDOT G.",
-    "source": "https://www.site.ac-aix-marseille.fr/clg-barnier/spip/-Classe-defense-.html"
+    "date": "2025-09-19",
+    "titre": "Forum des métiers de la Défense et de la sécurité",
+    "resume": "Les élèves ont visité le forum à la Place Bargemon‑Hôtel de Ville, rencontré la brigade maritime, l’école des Porte‑Drapeaux et d’autres acteurs de la sécurité.",
+    "source": "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf"
    },
    "article": {
     "date": "2024-01-26",
@@ -4380,6 +4380,7 @@ window.CDSG_WEB = {
    }
   },
   "sources": [
+   "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf",
    "https://www.site.ac-aix-marseille.fr/clg-barnier/spip/-Classe-defense-.html"
   ],
   "photo": null,
@@ -4532,8 +4533,8 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-pierre-mendes-france-2e-partenariat-vitrolles": {
-  "date": "26/11/2026",
-  "resume": "La classe défense du lycée Pierre‑Mendès‑France a engagé en avril 2026 des discussions pour formaliser une convention de partenariat avec la Direction Générale de l’Armement (DGA) d’Istres, qui est déjà son unité marraine. Aucun prix ni distinction n’est répertorié à ce jour pour la classe. Le référent de la classe défense est M. Chiarri.",
+  "date": "15/12/2026",
+  "resume": "En avril 2026, le lycée Pierre Mendès‑France poursuit les discussions pour formaliser une convention de partenariat dédiée à sa classe défense. L’unité marraine de cette classe est la Direction Générale de l’Armement d’Istres, avec M. Chiarri désigné comme référent. Aucun prix ou distinction n’est mentionné dans les éléments de veille.",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/05/08/les-lyceens-de-mendes-france-chantent-imagine-1778244664_37aba5db1fe964baba5db1fe94fabav_.jpg",
    "source": "https://www.site.ac-aix-marseille.fr/lyc-mendesfrance-vitrolles/spip/",
@@ -4635,12 +4636,13 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-d-arbaud-salon-de-provence": {
-  "date": "26/11/2026",
-  "resume": "La classe défense du collège Joseph d’Arbaud a récemment participé, le 30 avril 2026, à la journée du rallye citoyen où les élèves ont défilé et chanté la Marseillaise devant les militaires de la base. Un partenariat a été officialisé le 9 mai 2026 entre la Délégation Militaire Départementale des Bouches‑du‑Rhône et le ministère de l’Éducation nationale pour soutenir ces actions. Le site du collège mentionne également une rubrique « Autres partenaires défense », sans précision d’activités ou de distinctions associées.",
-  "nb": 3,
+  "date": "15/12/2026",
+  "resume": "Le 9 mai 2026, la classe défense du collège Joseph d’Arbaud a conclu",
+  "nb": 4,
   "sources": [
    "https://www.laprovence.com/article/region/1904006646908514/la-base-aerienne-701-de-salon-de-provence-a-ouvert-ses-portes-a-des-collegiens-pour-lerrallye-citoyen",
-   "https://www.site.ac-aix-marseille.fr/clg-darbaud-salon/spip/"
+   "https://www.site.ac-aix-marseille.fr/clg-darbaud-salon/spip/",
+   "https://www.facebook.com/itjumpeducation?locale=fr_FR"
   ],
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/05/09/les-collegiens-chantent-la-marseillaise-devant-les-grades-1778307374_e35036036bf968f5036036bf947603v_.jpg",
@@ -4654,6 +4656,12 @@ window.CDSG_WEB = {
     "titre": "Chant de la Marseillaise devant les gradés",
     "resume": "Lors de la journée du rallye citoyen, les élèves du collège Joseph d’Arbaud ont défilé et chanté la Marseillaise devant les militaires présents sur la base.",
     "source": "https://www.laprovence.com/article/region/1904006646908514/la-base-aerienne-701-de-salon-de-provence-a-ouvert-ses-portes-a-des-collegiens-pour-lerrallye-citoyen"
+   },
+   "projet": {
+    "date": null,
+    "titre": "CyberLab au collège Joseph d'Arbaud",
+    "resume": "Les élèves des classes relais du collège Joseph d'Arbaud ont participé à une séance CyberLab, activité de cybersécurité visant à les initier aux enjeux de la défense numérique.",
+    "source": "https://www.facebook.com/itjumpeducation?locale=fr_FR"
    }
   },
   "distinctions": []
