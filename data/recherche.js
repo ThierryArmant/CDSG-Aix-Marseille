@@ -655,7 +655,7 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-provence-marseille": {
-  "date": "27/11/2026",
+  "date": "16/12/2026",
   "nb": 6,
   "derniere_activite": "2026-10-14",
   "derniers": {
@@ -692,7 +692,7 @@ window.CDSG_WEB = {
   ],
   "photo": null,
   "distinctions": [],
-  "resume": "Le 14 octobre 2026, les élèves du lycée Provence ont suivi un stage de neuroéducation de deux jours et demi à La Ciotat. En 2025, ils ont participé au projet inter‑académique AR 9 Marseille‑Provence,"
+  "resume": "Le 14 octobre 2026, les élèves de la classe Défense du lycée Provence ont suivi un stage de neuroéducation de deux jours et demi à La Ciot"
  },
  "college-paul-gauthier-cavaillon": {
   "date": "06/12/2026",
@@ -3938,15 +3938,15 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-saint-joseph-gap": {
-  "date": "27/11/2026",
+  "date": "16/12/2026",
   "resume": "La classe de défense du lycée Saint‑Joseph de Gap a lancé, le 10 novembre 2026, un programme mensuel de découverte",
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/17D757F7-D2DF-4872-ACA3-65679C825285/FB1200/photo-1794248475.jpg",
    "source": "https://www.ledauphine.com/education/2026/11/09/ca-leur-ouvre-l-esprit-la-classe-de-defense-permet-de-decouvrir-les-coulisses-de-l-armee",
    "manuel": false
   },
-  "nb": 10,
-  "derniere_activite": "2026-11-10",
+  "nb": 13,
+  "derniere_activite": "2026-11-12",
   "derniers": {
    "distinction": {
     "date": "2025-06-06",
@@ -3961,10 +3961,10 @@ window.CDSG_WEB = {
     "source": "https://alpesdusud.laradioplus.com/news/hautes-alpes/15902/a-gap-le-lycee-saint-joseph-lance-un-programme-de-decouverte-des-metiers-de-la-defense"
    },
    "ceremonie": {
-    "date": "2026-11-05",
-    "titre": "Cérémonie de signature de la convention",
-    "resume": "Les élèves, l’équipe éducative et des militaires assistent à la cérémonie de signature de la convention le 5 novembre 2026.",
-    "source": "https://www.ledauphine.com/education/2026/11/09/ca-leur-ouvre-l-esprit-la-classe-de-defense-permet-de-decouvrir-les-coulisses-de-l-armee"
+    "date": "2026-11-12",
+    "titre": "Cérémonie du 11 novembre",
+    "resume": "Les élèves de 3e de la Classe Défense du lycée Saint‑Joseph (Gap) ont assisté, le 11 novembre 2026, à la cérémonie de commémoration nationale à Capbreton.",
+    "source": "https://www.facebook.com/StJoCap"
    },
    "convention": {
     "date": "2026-11-05",
@@ -3998,10 +3998,12 @@ window.CDSG_WEB = {
    }
   ],
   "sources": [
+   "https://www.facebook.com/StJoCap",
    "https://alpesdusud.laradioplus.com/news/hautes-alpes/15902/a-gap-le-lycee-saint-joseph-lance-un-programme-de-decouverte-des-metiers-de-la-defense",
    "https://www.ledauphine.com/education/2026/11/09/ca-leur-ouvre-l-esprit-la-classe-de-defense-permet-de-decouvrir-les-coulisses-de-l-armee",
    "https://www.facebook.com/stjosephgap/posts/f%C3%A9licitations-%C3%A0-la-classe-de-3e3-qui-remporte-le-3%C3%A8me-prix-acad%C3%A9mique-du-concour/1566774207968737",
-   "https://www.facebook.com/stjosephgap/photos/2049076676405152"
+   "https://www.facebook.com/stjosephgap/photos/2049076676405152",
+   "https://www.instagram.com/p/Dfjv6x4jxpj"
   ]
  },
  "lp-charles-mongrand-port-de-bouc": {
@@ -4218,7 +4220,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "lycee-agricole-des-emeyeres-gap": {
-  "date": "27/11/2026",
+  "date": "16/12/2026",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=163,trim.height=1015,trim.width=1800/media/hermes/20231222/20231222_1_2_7_1_1_obj28910417_1.jpeg",
    "source": "https://www.laprovence.com/article/region/85104434608324/salon-de-provence-les-meilleurs-jeunes-bergers-de-la-region-se-sont-affrontes-lors-des-ovinpiades",
@@ -4577,13 +4579,20 @@ window.CDSG_WEB = {
   "sources": []
  },
  "lycee-paul-langevin-martigues": {
-  "date": "28/11/2026",
-  "nb": 0,
-  "photo": null,
-  "derniere_activite": null,
+  "date": "16/12/2026",
+  "nb": 1,
+  "photo": {
+   "url": "https://www.sciencesalecole.org/wp-content/uploads/2022/10/bannierePrixIRCGN.png",
+   "source": "https://www.sciencesalecole.org/concours-cgenial-rencontre-avec-les-gendarmes-experts-de-lircgn-pour-les-eleves-du-lycee-paul-langevin-de-martigues/",
+   "manuel": false
+  },
+  "derniere_activite": "2022-10-26",
   "derniers": {},
   "distinctions": [],
-  "sources": []
+  "sources": [
+   "https://www.sciencesalecole.org/concours-cgenial-rencontre-avec-les-gendarmes-experts-de-lircgn-pour-les-eleves-du-lycee-paul-langevin-de-martigues/"
+  ],
+  "resume": "La dernière activité de la classe défense du lycée Paul Langevin (Martigues) est le partenariat signé le 26 octobre 2022 avec l’Institut de Recherche Criminelle de la Gendarmerie Nationale (IRCGN) dans le cadre du dispositif Sciences à l"
  },
  "annot-castellane-alpes-de-haute-provence": {
   "date": "28/11/2026",
@@ -4667,8 +4676,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-charloun-rieu-saint-martin-de-crau": {
-  "date": "27/11/2026",
-  "resume": "La classe défense du collège Charloun‑Rieu a organisé, le 10 novembre 2026, sa première cérémonie interne du 11‑Novembre, marquant la commémoration de l’armistice de 1918. Depuis le 1er septembre 2026, le projet d’ouverture d’une classe de défense en troisième pour la rentrée",
+  "date": "16/12/2026",
+  "resume": "La classe de défense du collège Charloun‑Rieu a organisé, le 10 novembre 2026, sa première cérémonie interne de commémoration du 11‑Novembre, événement porté par la classe défense. Elle prévoit d’ouvrir, dès la rentrée 2026‑2027, une classe de défense en troisième,",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/09/01/olivier-puccini-principal-du-college-charloun-rieu-1788254290_8c2ca5d9869a6c03ca5d9869aa43cav_.jpg",
    "source": "https://www.laprovence.com/article/societe/1091100841043314/des-equipes-engagees-et-des-objectifs-stimulants-le-college-charloun-rieu-ambitieux-a-saint-martin-de-crau",

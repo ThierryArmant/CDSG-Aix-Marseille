@@ -193,6 +193,18 @@ window.CDSG_ACTUS = [
   "ville": "Salon-de-Provence"
  },
  {
+  "date": "2026-11-12",
+  "type": "ceremonie",
+  "titre": "Cérémonie du 11 novembre",
+  "resume": "Les élèves de 3e de la Classe Défense du lycée Saint‑Joseph (Gap) ont assisté, le 11 novembre 2026, à la cérémonie de commémoration nationale à Capbreton.",
+  "source": "https://www.facebook.com/StJoCap",
+  "image": null,
+  "site": "facebook.com (extrait public)",
+  "fiche": "lycee-saint-joseph-gap",
+  "etab": "Lycée Saint-Joseph",
+  "ville": "Gap"
+ },
+ {
   "date": "2026-11-11",
   "type": "ceremonie",
   "titre": "Félicitations du maire de Mallemort",
@@ -270,18 +282,6 @@ window.CDSG_ACTUS = [
   "titre": "Commémoration de l’armistice de 1918",
   "resume": "Le collège Charloun Rieu organise, le mardi 10 novembre 2026, une commémoration de l’armistice de 1918, événement généralement porté par la classe défense.",
   "source": "https://www.site.ac-aix-marseille.fr/clg-rieu/spip/",
-  "image": null,
-  "site": "site.ac-aix-marseille.fr",
-  "fiche": "college-charloun-rieu-saint-martin-de-crau",
-  "etab": "Collège Charloun Rieu",
-  "ville": "Saint-Martin-de-Crau"
- },
- {
-  "date": "2026-11-10",
-  "type": "ceremonie",
-  "titre": "Cérémonie interne de commémoration du 11‑Novembre",
-  "resume": "Le 10 novembre 2026, le collège Charloun Rieu a tenu sa première cérémonie interne du 11‑Novembre, rassemblant direction, enseignants, personnel et élèves.",
-  "source": "https://www.site.ac-aix-marseille.fr/clg-rieu/spip/La-communaute-scolaire-unie-pour-la-commemoration-du-11-Novembre.html",
   "image": null,
   "site": "site.ac-aix-marseille.fr",
   "fiche": "college-charloun-rieu-saint-martin-de-crau",
