@@ -2,6 +2,19 @@
  "fiche": "annot-castellane-alpes-de-haute-provence",
  "elements": [
   {
+   "type": "ceremonie",
+   "date": "2026-01-17",
+   "titre": "Réception par le maire",
+   "extrait": "Le maire Bernard Liperini a reçu les élèves afin de leur souhaiter une semaine placée sous le signe de la découverte et de l'apprentissage.",
+   "resume": "Le maire de Castellane, Bernard Liperini, a accueilli les cinq collégiens pour leur souhaiter une semaine de découverte des métiers de la sécurité.",
+   "source": "https://www.laprovence.com/article/societe/14070667755699/des-collegiens-a-la-decouverte-des-metiers-de-la-securite-en-stage-dobservation-a-castellane",
+   "page": "Des collégiens à la découverte des métiers de la sécurité en stage d'observation à Castellane",
+   "site": "laprovence.com",
+   "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/01/17/les-jeunes-stagiaires-1768643435_0cb5d1fe46696e0c5d1fe4669d8c5dv_.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-17"
+  },
+  {
    "type": "article",
    "date": null,
    "titre": "Quiz Brevet – Défense nationale et coopération internationale",
@@ -11,6 +24,17 @@
    "page": "Collège du Verdon, Castellane (04), avis et classement, toutes les infos et les spécialités - L'Etudiant",
    "site": "letudiant.fr",
    "trouve_le": "2026-11-11"
+  },
+  {
+   "type": "ceremonie",
+   "date": null,
+   "titre": "Remise officielle du drapeau de la 1ère Armée",
+   "extrait": "Pour la 10ème fois déjà, le collège Lou Castellas a organisé la remise officielle du drapeau de la 1ère Armée aux élèves de Marguerittes",
+   "resume": "Le collège Lou Castellas a, pour la dixième fois, procédé à la remise officielle du drapeau de la 1ère Armée aux élèves de Marguerittes, marquant une cérémonie de tradition défense.",
+   "source": "https://www.facebook.com/mairiedemarguerittes/posts/pour-la-10%C3%A8me-fois-d%C3%A9j%C3%A0-le-coll%C3%A8ge-lou-castellas-a-organis%C3%A9-la-remise-officielle/1451918513755453",
+   "page": "Pour la 10ème fois déjà, le collège Lou Castellas a ...",
+   "site": "facebook.com (extrait public)",
+   "trouve_le": "2026-12-17"
   }
  ],
  "recherches": [
@@ -23,6 +47,11 @@
    "date": "2026-11-28",
    "pages": 25,
    "nouveaux": 0
+  },
+  {
+   "date": "2026-12-17",
+   "pages": 26,
+   "nouveaux": 2
   }
  ],
  "exclus": [],
@@ -31,10 +60,17 @@
   "https://alpesdusud.alpes1.com/news/alpes-de-haute-provence/99151/haute-provence-l-ecole-rurale-et-de-montagne-se-reinvente",
   "https://annuaire-education.fr/etablissement/castellane/college-du-verdon/0040004H.html",
   "https://college-lycee.com/college-du-verdon/Castellane-0040004H",
+  "https://digitevent-images.s3.amazonaws.com/6661b61c8af04bed5a7bfafe/sponsorAttachment/b3ba08e0-11d3-4568-b60a-ced5f6a85582-dossier-presse-de-rentree-dsden-04.pdf",
   "https://eduscol.education.gouv.fr/sites/default/files/document/2026guidecommemorationsexemplesceremoniescommemorativespdf-129274.pdf",
+  "https://eterritoire.fr/territoires/france,provence-alpes-cote-d-azur,alpes-de-haute-provence/college",
+  "https://fr.wikipedia.org/wiki/Annot",
   "https://fr.wikipedia.org/wiki/Castellane",
+  "https://ledauphine.com/haute-provence/castellane",
   "https://lumigo.app/fr/fr/schools/provence-alpes-cote-d-azur/alpes-de-haute-provence/castellane/colleges/college-du-verdon",
   "https://lyceevaclavhavel.fr/actions/classe_defense/la-classe-defense-remporte-le-1er-prix-national-du-ssa",
+  "https://provence-alpes-cotedazur.com/decouvrir/villes/alpes-de-haute-provence/annot",
+  "https://resultats-lycee.fr/carte-scolaire/004/peyroules-04148",
+  "https://stlouis-stemarie.com/commemoration-du-11-novembre-les-collegiens-au-coeur-du-devoir-de-memoire-et-de-la-transmission-de-la-paix",
   "https://tavily.com/knowledge/company/ucCwypmie1zA",
   "https://www.ac-aix-marseille.fr/InternatExcellence",
   "https://www.ac-aix-marseille.fr/les-internats-dans-les-alpes-de-haute-provence-122027",
@@ -47,7 +83,14 @@
   "https://www.calameo.com/books/0060139814fcdcc954b64",
   "https://www.castellane-verdon.com/rever/les-villages-de-caractere-a-proximite/annot",
   "https://www.defense.gouv.fr/sante/actualites/lycee-vaclav-havel-remporte-concours-national-classes-defense-securite-globale-du-service-sante",
+  "https://www.facebook.com/GendarmerieAlpesDeHauteProvence/posts/forum-des-metiers-ce-lundi-16-mars-les-militaires-de-la-compagnie-de-castellane/1257572383227681",
   "https://www.facebook.com/GendarmerieAlpesDeHauteProvence/posts/visite-de-la-classe-de-seconde-option-defensece-19-mai-la-classe-de-2nde-option-/1309086378076281",
+  "https://www.facebook.com/armee2terre/posts/lesaviezvous-les-lyc%C3%A9es-militaires-de-la-d%C3%A9fense-dispensent-un-enseignement-acad/4570777176296865",
+  "https://www.facebook.com/departement04/posts/la-tourn%C3%A9e-des-coll%C3%A8ges-se-poursuit-apr%C3%A8s-plusieurs-journ%C3%A9es-de-rencontres-avec/1224089516410509",
+  "https://www.facebook.com/laprovence/posts/dans-les-alpes-de-haute-provence-%C3%A0-annot-les-militaires-disposent-d%C3%A9sormais-dun-/1456824169822076",
+  "https://www.facebook.com/mairiedecastellane/posts/%EF%B8%8F-devoir-de-m%C3%A9moire-c%C3%A9r%C3%A9monie-du-8-mai-1945aujourdhui-la-commune-de-castellane-a/1282498120754324",
+  "https://www.facebook.com/mairiedemarguerittes/posts/pour-la-10%C3%A8me-fois-d%C3%A9j%C3%A0-le-coll%C3%A8ge-lou-castellas-a-organis%C3%A9-la-remise-officielle/1451918513755453",
+  "https://www.francebleu.fr/vie-quotidienne/voyages-vacances/destination-provence-annot-entrevaux-castellane-et-colmars-les-alpes-avec-verdon-tourisme-1598349360",
   "https://www.google.com/goto?url=CAES1QEBxCJF12Vx-xc0u5Nz4Rt_et6imM7l_Xt4Q2sIKGzyYf6wIlUgRadRXLoR3TJkHxQr8Zr-PpV9tfwmVeFb9jd_e84CA2xVFb_WOOdZMbrZ7tlUJW3cvjXk8M5HyThmnBm-Ci-K7ivgKaz9q8h_Fx8Rt-p0y0W47hQsJGOiefVkwQ3X_LwXwtVzgPkJMdTBIkJd9TfkGF7dzQ6I8gFyX4BPB_2uVbASqM2bjqZ3AnopZT7Wa-gSwHiJzWaRGx-JJoXy_x9B669DDP2hxhg9ziG4MMicnf4&gsessionid=MobyBv0vyhHEHzgVVN9w_mqHMqnYYeV5a1jUvlpdVeY6nPqbZsTuBg",
   "https://www.google.com/goto?url=CAES4QEBxCJF121JwFkZps70Wh2YCgusdH8uG9JjnR8Ir1-44qSIXLnu4xIhbWW5_4gQli01fAV4SojClaSq64BVy8b-K-xr8M9HZYstBLGQeLOCbwuv-hkCRzmoLueoOB2QKERrhtqfzmc5Zyjjuw4MxcyTitBSqJxZ1z4hRWmjc7cS9IoFeMzdOxvIhIdEJmfnQB24FbT1vI-JtVXJMeJ52qug3xnztJ3gwy72uGPVJojgZJChhA4EDFvV6Dp0GKaQAztrKOgkNKYEiuSwWIQAJct3tqAZm2QNBzW7QEv0bdnfoP4&gsessionid=RJWOBrYw91JwcySmwOoOndaKafF-PUD9udpFLTv5eYsvK0oSrqg8_w",
   "https://www.google.com/goto?url=CAES6gEBxCJF1_E53YFKHexO_PZw-thPkD5my3xvQidfSW3eGyW5KIZzlK1bcOcwX3VKaalnPEtHWJV7zWKZ_iT_YEtsKVSAy2sgo5_ldFI7kCAU0g67Bk7B60HpJgk-7SDnEqYcwEpxJuFgS2Bjadk7fsA8evhnQ08CilAbzHZOzSXKYlweHfQcAwewqMFacVoHar3zt24VeeBgk_pe7d5WDK7wW3vakN2Ruvf6hqt8pkcao9cMBmD9hhhDv-7xSdGJf9YNCiqha0xhUOrcAKTVCzWKQqrs3YZybJkx-zqTVBEQwEj_nV_jF2FMz9U&gsessionid=RJWOBrYw91JwcySmwOoOndaKafF-PUD9udpFLTv5eYsvK0oSrqg8_w",
@@ -62,12 +105,22 @@
   "https://www.google.com/goto?url=CAESuAEBxCJF14ZsLjIATHDQ-eZvCWhsLTUYxLkVHHKSgVIaeskqHYvB7ZH6faAqvUpBa1JGpGOYXB0qquQeoILTcrDg0ZlXG8T9LyXodoKQ8fzL193KjaDNDnHZcypAGJzCJb1Fqrg4BZn4L2Gdcfi8AIj4_kCuvjLW6Jc9CFYSfPQvTKlBagx1HSKq-yahadGV4hJobzg4ea2B25y6F8gGrhBHr6KY2nAQJaDnZVjzKDjYfszzWQUoi5zM&gsessionid=jT4XsMbGkNevuvyEsfbjRfMONNr5SHFsVP-m9WynsM1uvtAuUS_iBw",
   "https://www.hauteprovenceinfo.com/actualite-42671-banon-connaissez-vous-les-classes-defense",
   "https://www.investinalpesdehauteprovence.com/wp-content/uploads/2020/07/dp-irresistible-alpesdehauteprovence-2020.pdf",
+  "https://www.journaldesfemmes.fr/maman/ecole/classement/evaluations-nationales/castellane/ville-04039",
   "https://www.lamarseillaise.fr/societe/les-moyens-du-second-degre-en-recul-dans-les-alpes-de-haute-provence-AHLM069283",
+  "https://www.laprovence.com/article/culture-loisirs/99611168818255/le-grand-ecran-a-la-conquete-des-collegiens-des-alpes-de-haute-provence-avec-le-nouveau-projet-cine-mistral",
+  "https://www.laprovence.com/article/edition-alpes/5668630/encore-une-rentree-en-baisse-deleves.html",
+  "https://www.laprovence.com/article/region/15184232714098/a-castellane-120-collegiens-sur-les-planches-pour-la-7-edition-du-festival-inter-colleges",
+  "https://www.laprovence.com/article/region/53751683313439/plusieurs-colleges-evacues-dans-les-alpes-de-haute-provence-a-la-suite-dune-alerte-a-la-bombe",
+  "https://www.laprovence.com/article/region/5548039601127214/une-principale-gere-trois-colleges-distants-de-plus-de-20-kilometres-dans-les-alpes-de-haute-provence",
   "https://www.laprovence.com/article/societe/1121225547043914/rentree-scolaire-2026-dans-les-alpes-de-haute-provence-les-images-du-retour-en-classe-sur-le-territoire",
+  "https://www.laprovence.com/article/societe/14070667755699/des-collegiens-a-la-decouverte-des-metiers-de-la-securite-en-stage-dobservation-a-castellane",
   "https://www.laprovence.com/article/societe/3574714045044114/operation-colleges-morts-eleves-parents-et-enseignants-manifestent-contre-la-fermeture-de-classe-a-annot",
   "https://www.ledauphine.com/education/2016/02/05/carte-interactive-le-classement-2016-des-colleges-dans-nos-departements",
   "https://www.ledauphine.com/education/2026/02/13/les-syndicats-alertent-sur-une-degradation-des-conditions-dans-les-colleges",
   "https://www.ledauphine.com/education/2026/06/10/territoire-educatif-rural-un-label-pour-l-acces-a-la-culture",
+  "https://www.ledauphine.com/education/resultats-examens?departmentCode=4&city=Castellane&diplomaCode=670&serieCode=G",
+  "https://www.ledauphine.com/societe/2026/02/01/villes-et-villages-ou-il-fait-bon-vivre-dans-les-alpes-de-haute-provence-decouvrez-le-classement-2026",
+  "https://www.ledauphine.com/sport/2021/06/08/castellane-un-quatuor-en-phase-d-apprentissage",
   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-du-verdon-04.html",
   "https://www.mairie-castellane.fr/etablissements-scolaires-a-castellane",
   "https://www.mairie-castellane.fr/img/theme/documents/LMAVS/bulletin-municipal/2012-2019/16_castellaneinfo_12_2015.pdf",
@@ -76,8 +129,11 @@
   "https://www.persee.fr/doc/r1848_1155-8822_1954_ant_16_1_2416",
   "https://www.saint-andre-les-alpes.fr/images/marie_pierre/brochures-reflets2016.pdf",
   "https://www.servicehistorique.sga.defense.gouv.fr/ark/578691",
+  "https://www.site.ac-aix-marseille.fr/clg-lancon-provence/",
   "https://www.site.ac-aix-marseille.fr/clg-verdon/",
+  "https://www.tourisme-alpes-haute-provence.com/visites-et-musees/4779490_site-et-monument-historique-castellane-eglise-saint-joseph",
   "https://www.villagesdecaractere04.fr/wp-content/uploads/2024/02/pv-cs-smvcc-20240215.pdf"
  ],
- "etablissement": "Annot / Castellane (Alpes-de-Haute-Provence)"
+ "etablissement": "Annot / Castellane (Alpes-de-Haute-Provence)",
+ "unite_citee": "1ère Armée"
 }

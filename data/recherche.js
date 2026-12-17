@@ -420,8 +420,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du Collège d’altitude Vauban a été très active en novembre 2026, avec une présentation des CRS de montagne le 19 novembre et des interventions conjointes de la police municipale et de la police nationale le 9 novembre pour sensibiliser les élèves à la sécurité et aux gestes de défense. Le collège bénéficie d’une convention de partenariat signée en 2023 pour la mise en place de la classe défense, dont le référent est M. Doret (HG), et est soutenu par le 7ᵉ Bataillon de chasseurs alpins de Varces, unité marraine du dispositif. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
  },
  "college-les-gorguettes-cassis": {
-  "date": "29/11/2026",
-  "nb": 16,
+  "date": "17/12/2026",
+  "nb": 17,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/04/28/z-1745823815_c078cdcaec086f478cdcaec08e878cv_.jpg",
    "source": "https://www.laprovence.com/article/region/6197844713739414/a-cassis-une-capsule-temporelle-enterree-par-les-eleves-du-college-des-gorguettes",
@@ -442,10 +442,10 @@ window.CDSG_WEB = {
     "source": "https://www.laprovence.com/article/edition-aubagne/2832566/les-collegiens-des-gorguettes-seduquent-a-la-defense.html"
    },
    "convention": {
-    "date": "2022-09-07",
-    "titre": "Convention classe défense",
-    "resume": "Convention signée le 7 septembre 2022 pour la mise en place de la classe défense au collège Les Gorguettes (Cassis), avec l'unité marraine 1er REC d'Aubagne.",
-    "source": "https://www.site.ac-aix-marseille.fr/reseau-legarlaban/spip/Classe-defense-au-college-les-Gorguettes-Cassis.html"
+    "date": "2023-09-06",
+    "titre": "Renouvellement du partenariat 1er REC",
+    "resume": "Le chef de corps du 1er Régiment étranger de Cavalerie a renouvelé le partenariat avec le collège Les Gorguettes, prévoyant des activités communes entre élèves et légionnaires.",
+    "source": "https://fr.linkedin.com/posts/legion-etrangere_1rec-legionnation-classedefense-activity-7105150725243973632-neuE"
    },
    "article": {
     "date": "2023-07-08",
@@ -463,15 +463,15 @@ window.CDSG_WEB = {
   "distinctions": [],
   "sources": [
    "https://www.laprovence.com/article/region/6197844713739414/a-cassis-une-capsule-temporelle-enterree-par-les-eleves-du-college-des-gorguettes",
+   "https://fr.linkedin.com/posts/legion-etrangere_1rec-legionnation-classedefense-activity-7105150725243973632-neuE",
    "https://www.site.ac-aix-marseille.fr/reseau-legarlaban/spip/Classe-defense-au-college-les-Gorguettes-Cassis.html",
    "https://www.site.ac-aix-marseille.fr/clg-gorguettes/spip/Classe-Defense-parcours-sans-accrocs-aux-branches.html?lang=fr",
    "https://www.site.ac-aix-marseille.fr/clg-gorguettes/spip/Classe-Defense-la-Legion-nous-rend-visite.html",
    "https://www.facebook.com/1erREC/posts/lanc%C3%A9-en-2021-le-partenariat-entre-la-classedefense-du-coll%C3%A8ge-des-gorguettes-%C3%A0-/527120956119537?locale=hi_IN",
    "https://mapa.aji-france.com/mapa/marche/77611/pdf",
-   "https://www.laprovence.com/article/edition-aubagne/2832566/les-collegiens-des-gorguettes-seduquent-a-la-defense.html",
-   "https://www.facebook.com/1erREC/photos/527120909452875?locale=hi_IN"
+   "https://www.laprovence.com/article/edition-aubagne/2832566/les-collegiens-des-gorguettes-seduquent-a-la-defense.html"
   ],
-  "resume": "La classe défense du collège Les Gorguettes (Cassis) est par"
+  "resume": "La classe défense du collège Les Gorguettes (Cassis) est toujours parrainée par le 1er Régiment étranger de cavalerie d’Aubagne, partenariat renouvelé le 28 avril 2025 avec des activités communes prévues entre élèves et légionnaires. Les professeurs référents de ce dispositif sont M. Berchadsky (histoire‑géographie) et M. Abel (lettres). La dernière activité signalée est la sortie d’intégration en accro‑branche au Cassis Forest, organisée le 29 mai 2023 avec le soutien de la mairie."
  },
  "lycee-frederic-mistral-avignon": {
   "date": "07/12/2026",
@@ -4007,7 +4007,7 @@ window.CDSG_WEB = {
   ]
  },
  "lp-charles-mongrand-port-de-bouc": {
-  "date": "28/11/2026",
+  "date": "17/12/2026",
   "nb": 0,
   "photo": null,
   "derniere_activite": null,
@@ -4454,7 +4454,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "champfleury-prive-vaucluse": {
-  "date": "28/11/2026",
+  "date": "17/12/2026",
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/61322E44-68A2-4561-8369-5BC27766EBE5/FB1200/photo-1780599090.jpg",
    "source": "https://www.ledauphine.com/education/2026/06/04/on-connait-les-dix-laureats-du-prix-de-l-education-citoyenne",
@@ -4595,10 +4595,16 @@ window.CDSG_WEB = {
   "resume": "La dernière activité de la classe défense du lycée Paul Langevin (Martigues) est le partenariat signé le 26 octobre 2022 avec l’Institut de Recherche Criminelle de la Gendarmerie Nationale (IRCGN) dans le cadre du dispositif Sciences à l"
  },
  "annot-castellane-alpes-de-haute-provence": {
-  "date": "28/11/2026",
-  "resume": "La classe Annot / Castellane a récemment proposé un quiz « Défense nationale et coopération internationale » sur le site du Collège du Verdon, destiné aux élèves préparant le brevet et portant sur l’enseignement moral et civique. Aucun prix, distinction ou partenariat n’a été signalé dans les informations disponibles. Aucun autre fait marquant n’a été relevé pour le moment.",
-  "nb": 1,
+  "date": "17/12/2026",
+  "resume": "Le 17 janvier 2026, le maire de Castellane, Bernard Liperini, a reçu les cinq collégiens de la classe Annot",
+  "nb": 3,
   "derniers": {
+   "ceremonie": {
+    "date": "2026-01-17",
+    "titre": "Réception par le maire",
+    "resume": "Le maire de Castellane, Bernard Liperini, a accueilli les cinq collégiens pour leur souhaiter une semaine de découverte des métiers de la sécurité.",
+    "source": "https://www.laprovence.com/article/societe/14070667755699/des-collegiens-a-la-decouverte-des-metiers-de-la-securite-en-stage-dobservation-a-castellane"
+   },
    "article": {
     "date": null,
     "titre": "Quiz Brevet – Défense nationale et coopération internationale",
@@ -4607,10 +4613,16 @@ window.CDSG_WEB = {
    }
   },
   "sources": [
-   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-du-verdon-04.html"
+   "https://www.laprovence.com/article/societe/14070667755699/des-collegiens-a-la-decouverte-des-metiers-de-la-securite-en-stage-dobservation-a-castellane",
+   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-du-verdon-04.html",
+   "https://www.facebook.com/mairiedemarguerittes/posts/pour-la-10%C3%A8me-fois-d%C3%A9j%C3%A0-le-coll%C3%A8ge-lou-castellas-a-organis%C3%A9-la-remise-officielle/1451918513755453"
   ],
-  "photo": null,
-  "derniere_activite": null,
+  "photo": {
+   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/01/17/les-jeunes-stagiaires-1768643435_0cb5d1fe46696e0c5d1fe4669d8c5dv_.jpg",
+   "source": "https://www.laprovence.com/article/societe/14070667755699/des-collegiens-a-la-decouverte-des-metiers-de-la-securite-en-stage-dobservation-a-castellane",
+   "manuel": false
+  },
+  "derniere_activite": "2026-01-17",
   "distinctions": []
  },
  "college-joseph-vernet-avignon": {
@@ -4713,13 +4725,38 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-emilie-de-mirabeau-marignane": {
-  "date": "28/11/2026",
-  "nb": 0,
-  "photo": null,
-  "derniere_activite": null,
-  "derniers": {},
-  "distinctions": [],
-  "sources": []
+  "date": "17/12/2026",
+  "nb": 1,
+  "photo": {
+   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=65,trim.height=354,trim.width=642/media/hermes/2018-10/2018-10-23/20181023_1_2_10_4_1_obj18718565_1.jpg",
+   "source": "https://www.laprovence.com/article/papier/5209333/les-metiers-de-lartisanat-ont-de-vrais-atouts-pour-lavenir.html",
+   "manuel": false
+  },
+  "derniere_activite": "2018-10-23",
+  "derniers": {
+   "distinction": {
+    "date": "2018-10-23",
+    "titre": "Concours photo primé",
+    "resume": "Deux photos réalisées par des élèves du collège Émilie de Mirabeau ont reçu un prix lors du concours photo organisé dans le cadre du forum des métiers à Marignane.",
+    "source": "https://www.laprovence.com/article/papier/5209333/les-metiers-de-lartisanat-ont-de-vrais-atouts-pour-lavenir.html"
+   }
+  },
+  "distinctions": [
+   {
+    "date": "2018-10-23",
+    "titre": "Concours photo primé",
+    "resume": "Deux photos réalisées par des élèves du collège Émilie de Mirabeau ont reçu un prix lors du concours photo organisé dans le cadre du forum des métiers à Marignane.",
+    "source": "https://www.laprovence.com/article/papier/5209333/les-metiers-de-lartisanat-ont-de-vrais-atouts-pour-lavenir.html",
+    "verifie": "presse",
+    "sources": [
+     "https://www.laprovence.com/article/papier/5209333/les-metiers-de-lartisanat-ont-de-vrais-atouts-pour-lavenir.html"
+    ]
+   }
+  ],
+  "sources": [
+   "https://www.laprovence.com/article/papier/5209333/les-metiers-de-lartisanat-ont-de-vrais-atouts-pour-lavenir.html"
+  ],
+  "resume": "La dernière activité recensée est le concours photo du 23 octobre 2018, où deux élèves du collège Émilie de Mirabeau ont reçu un prix dans le cadre du forum des métiers à Marignane. Cette distinction souligne l’implication du collège dans des projets artistiques. Aucun autre partenaire ou fait marquant n’est mentionné dans les éléments de veille disponibles."
  },
  "lycee-andre-honnorat-barcelonnette": {
   "date": "29/11/2026",

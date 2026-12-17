@@ -1,6 +1,20 @@
 {
  "fiche": "college-emilie-de-mirabeau-marignane",
- "elements": [],
+ "elements": [
+  {
+   "type": "distinction",
+   "date": "2018-10-23",
+   "titre": "Concours photo primé",
+   "extrait": "Les clichés de deux élèves du collège Émilie de Mirabeau et d'un du collège Georges Brassens ont été primés.",
+   "resume": "Deux photos réalisées par des élèves du collège Émilie de Mirabeau ont reçu un prix lors du concours photo organisé dans le cadre du forum des métiers à Marignane.",
+   "source": "https://www.laprovence.com/article/papier/5209333/les-metiers-de-lartisanat-ont-de-vrais-atouts-pour-lavenir.html",
+   "page": "Marignane : les métiers de l'artisanat ont de vrais atouts pour l'avenir",
+   "site": "laprovence.com",
+   "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=65,trim.height=354,trim.width=642/media/hermes/2018-10/2018-10-23/20181023_1_2_10_4_1_obj18718565_1.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-17"
+  }
+ ],
  "recherches": [
   {
    "date": "2026-11-11",
@@ -11,6 +25,11 @@
    "date": "2026-11-28",
    "pages": 26,
    "nouveaux": 0
+  },
+  {
+   "date": "2026-12-17",
+   "pages": 20,
+   "nouveaux": 1
   }
  ],
  "exclus": [],
@@ -18,11 +37,20 @@
   "http://www.terre.defense.gouv.fr/centac/nos-activites-rayonnement/classes-defense",
   "https://assoce.fr/departement/13/BOUCHES-DU-RHONE/commune/13054/Marignane?cat=education",
   "https://college-lycee.com/college-emilie-de-mirabeau/Marignane-0131608C",
+  "https://commune-mairie.fr/enseignement/college-emilie-de-mirabeau-0131608C",
   "https://www.addap13.org/IMG/pdf/bi14-actioneducative.pdf",
+  "https://www.adresses-colleges.fr/college-emilie-de-mirabeau-marignane-699.html",
+  "https://www.bouches-du-rhone.gouv.fr/Publications/Publications-environnementales/Eau/Arretes-de-l-eau/2024",
+  "https://www.bouches-du-rhone.gouv.fr/Publications/Publications-environnementales/Enquetes-publiques-hors-ICPE/Pennes-Mirabeau-les",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/22516/137011/file/2017%2002%2021%20Liste%20des%20communes%20%C3%A9quip%C3%A9es%20de%20dispositifs%20de%20recueil%20_%20arrondissement%20_%20Bouches-du-Rh%C3%B4ne.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/25467/153019/file/recueil-13-2017-282-recueil-des-actes-administratifs%20du%2008%20d%C3%A9cembre%202017.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/4954/28488/file/rapport%20d'enqu%C3%AAte%20sur%20l'argile%20%20version%206%20(3).pdf",
   "https://www.education.gouv.fr/ivac/2022/0131608c/college-emilie-de-mirabeau",
   "https://www.facebook.com/100080117060627/posts/c%C3%A9r%C3%A9monie-dnb-linfo-a-%C3%A9t%C3%A9-transmise-aux-lyc%C3%A9es-mais-voici-linfo-avec-le-mail-pou/830282909652270",
   "https://www.facebook.com/100080117060627/posts/ce-soir-/1143243791689512",
+  "https://www.facebook.com/Medias24/posts/la-c%C3%A9r%C3%A9monie-organis%C3%A9e-au-coll%C3%A8ge-royal-de-lenseignement-militaire-sup%C3%A9rieur-a-c/1449633187203612",
   "https://www.facebook.com/VilledeVillefontaine/posts/-mouvement-de-gr%C3%A8ve-mardi-17-novembre-en-raison-dun-mouvement-de-gr%C3%A8ve-pr%C3%A9vu-mar/1437659965182849/",
+  "https://www.facebook.com/armeeszne/posts/-c%C3%A9r%C3%A9monie-de-remise-du-prix-arm%C3%A9es-jeunest-et-des-certificats-d%C3%A9fense-le-4-juin/1115628900589426",
   "https://www.facebook.com/groups/164906032447310/posts/673339411603967/",
   "https://www.facebook.com/groups/471005132931554/posts/26512066981732013/",
   "https://www.facebook.com/groups/814629053270866/posts/1173055434094891/",
@@ -32,6 +60,8 @@
   "https://www.facebook.com/maisondeleuropedeprovence/posts/concours-des-coll%C3%A8ges-avec-toutes-nos-f%C3%A9licitations-pour-les-laur%C3%A9ats-qui-avaien/2001319786572168",
   "https://www.facebook.com/p/Association-Parents-dEl%C3%A8ves-Emilie-de-Mirabeau-100080117060627",
   "https://www.facebook.com/saintjory/posts/-%F0%9D%97%A0%F0%9D%97%BC%F0%9D%98%82%F0%9D%98%83%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81-%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%97%B4%F0%9D%97%BF%F0%9D%97%B2%CC%80%F0%9D%98%83%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%98%82-%F0%9D%97%B7%F0%9D%97%B2%F0%9D%98%82%F0%9D%97%B1%F0%9D%97%B6-%F0%9D%9F%B1-%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%AF%F0%9D%97%BF%F0%9D%97%B2laccueil-de-vos-enfants-dans-les-%C3%A9coles-/1449592820651410/",
+  "https://www.facebook.com/ville.marignane/posts/-c%C3%A9r%C3%A9monie-de-la-sainte-barbe-hier-soir-%F0%9D%97%B9%F0%9D%97%B2%F0%9D%98%80-%F0%9D%98%80%F0%9D%97%AE%F0%9D%97%BD%F0%9D%97%B2%F0%9D%98%82%F0%9D%97%BF%F0%9D%98%80-%F0%9D%97%BD%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%B2%F0%9D%97%BF%F0%9D%98%80-%F0%9D%97%B1%F0%9D%98%82-%F0%9D%97%B0%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%B0%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BF/1582151953945511",
+  "https://www.facebook.com/ville.marignane/posts/-vie-patriotique-les-%C3%A9l%C3%A8ves-de-la-%F0%9D%97%B0%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%80%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%97%F0%9D%97%B2%CC%81%F0%9D%97%B3%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%98%82-%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%B9%F0%9D%97%B2%CC%80%F0%9D%97%B4%F0%9D%97%B2-%F0%9D%97%9A%F0%9D%97%B2%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B4%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%95%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%80%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%80-o/1235005128660197",
   "https://www.google.com/goto?url=CAES3gEBxCJF10z_KzcpOo0wA1ErG_3E-pEY8S1v6QxNZaHfUisb5WduhdPC36uIfSXHrkdqdQKorfUcT-Y5zeG4vz_mCa_wMoLvgMpugJgi_qsWCDpoU8VmMcBuZZ8M3Pfw8i5XdPkyURrxQM-mKpfC7Bp0pnmbX3nLseX1WEPKg9dcso43uijFtUy2O0iocqGBbBuuXuY3kFHdlQpzOQZaMbwWLgabRnSuHu1ouiR-IjibWLCyzQqyeH8lGvKuRIRGL9xN5oqUYmRUCCo1zYIXJdfOJjY1271_gki4nRmx1Jo&gsessionid=rT1nEyBnczV99Jjn4ot187wyAeq4ZuPLuFjG3-OK20NWJCwM_oGqvQ",
   "https://www.google.com/goto?url=CAES4AEBxCJF1_7IcAYTvs6R6_tN_tQMHZnp66s24nZ6FWqUftW2lQufq8C9oxXNphQWUuaZLJX0IN6ts8uE7gWYgtN1ILByzhSQtJdKRCmutLbxlPnQztP7Tm2p-hIOj461EF5R2_yHyPlW66hNAzovWPSSJViGu1-5c99ExQzVX8E9G7n7-gOn2Pcf2JkaPyoUsdM0XiLBYly54JOd8fC_DEDBktBBoUTRkJwwfOVKy5_UU1RFfjfzXJEWJwl9rYowOuZvFMWzVEznOmuMOsk9RCYGc6H7v3eRH6ClJGIVvWknOA&gsessionid=PWxfYVOmkfJCTXk6ZpOOTxEG2GBLwrnBtDz7UIlZyO918krEAg694A",
   "https://www.google.com/goto?url=CAESdAHEIkXXpDtZXUEuwSuVxresbZef1eAlfsZG4r8cv2RVULvUiu1EIx4um2KuAlHdPo2V2MW8sslcTLqpRz9zQCY7R1I091QBVI64py4EayDY3urkB8zNjcvwuRmHq5F-7b7E9ng0WwRs3FAQWHBwIywKHn0i&gsessionid=PWxfYVOmkfJCTXk6ZpOOTxEG2GBLwrnBtDz7UIlZyO918krEAg694A",
@@ -45,10 +75,15 @@
   "https://www.google.com/goto?url=CAESvgEBxCJF1w9RRzTpop01NM2qz-NdMo4-gl_R7-fhTm8PhOGj5rYeZwMDcOgVc4Rklcv7SJrDPDDy92JYSVT49t_moQWtBjfSt88BfT5lsaYJIo8Vfyl0f3qbxn_7kcaGVgbwcU1Ca_Y4eOToTTc7wmtS52mXTMGDj1zpbYFNWBJfmeM7jb_kJKbJErqNP-sWmhLwEJMEsmerzfn0RjKp2LQ9yNwyQXu29u1Gisq7EGr47RjiUvhV3z_LY0b4-bXO&gsessionid=4SgwrM0JNvKdPuyfbRpHTS7GiN2zN6EKUw_4zOesUEAUQzd4BpmD1A",
   "https://www.google.com/goto?url=CAESxQEBxCJF10bmjHOMqPzmTUFJ0eCBi3mHAQjBEx9X1xG0Qe1VJX5vgWA-h3W2BbWYK80YDMQq_hkuchk4PosWCEZUmHYYSBomhasd3nsiP5kEnhgh51Fy0sEk4R3XnC3FR02I3OCx8cFCPnWjGaQUgUJIZZQJD-Uj4eAgt58IUH7niTVUrXswMKnznm_KO-Kn0yEhAkVJA7i_4XQyxzSfbh1azWu9YS0fQ58UoFtiCwO_OFqD8oiBNbpKjt6PXePsqIyK60oKmQ&gsessionid=4SgwrM0JNvKdPuyfbRpHTS7GiN2zN6EKUw_4zOesUEAUQzd4BpmD1A",
   "https://www.google.com/goto?url=CAESzwEBxCJF1xkKK3M2XrbgxOIIufDGGFb--oLKHTAakwpiLt-KtKFn-v61GAz5-s-x8QzZkvTrRMN3eomSZ70v5SX5_955Qxf5ZGhPZdfyTU0F3e_Y4685fxMUSk2Frxhh-oDgqexBDvAZPdzHbZkjuYOSw_pZfLFIFEWWJxwczTJY9rfAypuX15Vy7zvhj9FTm6MnyvQuDvkFNA_4zYLa-m1p7hy1jhf7Bi8uohqQuDD-kkLwfpp5gkqROlB7fTFUAS-ziUdcCl9xFPlI5eO25mc&gsessionid=PWxfYVOmkfJCTXk6ZpOOTxEG2GBLwrnBtDz7UIlZyO918krEAg694A",
+  "https://www.gourmicom.fr/lacademie-nationale-de-cuisine-a-organise-son-1er-concours-du-dessert-au-college-emilie-de-mirabeau-a-marignane",
+  "https://www.ici.fr/infos/education/apres-une-bagarre-les-professeurs-du-college-emilie-de-mirabeau-a-marignane-exercent-leur-droit-de-retrait-1786565",
   "https://www.instagram.com/reel/DfhS43dKQFW",
   "https://www.journaldesfemmes.fr/maman/ecole/college-emilie-de-mirabeau/college-0131608C",
   "https://www.laprovence.com/article/edition-etang/48423/le-college-mirabeau-se-fait-beau-grace-a-ses-filieres-pros.html",
   "https://www.laprovence.com/article/edition-vitrolles-marignane/2823804/les-collegiens-allemands-en-visite-a-emilie-de-mirabeau.html",
+  "https://www.laprovence.com/article/edition-vitrolles-marignane/3916355/collegiens-et-ecoliers-dans-la-meme-foulee.html",
+  "https://www.laprovence.com/article/papier/4485368/un-projet-artistique-collectif-orne-le-college-mirabeau-une-oeuvre-a-ete-realisee.html",
+  "https://www.laprovence.com/article/papier/5209333/les-metiers-de-lartisanat-ont-de-vrais-atouts-pour-lavenir.html",
   "https://www.laprovence.com/article/region/1405858521243715/lycees-et-colleges-autour-de-l-etang-l-accompagnement-des-eleves-de-la-6e-vers-la-3e-au-coeur-de-la-reussite",
   "https://www.laprovence.com/article/region/1512655514351516/marignane-les-professeurs-refusent-de-faire-cours-apres-la-bagarre-de-trop",
   "https://www.laprovence.com/article/region/1519462952301716/marignane-apres-la-bagarre-de-trop-les-professeurs-du-college-mirabeau-ne-lachent-rien",
@@ -57,7 +92,9 @@
   "https://www.ledauphine.com/archives/2024/22-09",
   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-emilie-de-mirabeau-13.html",
   "https://www.marianne.net/societe/claude-63-ans-prof-a-marseille-jai-compris-comment-tout-pouvait-degenerer-en-un-claquement-de-doigts",
+  "https://www.marignane.fr/event-details/operation-de-broyage-des-dechets-verts-2026-11-14-09-00",
   "https://www.memoiredeshommes.defense.gouv.fr/fichier/6819694/14462606",
+  "https://www.memoiredeshommes.defense.gouv.fr/fichier/6819694/14463618",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/college-emilie-de-mirabeau",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/college-emilie-de-mirabeau/classes-de-college",
   "https://www.rentreediscount.com/etablissement/EMILIE-DE-MIRABEAU-51871520.html",
@@ -65,6 +102,7 @@
   "https://www.site.ac-aix-marseille.fr/clg-emiliedemirabeau/",
   "https://www.site.ac-aix-marseille.fr/clg-emiliedemirabeau/spip",
   "https://www.site.ac-aix-marseille.fr/clg-emiliedemirabeau/spip/",
+  "https://www.telerama.fr/cinema/a-la-cinematheque-francaise-le-joyeux-festival-de-courts-metrages-realises-par-des-eleves-de-segpa-7026163.php",
   "https://www.valeursactuelles.com/clubvaleurs/regions/provence-alpes-cote-dazur/bouches-du-rhone/na/societe/marignane-les-enseignants-bientot-equipes-de-bombes-lacrymogenes-pour-se-defendre"
  ],
  "etablissement": "Collège Émilie de Mirabeau (Marignane)"
