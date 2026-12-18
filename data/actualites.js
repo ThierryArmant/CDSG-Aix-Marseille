@@ -133,6 +133,18 @@ window.CDSG_ACTUS = [
   "ville": "Briançon"
  },
  {
+  "date": "2026-11-16",
+  "type": "article",
+  "titre": "Cérémonie du souvenir à la cité scolaire André Honnorat",
+  "resume": "Article publié le 16/11/2026 relatant la cérémonie du souvenir organisée à la cité scolaire André Honnorat, impliquant la classe défense.",
+  "source": "https://www.hauteprovenceinfo.com/actualite-51584-barcelonnette-ceremonie-du-souvenir-a-la-cite-scolaire-andre-honnorat",
+  "image": "https://medias.hauteprovenceinfo.com/photos/1200/51584-les-eleves-de-la-classe-defense?v=1795119820",
+  "site": "hauteprovenceinfo.com",
+  "fiche": "lycee-andre-honnorat-barcelonnette",
+  "etab": "Lycée André Honnorat",
+  "ville": "Barcelonnette"
+ },
+ {
   "date": "2026-11-13",
   "type": "article",
   "titre": "Arausio : la classe “défense” cheffe d’orchestre du souvenir",
@@ -275,17 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-les-garcins-briancon",
   "etab": "Collège Les Garcins",
   "ville": "Briançon"
- },
- {
-  "date": "2026-11-10",
-  "type": "ceremonie",
-  "titre": "Commémoration de l’armistice de 1918",
-  "resume": "Le collège Charloun Rieu organise, le mardi 10 novembre 2026, une commémoration de l’armistice de 1918, événement généralement porté par la classe défense.",
-  "source": "https://www.site.ac-aix-marseille.fr/clg-rieu/spip/",
-  "image": null,
-  "site": "site.ac-aix-marseille.fr",
-  "fiche": "college-charloun-rieu-saint-martin-de-crau",
-  "etab": "Collège Charloun Rieu",
-  "ville": "Saint-Martin-de-Crau"
  }
 ];

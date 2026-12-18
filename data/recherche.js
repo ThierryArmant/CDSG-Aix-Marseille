@@ -1622,7 +1622,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée des métiers Sévigné a signé en mai 2026 une convention avec le 4e Régiment de chasseurs, qui devient son unité marraine. Elle avait déjà présenté en mars 2024"
  },
  "college-saint-joseph-prive-chateaurenard": {
-  "date": "30/11/2026",
+  "date": "18/12/2026",
   "resume": "Le 7 mai 2024, les élèves de quatrième de la classe défense du collège Saint‑Joseph se sont rendus à Saint‑Andiol pour visiter le musée de Jean Moulin et découvrir le morse. En juin 2023, le collège a signé une convention avec la Gendarmerie de Châteaurenard, qui en est désormais l’unité marraine de la classe défense. Aucun prix ou distinction n’a été mentionné dans les informations disponibles.",
   "nb": 39,
   "derniere_activite": "2023-2024",
@@ -3863,14 +3863,14 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-les-giraudes-l-argentiere-la-bessee": {
-  "date": "29/11/2026",
+  "date": "18/12/2026",
   "resume": "La classe défense du collège Les Giraudes a présenté le 15 mars 2024 son atelier « Mémoire et avenir », portant sur la Libération, la bataille des Alpes et les débarquements de Normandie et de Provence. Cette présentation a été suivie de la visite de la secrétaire d’État aux Anciens combattants, Patricia Miralles, qui a rencontré les élèves de 3e. Aucun prix, distinction ou partenariat n’est mentionné dans les informations disponibles.",
   "photo": {
-   "url": "https://cdn-s-www.ledauphine.com/images/6E377525-5440-4C35-BCCA-1F4C97427BCD/FB1200/photo-1685900293.jpg",
-   "source": "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
+   "url": "https://cdn-s-www.ledauphine.com/images/EFB20E0E-276B-4676-AFCA-5B32E5BF1687/FB1200/photo-1688407111.jpg",
+   "source": "https://www.ledauphine.com/societe/2023/07/03/la-classe-memoire-et-avenir-a-recu-son-prix-en-grande-pompe",
    "manuel": false
   },
-  "nb": 9,
+  "nb": 17,
   "derniere_activite": "2024-06-30",
   "derniers": {
    "distinction": {
@@ -3884,6 +3884,12 @@ window.CDSG_WEB = {
     "titre": "Visite de Patricia Miralles au collège Les Giraudes",
     "resume": "Le 15 mars 2024, la secrétaire d’État aux Anciens combattants, Patricia Miralles, a visité le collège Les Giraudes à L'Argentière‑la‑Bessée pour rencontrer les élèves de 3e qui ont présenté leur atelier « Mémoire et avenir » sur le 80e anniversaire de la Libération.",
     "source": "https://www.laprovence.com/article/region/27902799278321/patricia-miralles-secretaire-detat-chargee-des-anciens-combattants-en-deplacement-dans-les-hautes-alpes-ce-vendredi"
+   },
+   "ceremonie": {
+    "date": "2023-07-14",
+    "titre": "Remise des diplômes de premiers secours",
+    "resume": "La cérémonie de remise des diplômes de premiers secours s’est déroulée le 14 juillet 2023 au collège Les Giraudes.",
+    "source": "https://www.ledauphine.com/societe/2023/07/15/college-les-giraudes-les-cadets-de-la-securite-civile-recompenses"
    },
    "article": {
     "date": "2024-03-13",
@@ -3901,8 +3907,12 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee",
    "https://www.laprovence.com/article/region/27902799278321/patricia-miralles-secretaire-detat-chargee-des-anciens-combattants-en-deplacement-dans-les-hautes-alpes-ce-vendredi",
+   "https://www.ledauphine.com/societe/2023/07/15/college-les-giraudes-les-cadets-de-la-securite-civile-recompenses",
+   "https://www.ledauphine.com/societe/2023/07/03/la-classe-memoire-et-avenir-a-recu-son-prix-en-grande-pompe",
    "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
-   "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917/"
+   "https://www.bfmtv.com/bfm-dici/replay-emissions/bonjour-dici/hautes-alpes-une-journee-dans-les-tranchees-pour-des-collegiens-de-l-argentiere-la-bessee_VN-202302280236.html",
+   "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917/",
+   "https://www.ledauphine.com/hautes-alpes/2018/12/05/des-collegiens-recompenses-pour-la-realisation-d-un-film-sur-la-guerre-de-14-18"
   ],
   "distinctions": [
    {
@@ -3913,6 +3923,16 @@ window.CDSG_WEB = {
     "verifie": "a_confirmer",
     "sources": [
      "https://www.cc-paysdesecrins.fr/actualites/388-la-classe-memoire-avenir-du-college-recompensee"
+    ]
+   },
+   {
+    "date": "2023-07-03",
+    "titre": "Première prix Armée Sud",
+    "resume": "Le 3 juillet 2023, les 23 élèves de 3e de la section Mémoire et Avenir du collège Les Giraudes (L'Argentière‑la‑Bessée) ont présenté un film qui a remporté le premier prix du concours Armée Sud.",
+    "source": "https://www.ledauphine.com/societe/2023/07/03/la-classe-memoire-et-avenir-a-recu-son-prix-en-grande-pompe",
+    "verifie": "presse",
+    "sources": [
+     "https://www.ledauphine.com/societe/2023/07/03/la-classe-memoire-et-avenir-a-recu-son-prix-en-grande-pompe"
     ]
    },
    {
@@ -3933,6 +3953,16 @@ window.CDSG_WEB = {
     "verifie": "officielle",
     "sources": [
      "https://www.facebook.com/ArmeesZoneSud/posts/la-classe-m%C3%A9moire-et-avenir-du-coll%C3%A8ge-les-giraudes-laur%C3%A9ate-du-prix-arm%C3%A9es-zone/819731320200917/"
+    ]
+   },
+   {
+    "date": "2018-12-05",
+    "titre": "Récompenses pour le film mémoriel",
+    "resume": "Les élèves de l’option « Mémoire et avenir » du collège Les Giraudes ont reçu une distinction pour leur film commémoratif de la Première Guerre mondiale.",
+    "source": "https://www.ledauphine.com/hautes-alpes/2018/12/05/des-collegiens-recompenses-pour-la-realisation-d-un-film-sur-la-guerre-de-14-18",
+    "verifie": "presse",
+    "sources": [
+     "https://www.ledauphine.com/hautes-alpes/2018/12/05/des-collegiens-recompenses-pour-la-realisation-d-un-film-sur-la-guerre-de-14-18"
     ]
    }
   ]
@@ -4290,8 +4320,8 @@ window.CDSG_WEB = {
   "resume": "Le 9 septembre 2026, le lycée agricole des Emeyères (Gap) a présenté, via une réunion en visioconférence, sa classe défense où des élèves de 3e sont formés aux métiers de l’armée. Le lycée a été distingué par"
  },
  "college-pytheas-marseille-13e": {
-  "date": "29/11/2026",
-  "resume": "Le 15 mai 2025, la promotion 2024/2025 de la classe défense du collège Stéphane Mallarmé a été invitée par la sénatrice Valérie Boyer au Sénat. Depuis 2018, la classe est parrainée par les Marins Pompiers de Marseille, qui assurent un accompagnement pédagogique et",
+  "date": "18/12/2026",
+  "resume": "Le 15 mai 2025, la promotion 2024/2025 de la classe défense du collège Stéphane Mallarmé a été invitée par Valérie Boyer au Sénat. Depuis 2018, la classe est parrainée par les Marins Pompiers de Marseille. Aucun prix ou distinction n’est mentionné dans les éléments fournis.",
   "nb": 2,
   "derniere_activite": "2025-05-15",
   "sources": [
@@ -4561,7 +4591,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "cours-frederic-ozanam-marseille": {
-  "date": "29/11/2026",
+  "date": "18/12/2026",
   "nb": 0,
   "photo": null,
   "derniere_activite": null,
@@ -4759,15 +4789,15 @@ window.CDSG_WEB = {
   "resume": "La dernière activité recensée est le concours photo du 23 octobre 2018, où deux élèves du collège Émilie de Mirabeau ont reçu un prix dans le cadre du forum des métiers à Marignane. Cette distinction souligne l’implication du collège dans des projets artistiques. Aucun autre partenaire ou fait marquant n’est mentionné dans les éléments de veille disponibles."
  },
  "lycee-andre-honnorat-barcelonnette": {
-  "date": "29/11/2026",
+  "date": "18/12/2026",
   "resume": "Le 18 juin 2026, la classe défense du lycée André‑Honnorat a organisé une cérémonie nationale de l’Appel du 18 juin, au cours de laquelle les élèves de 3ᵉ ont rédigé des textes commémoratifs sur cinq résistants fusillés en 1944. Deux d’entre eux ont été décorés de gants blancs et de drapeaux symboliques remis par l’Amicale des Résistants. La cérémonie a compté la présence du lieutenant‑colonel Eric Biasotto, délégué militaire départemental.",
   "photo": {
    "url": "https://medias.hauteprovenceinfo.com/photos/1200/50331/?v=1781873190",
    "source": "https://www.hauteprovenceinfo.com/actualite-50331-barcelonnette-commemorer-un-acte-de-resistance",
    "manuel": false
   },
-  "nb": 5,
-  "derniere_activite": "2026-06-19",
+  "nb": 13,
+  "derniere_activite": "2026-11-16",
   "derniers": {
    "distinction": {
     "date": "2026-06-18",
@@ -4775,17 +4805,23 @@ window.CDSG_WEB = {
     "resume": "Deux élèves de la classe défense ont été honorés par la remise de gants blancs et de drapeaux symboliques lors de la cérémonie du 18 juin 2026.",
     "source": "https://www.hauteprovenceinfo.com/actualite-50331-barcelonnette-commemorer-un-acte-de-resistance"
    },
+   "sortie": {
+    "date": "2026",
+    "titre": "Formation porte-drapeau",
+    "resume": "Les élèves ont suivi une formation porte‑drapeau organisée par la délégation militaire départementale et l’ONACVG.",
+    "source": "https://www.laprovence.com/article/region/2007137644318114/seconde-guerre-mondiale-comment-la-memoire-passe-entre-les-mains-des-collegiens-de-la-vallee-de-l-ubaye"
+   },
    "ceremonie": {
-    "date": "2026-06-18",
-    "titre": "Cérémonie commémorative de l'Appel du 18 juin",
-    "resume": "Le lycée André‑Honnorat a organisé, le 18 juin 2026, une cérémonie nationale de l’Appel du 18 juin avec la participation d’élèves, élus et militaires.",
-    "source": "https://www.hauteprovenceinfo.com/actualite-50331-barcelonnette-commemorer-un-acte-de-resistance"
+    "date": "2026-11-11",
+    "titre": "Participation à la cérémonie du 11 novembre",
+    "resume": "Des élèves de la classe défense ont pris part aux commémorations du 11 novembre 2026 et du 8 mai 2026.",
+    "source": "https://www.laprovence.com/article/region/2007137644318114/seconde-guerre-mondiale-comment-la-memoire-passe-entre-les-mains-des-collegiens-de-la-vallee-de-l-ubaye"
    },
    "article": {
-    "date": "2026-06-19",
-    "titre": "Barcelonnette. Commémorer, un acte de résistance",
-    "resume": "Article publié le 19 juin 2026 décrivant la cérémonie du 18 juin et le rôle de la classe défense du lycée André‑Honnorat.",
-    "source": "https://www.hauteprovenceinfo.com/actualite-50331-barcelonnette-commemorer-un-acte-de-resistance"
+    "date": "2026-11-16",
+    "titre": "Cérémonie du souvenir à la cité scolaire André Honnorat",
+    "resume": "Article publié le 16/11/2026 relatant la cérémonie du souvenir organisée à la cité scolaire André Honnorat, impliquant la classe défense.",
+    "source": "https://www.hauteprovenceinfo.com/actualite-51584-barcelonnette-ceremonie-du-souvenir-a-la-cite-scolaire-andre-honnorat"
    },
    "projet": {
     "date": "2026-06-18",
@@ -4804,10 +4840,24 @@ window.CDSG_WEB = {
     "sources": [
      "https://www.hauteprovenceinfo.com/actualite-50331-barcelonnette-commemorer-un-acte-de-resistance"
     ]
+   },
+   {
+    "date": "2026-06-18",
+    "titre": "Remise des gants blancs",
+    "resume": "Deux élèves de la classe Défense, Niels et Mael, ont reçu les gants blancs, symbole de porte‑drapeaux, lors de la cérémonie du 18 juin 2026.",
+    "source": "https://www.ledauphine.com/education/2026/06/19/18-juin-commemoration-et-remise-des-gants-blancs-a-deux-eleves",
+    "verifie": "presse",
+    "sources": [
+     "https://www.ledauphine.com/education/2026/06/19/18-juin-commemoration-et-remise-des-gants-blancs-a-deux-eleves"
+    ]
    }
   ],
   "sources": [
-   "https://www.hauteprovenceinfo.com/actualite-50331-barcelonnette-commemorer-un-acte-de-resistance"
+   "https://www.hauteprovenceinfo.com/actualite-51584-barcelonnette-ceremonie-du-souvenir-a-la-cite-scolaire-andre-honnorat",
+   "https://www.laprovence.com/article/region/2007137644318114/seconde-guerre-mondiale-comment-la-memoire-passe-entre-les-mains-des-collegiens-de-la-vallee-de-l-ubaye",
+   "https://www.hauteprovenceinfo.com/actualite-50331-barcelonnette-commemorer-un-acte-de-resistance",
+   "https://www.ledauphine.com/education/2026/06/19/18-juin-commemoration-et-remise-des-gants-blancs-a-deux-eleves",
+   "https://www.ledauphine.com/education/2025/01/27/la-notion-d-engagement-au-coeur-de-la-classe-defense"
   ]
  }
 };
