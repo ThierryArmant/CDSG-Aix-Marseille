@@ -134,6 +134,17 @@
    "trouve_le": "2026-11-11"
   },
   {
+   "type": "projet",
+   "date": "2023-05-27",
+   "titre": "Concours de la semaine des classes défense",
+   "extrait": "La MFR de Garachon a choisi cette année de participer au Concours de la semaine des classes défense pour commémorer le devoir de mémoire des",
+   "resume": "Du 27 au 31 mai 2023, la classe a pris part au concours « Semaine des classes défense », créant un jeu de 7 familles sur des résistants français, en lien avec leur unité marraine la gendarmerie.",
+   "source": "https://www.garachon.com/_files/ugd/475ebd_a5a314cc50b34abca6a106283cf4e292.pdf",
+   "page": "475ebd_a5a314cc50b34abca6a106283cf4e292.pdf",
+   "site": "garachon.com (PDF)",
+   "trouve_le": "2026-12-19"
+  },
+  {
    "type": "convention",
    "date": "2021-06-04",
    "titre": "Convention OK",
@@ -430,6 +441,17 @@
    "page": "𝗜𝗻𝘁𝗲́𝗴𝗿𝗲𝗿 𝘂𝗻𝗲 𝗰𝗹𝗮𝘀𝘀𝗲 𝗱𝗲 𝗱𝗲́𝗳𝗲𝗻𝘀𝗲 𝗮̀ 𝗹𝗮 𝗠𝗙𝗥 ...",
    "site": "instagram.com (extrait public)",
    "trouve_le": "2026-11-30"
+  },
+  {
+   "type": "partenaire",
+   "date": null,
+   "titre": "Partenariat avec le 25e RGA",
+   "extrait": "Deux sorties marquantes pour la classe défense de la MFR de Lambesc, en partenariat avec le 25e RGA.",
+   "resume": "La classe défense collabore avec le 25e Régiment du Génie d’Armée (25e RGA) pour l’organisation de ses sorties.",
+   "source": "https://www.garachon.com/_files/ugd/475ebd_38a8bdc1e44f4eba9aef9f772e799103.pdf",
+   "page": "475ebd_38a8bdc1e44f4eba9aef9f772e799103.pdf",
+   "site": "garachon.com (PDF)",
+   "trouve_le": "2026-12-19"
   }
  ],
  "recherches": [
@@ -452,6 +474,11 @@
    "date": "2026-11-30",
    "pages": 11,
    "nouveaux": 2
+  },
+  {
+   "date": "2026-12-19",
+   "pages": 22,
+   "nouveaux": 2
   }
  ],
  "exclus": [],
@@ -473,8 +500,14 @@
   "https://www.apprentissage-sud.fr/cfa/mfr-cfa-garachon",
   "https://www.apprentissage-sud.fr/cfa/mfr-cfa-garachon/",
   "https://www.apprentus.fr/cours-particuliers/lambesc/soutien-scolaire/maths/sciences-mathematiques-physique-chimie-svt",
+  "https://www.bouches-du-rhone.gouv.fr/Demarches/Assistance-dans-vos-demarches-numeriques/Tutoriels-pour-vos-demarches-administratives/Gerer-son-orientation-au-lycee-post-2de-GT",
+  "https://www.bouches-du-rhone.gouv.fr/Publications/Publications-environnementales/Enquetes-publiques-hors-ICPE/Lambesc",
   "https://www.bouches-du-rhone.gouv.fr/content/download/21963/134146/file/Rendu%20final%20publication%20adap%20janvier%202017.pdf",
   "https://www.bouches-du-rhone.gouv.fr/content/download/25787/154836/file/AT-ADAP-2015-2016.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/content/download/29288/173077/file/2018-11-23%20Piece%20jointe%20arr%C3%AAt%C3%A9%2026%20112018.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/contenu/telechargement/55039/396382/file/Liste%20%C3%A9tablissements%20scolaires%20en%20Cit%C3%A9s%20Educatives.pdf",
+  "https://www.bouches-du-rhone.gouv.fr/contenu/telechargement/63462/444984/file/R%C3%A9sultats%202nd%20tour%20(2).pdf",
+  "https://www.defense.gouv.fr/sites/default/files/ministere-armees/LPM%2024-30%20-%20BOUCHES-DU-RHO%CC%82NE%20%20(08%2023).pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
   "https://www.facebook.com/100063999970020/photos/d41d8cd9/1446265377516781/",
@@ -486,9 +519,12 @@
   "https://www.garachon.com",
   "https://www.garachon.com/",
   "https://www.garachon.com/3e-classe-de-defense",
+  "https://www.garachon.com/_files/ugd/475ebd_0e385267efcd4df0b96c058cc7c67615.pdf",
+  "https://www.garachon.com/_files/ugd/475ebd_38a8bdc1e44f4eba9aef9f772e799103.pdf",
   "https://www.garachon.com/_files/ugd/475ebd_4e476e0391e44d38a65e676083e97746.pdf",
   "https://www.garachon.com/_files/ugd/475ebd_66d97732d3c1491395d21cd2bc79ca41.pdf",
   "https://www.garachon.com/_files/ugd/475ebd_6ea4903ae7154b04b73ee1c5d8dd6d23.pdf",
+  "https://www.garachon.com/_files/ugd/475ebd_a5a314cc50b34abca6a106283cf4e292.pdf",
   "https://www.garachon.com/_files/ugd/475ebd_df7bf246849a4612bfd039399e67ca0a.pdf",
   "https://www.garachon.com/citoyen",
   "https://www.google.com/goto?url=CAESaAHEIkXX5idX4ALPmAQ3L83jGuoWiKHHxDu5tOTtemJkuk_p-HHtmmaCdzp4bG2Fgq0mzaOKIbZRJlmCJiUKpcK5TcqA7wOMmZIcu5kysFvVqpKClqe4X-Y7Xmd9lemBsr53AWQIX_O0&gsessionid=SjAa1FUh-AelVgD-f7N7zRLBQD95X4gG-JdLvO6SXgZDrOOFeie_AQ",
@@ -498,21 +534,34 @@
   "https://www.instagram.com/p/DMI0D1yOlXZ/",
   "https://www.lambesc.fr",
   "https://www.lambesc.fr/devoir-de-memoire-commemoration-du-11-novembre-3/",
+  "https://www.lambesc.fr/devoir-de-memoire-commemoration-du-11-novembre/",
+  "https://www.lambesc.fr/mon-quotidien/enfance-et-jeunesse/jeunesse-11-18-ans/",
+  "https://www.lambesc.fr/retour-sur-le-concours-deloquence-des-mots-en-scene/",
+  "https://www.lambesc.fr/une-semaine-pour-se-souvenir/",
   "https://www.laprovence.com/article/contenu-sponsorise/6492799/1-milliard-pour-les-lycees-de-la-region-sud.html",
   "https://www.laprovence.com/article/ecoplanete/1972648107691214/un-jardin-ecologique-inaugure-au-college-jean-guehenno-a-lambesc-une-promesse-pour-demain",
   "https://www.laprovence.com/article/edition-aix-pays-daix/2761735/don-du-sang-mobilisation-record.html",
+  "https://www.laprovence.com/article/edition-aix-pays-daix/6331745/un-nouveau-lycee-va-voir-le-jour-a-lambesc-a-la-rentree2027.html",
   "https://www.laprovence.com/article/edition-aix-pays-daix/6376503/le-nouveau-lycee-annonce-en-2024.html",
+  "https://www.laprovence.com/article/edition-marseille/5451429/un-futur-lycee-a-lambesc.html",
   "https://www.laprovence.com/article/edition-martigues-istres/4457011/istres-laureat.html",
   "https://www.laprovence.com/article/region/61700463768218/lycees-a-aix-cezanne-fait-peu-neuve-lambesc-toujours-en-suspens",
   "https://www.laprovence.com/article/societe/5451429/un-futur-lycee-a-lambesc.html",
   "https://www.ledauphine.com/archives/2026/15-04",
+  "https://www.ledauphine.com/edition-vaucluse/2020/03/17/le-bon-lycee-n-est-pas-toujours-celui-que-vous-croyez",
+  "https://www.ledauphine.com/education/2021/05/18/le-lycee-de-chateaurenard-baptise-jean-d-ormesson",
+  "https://www.ledauphine.com/education/2024/03/19/le-classement-des-lycees-dans-le-vaucluse",
   "https://www.ledauphine.com/education/2025/06/03/une-escapade-a-marseille-pour-les-collegiens-de-notre-dame",
+  "https://www.ledauphine.com/education/resultats-examens?city=Lambesc&departmentCode=13",
+  "https://www.ledauphine.com/education/resultats-examens?city=Lambesc&departmentCode=13&diplomaCode=670",
   "https://www.ledauphine.com/vaucluse/2013/09/26/lycee-louis-giraud-du-papier-a-la-realite",
   "https://www.ledauphine.com/vaucluse/2017/02/14/marjorie-philippe-et-theo-touil-se-sont-rencontres-sur-un-forum-quand-ils-etaient-au-lycee",
   "https://www.ledauphine.com/vaucluse/2019/05/13/exposition-a-la-decouverte-de-l-ecole-d-autrefois",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/maison-familiale-rurale-garachon",
   "https://www.routard.com/forums/t/ou-vivre-a-45-min-autour-daix-en-provence/203230",
   "https://www.routard.com/forums/t/ou-vivre-a-45-min-autour-daix-en-provence/203230/32",
+  "https://www.terre.defense.gouv.fr/lycee-militaire-aix",
+  "https://www.terre.defense.gouv.fr/lycee-militaire-aix/qui-sommes-nous/lycee-militaire-daix",
   "https://www.tiktok.com/@mfrgarachon/video/7659743644311637280",
   "https://www.trombi.com/Ecoles/Lambesc/Lycee/MFR-domaine-de-Garachon-S-3IHT-S",
   "https://www.union-ihedn.org/wp-content/uploads/2026/01/Presentation-Prix-Louis-QUINIO-2025.pdf",
@@ -520,6 +569,6 @@
   "https://www.voscours.fr/pour-lycee/la-roque-d-antheron/"
  ],
  "etablissement": "MFR de Lambesc (lycée) (Lambesc)",
- "referents_cites": "M. L. Bruguier, M. Jamet (biologie)",
- "unite_citee": "École de l'air et de l'espace"
+ "referents_cites": "M. Bruguier",
+ "unite_citee": "25e Régiment du Génie de l’Air"
 }

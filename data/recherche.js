@@ -184,9 +184,9 @@ window.CDSG_WEB = {
   }
  },
  "mfr-de-lambesc-lycee-lambesc": {
-  "date": "30/11/2026",
+  "date": "19/12/2026",
   "resume": "Le 25 juin 2025, la classe Défense de la MFR de Lambesc a organisé une cérémonie de remise des attestations « Esprit de Défense », en présence de Mme Sicard et M. Bruguier. Elle poursuit son partenariat avec l’École de l’air et de l’espace, la Gendarmerie des Bouches‑du‑Rhône, le 25ᵉ Régiment du Génie de l’Air,",
-  "nb": 38,
+  "nb": 40,
   "derniere_activite": "2025-06-25",
   "derniers": {
    "sortie": {
@@ -225,10 +225,10 @@ window.CDSG_WEB = {
    "https://www.union-ihedn.org/wp-content/uploads/2026/01/Presentation-Prix-Louis-QUINIO-2025.pdf",
    "https://www.garachon.com/_files/ugd/475ebd_df7bf246849a4612bfd039399e67ca0a.pdf",
    "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
+   "https://www.garachon.com/_files/ugd/475ebd_a5a314cc50b34abca6a106283cf4e292.pdf",
    "https://www.laprovence.com/article/edition-aix-pays-daix/6376503/le-nouveau-lycee-annonce-en-2024.html",
    "https://www.laprovence.com/article/edition-aix-pays-daix/2761735/don-du-sang-mobilisation-record.html",
-   "https://www.facebook.com/gendarmeriedesbouchesdurhone/posts/visite-de-la-classe-d%C3%A9fense-de-la-mfr-lambescdans-le-cadre-de-la-convention-entr/1065577795610623",
-   "https://www.instagram.com/p/DMI0D1yOlXZ"
+   "https://www.facebook.com/gendarmeriedesbouchesdurhone/posts/visite-de-la-classe-d%C3%A9fense-de-la-mfr-lambescdans-le-cadre-de-la-convention-entr/1065577795610623"
   ],
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=30,trim.top=78,trim.height=305,trim.width=556/media/hermes/2021-06/2021-06-04/20210604_1_2_3_1_1_obj24384469_1.jpg",
@@ -584,10 +584,10 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée Frédéric‑Mistral"
  },
  "mfr-de-lambesc-4e-lambesc": {
-  "date": "30/11/2026",
+  "date": "19/12/2026",
   "resume": "En 2025, la classe défense du MFR de Lambesc a participé au projet inter‑académ",
-  "nb": 59,
-  "derniere_activite": "2026",
+  "nb": 61,
+  "derniere_activite": "2026-10-14",
   "derniers": {
    "distinction": {
     "date": "2023-10-14",
@@ -602,10 +602,10 @@ window.CDSG_WEB = {
     "source": "https://www.garachon.com/_files/ugd/475ebd_4e476e0391e44d38a65e676083e97746.pdf"
    },
    "ceremonie": {
-    "date": "2025-06-25",
-    "titre": "Remise des attestations « Esprit de Défense »",
-    "resume": "Le 25 juin 2025, une cérémonie a eu lieu dans la salle des BTS de la MFR pour remettre les attestations « Esprit de Défense » aux élèves, avec la présence du directeur, Mme Sicard et M. Bruguier.",
-    "source": "https://www.garachon.com/_files/ugd/475ebd_4e476e0391e44d38a65e676083e97746.pdf"
+    "date": "2026-10-14",
+    "titre": "Cérémonie de prise de commandement",
+    "resume": "Les élèves de 3e Défense – Gendarmerie de la MFR Garachon Lambesc ont participé à la cérémonie de prise de commandement de la Brigade Territoriale Autonome de Lançon-de-Provence le 14 octobre 2026.",
+    "source": "https://fr.linkedin.com/posts/sophie-sicard_mfrgarachon-classed%C3%A9fense-gendarmerienationale-activity-7516401285504425984-TXPc"
    },
    "convention": {
     "date": "2025-07-03",
@@ -627,14 +627,14 @@ window.CDSG_WEB = {
    }
   },
   "sources": [
+   "https://fr.linkedin.com/posts/sophie-sicard_mfrgarachon-classed%C3%A9fense-gendarmerienationale-activity-7516401285504425984-TXPc",
    "https://www.garachon.com/3e-classe-de-defense",
    "https://www.laprovence.com/article/ecoplanete/1972648107691214/un-jardin-ecologique-inaugure-au-college-jean-guehenno-a-lambesc-une-promesse-pour-demain",
    "https://www.garachon.com/_files/ugd/475ebd_4e476e0391e44d38a65e676083e97746.pdf",
    "https://www.union-ihedn.org/wp-content/uploads/2026/01/Presentation-Prix-Louis-QUINIO-2025.pdf",
    "https://www.garachon.com/_files/ugd/475ebd_a5a314cc50b34abca6a106283cf4e292.pdf",
    "https://www.garachon.com/_files/ugd/475ebd_41cb975ece994c738b0827704284ea4a.pdf",
-   "https://www.garachon.com/_files/ugd/475ebd_b804755f37d6474f95a6aa249d9ea07d.pdf",
-   "https://www.garachon.com/_files/ugd/475ebd_de075de7f30f4b9cb7b09fde7587e949.pdf"
+   "https://fr.linkedin.com/posts/mfr-garachon-lambesc_d%C3%A9couverte-de-parcours-au-25e-rga-par-les-activity-7260318164830285824-H1l6"
   ],
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/07/03/l-equipe-engagee-le-principal-en-cravate-et-l-adjointe-1751530215_839856fb11686879856fb11686b985v_.jpg",
@@ -884,9 +884,9 @@ window.CDSG_WEB = {
   ]
  },
  "mfr-de-lambesc-3e-lambesc": {
-  "date": "30/11/2026",
+  "date": "19/12/2026",
   "resume": "Le 27 mai 2025, la classe défense de la MFR de Lambesc a réalisé un projet inter‑académique avec deux établissements partenaires pour le cinquantième de l’Union‑IHEDN, incluant une visite du musée de la Résistance guidée par",
-  "nb": 29,
+  "nb": 34,
   "derniere_activite": "2026-11-09",
   "derniers": {
    "sortie": {
@@ -922,13 +922,13 @@ window.CDSG_WEB = {
   },
   "sources": [
    "https://www.site.ac-aix-marseille.fr/clg-guehenno/spip/",
+   "https://fr.linkedin.com/posts/sophie-sicard_mfrgarachon-classed%C3%A9fense-gendarmerienationale-activity-7516401285504425984-TXPc",
+   "https://www.garachon.com/_files/ugd/475ebd_4e476e0391e44d38a65e676083e97746.pdf",
    "https://www.union-ihedn.org/wp-content/uploads/2026/01/Presentation-Prix-Louis-QUINIO-2025.pdf",
    "https://www.garachon.com/_files/ugd/475ebd_a5a314cc50b34abca6a106283cf4e292.pdf",
+   "https://fr.linkedin.com/posts/mfr-garachon-lambesc_d%C3%A9couverte-de-parcours-au-25e-rga-par-les-activity-7260318164830285824-H1l6",
    "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
-   "https://www.instagram.com/p/DMI0D1yOlXZ",
-   "https://www.facebook.com/100063999970020/posts/-%F0%9D%97%9F%F0%9D%97%AE-%F0%9D%9F%AF%F0%9D%97%B2-%F0%9D%97%97%F0%9D%97%B2%CC%81%F0%9D%97%B3%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%AE%F0%9D%98%82-%F0%9D%97%B0%C5%93%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%B1%F0%9D%98%82%F0%9D%97%BB-%F0%9D%97%B2%F0%9D%98%85%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%B6%F0%9D%97%B0%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%97%B5%F0%9D%97%B2%CC%81%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%B2%F0%9D%98%82%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B2-%F0%9D%97%AE%CC%80-%F0%9D%97%B9%F0%9D%97%AE-%F0%9D%97%A0%F0%9D%97%99%F0%9D%97%A5mardi-les-%C3%A9l%C3%A8ves-/1446265787516740",
-   "https://www.garachon.com/3e-classe-de-defense",
-   "https://www.facebook.com/gendarmeriedesbouchesdurhone/posts/visite-de-la-classe-d%C3%A9fense-de-la-mfr-lambescdans-le-cadre-de-la-convention-entr/1065577795610623"
+   "https://www.instagram.com/p/DMI0D1yOlXZ"
   ],
   "photo": {
    "url": "https://domky.fr/commune/lambesc-13410/opengraph-image?a364d07a5cf6095d",
@@ -2051,8 +2051,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-andre-malraux-fos-sur-mer": {
-  "date": "30/11/2026",
-  "nb": 29,
+  "date": "19/12/2026",
+  "nb": 34,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/09/01/le-maire-mario-martinet-accompagne-du-nouveau-directeur-1788275448_d1577949e69a6e5577949e69ae9577v_.jpg",
    "source": "https://www.laprovence.com/article/societe/15607604868163/bonne-rentree-ma-puce-a-fos-sur-mer-lheure-des-retrouvailles-avec-lecole-a-sonne",
@@ -2067,10 +2067,10 @@ window.CDSG_WEB = {
     "source": "https://fossafm.com/la-commemoration-du-8-mai-1945/"
    },
    "sortie": {
-    "date": "2024-09-28",
-    "titre": "Fos atterrit à la base aérienne 125",
-    "resume": "Le collège a participé aux journées portes ouvertes de la base aérienne 125 d'Istres les 28‑29 septembre 2024, offrant aux habitants une découverte des activités de l'Armée de l'air.",
-    "source": "https://www.fossurmer.fr/app/uploads/2024/09/2024-09-Mensuel-348-BD.pdf"
+    "date": "2025-09-29",
+    "titre": "Sortie cohésion Paddle à la plage Pointe‑Rouge",
+    "resume": "Le 29 septembre 2025, la classe défense du collège André Malraux a pratiqué le stand‑up paddle à la plage de Pointe‑Rouge, encadrée par l’association Glisse pour tous.",
+    "source": "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf"
    },
    "ceremonie": {
     "date": "2026-05-08",
@@ -2121,14 +2121,15 @@ window.CDSG_WEB = {
   ],
   "sources": [
    "https://fossafm.com/la-commemoration-du-8-mai-1945/",
+   "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf",
    "https://www.fossurmer.fr/app/uploads/2024/09/2024-09-Mensuel-348-BD.pdf",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-andre-malraux-13-1.html",
    "https://www.laprovence.com/article/societe/15607604868163/bonne-rentree-ma-puce-a-fos-sur-mer-lheure-des-retrouvailles-avec-lecole-a-sonne",
    "https://www.laprovence.com/actu/en-direct/6768618/breve-evacuation-college-fos-sur-mer-domino-22.html",
    "https://copainsdavant.linternaute.com/e/college-andre-malraux-36150",
-   "https://www.site.ac-aix-marseille.fr/clg-malraux-fos/spip/spip.php?lang=fr&page=plan",
-   "https://www.laprovence.com/article/edition-martigues-istres/2567501/les-collegiens-sinteressent-a-larmee.html"
-  ]
+   "https://www.site.ac-aix-marseille.fr/clg-malraux-fos/spip/spip.php?lang=fr&page=plan"
+  ],
+  "resume": "En mai 2026, les élèves de l’Option Défense du collège André Malraux ont participé à la cérémonie officielle du 8 mai 1945 sur la place des Producteurs à Fos‑sur‑Mer. L’option a obtenu le 5ᵉ prix départemental du concours de la Résistance en catégorie Devoir Collectif et le 19ᵉ prix en catégorie Devoir Individuel. Elle est soutenue en permanence par son unité marraine, le 25e Régiment du génie de l’air, ainsi que par l’Union locale des anciens combattants, le BMPM"
  },
  "college-jules-massenet-marseille-14e": {
   "date": "03/12/2026",
@@ -3115,10 +3116,10 @@ window.CDSG_WEB = {
   "sources": []
  },
  "college-caroline-aigle-lancon-de-provence": {
-  "date": "01/12/2026",
-  "resume": "Le collège Caroline Aigle de Lançon‑de‑Provence a organisé sa première classe",
-  "nb": 7,
-  "derniere_activite": "2024-09",
+  "date": "19/12/2026",
+  "resume": "La classe défense du collège Caroline Aigle, ouverte depuis septembre 2024 après la signature de conventions",
+  "nb": 9,
+  "derniere_activite": "2026-03-26",
   "derniers": {
    "ceremonie": {
     "date": "2024-09",
@@ -3127,16 +3128,16 @@ window.CDSG_WEB = {
     "source": "https://www.facebook.com/LeRegional/posts/-lan%C3%A7on-provence-le-coll%C3%A8ge-caroline-aigle-ouvre-une-classe-d%C3%A9fense-d%C3%A8s-septembr/988098663321495"
    },
    "convention": {
-    "date": "2024-04-18",
-    "titre": "Signature de la première convention CFAMI – Collège Caroline Aigle",
-    "resume": "Le 18 avril 2024, le CFAMI a signé avec le collège Caroline Aigle de Lançon‑de‑Provence la première convention visant à créer une classe défense dès septembre 2024.",
-    "source": "https://www.defense.gouv.fr/air/actualites/cfami-unite-marraine-classe-defense-du-college-caroline-aigle"
+    "date": "2024-04-19",
+    "titre": "Signature de la convention entre la base aérienne 701 et le collège",
+    "resume": "Le 19 avril 2024, le collège Caroline Aigle a signé une convention avec la base aérienne 701 de l’École de l’air et de l’espace.",
+    "source": "https://fr.linkedin.com/posts/ecole-de-lair_notred%C3%A9fense-activity-7245071117609017346-wOUd"
    },
    "article": {
-    "date": "2024-04-30",
-    "titre": "Le CFAMI : unité marraine de la classe défense du collège Caroline Aigle",
-    "resume": "Publié le 30 avril 2024, cet article annonce que le Centre de formation aéronautique militaire initiale devient l’unité marraine de la future classe défense du collège.",
-    "source": "https://www.defense.gouv.fr/air/actualites/cfami-unite-marraine-classe-defense-du-college-caroline-aigle"
+    "date": "2026-03-26",
+    "titre": "Deux aéronautiques au collège Caroline Aigle",
+    "resume": "Le 26 mars 2026, la lieutenant Léa et la sergent‑chef Élise ont présenté leur expérience à la classe de défense du collège Caroline Aigle, initiative soutenue par l’École de l’air et de l’espace.",
+    "source": "https://fr.linkedin.com/posts/ecole-de-lair_orionjeunesse-orion2026-arm%C3%A9es-activity-7442916942488707072-UoqR"
    },
    "projet": {
     "date": "2024-04-30",
@@ -3146,9 +3147,11 @@ window.CDSG_WEB = {
    }
   },
   "sources": [
+   "https://fr.linkedin.com/posts/ecole-de-lair_orionjeunesse-orion2026-arm%C3%A9es-activity-7442916942488707072-UoqR",
    "https://www.facebook.com/LeRegional/posts/-lan%C3%A7on-provence-le-coll%C3%A8ge-caroline-aigle-ouvre-une-classe-d%C3%A9fense-d%C3%A8s-septembr/988098663321495",
    "https://www.defense.gouv.fr/air/actualites/cfami-unite-marraine-classe-defense-du-college-caroline-aigle",
-   "https://www.facebook.com/ecoledelair/posts/notred%C3%A9fense-%F0%9D%90%8B%F0%9D%90%9E-%F0%9D%90%A9%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A3%F0%9D%90%9E%F0%9D%90%AD-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%A5%F0%9D%90%9A-%F0%9D%90%9C%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%AC%F0%9D%90%AC%F0%9D%90%9E-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%83%F0%9D%90%9E%CC%81%F0%9D%90%9F%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AC%F0%9D%90%9E-%F0%9D%90%9D%F0%9D%90%AE-%F0%9D%90%9C%F0%9D%90%A8%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%9E%CC%80%F0%9D%90%A0%F0%9D%90%9E-%F0%9D%90%82%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%9E-%F0%9D%90%80%F0%9D%90%A2%F0%9D%90%A0%F0%9D%90%A5%F0%9D%90%9E-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%8B%F0%9D%90%9A/937106858454888"
+   "https://www.facebook.com/ecoledelair/posts/notred%C3%A9fense-%F0%9D%90%8B%F0%9D%90%9E-%F0%9D%90%A9%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A3%F0%9D%90%9E%F0%9D%90%AD-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%A5%F0%9D%90%9A-%F0%9D%90%9C%F0%9D%90%A5%F0%9D%90%9A%F0%9D%90%AC%F0%9D%90%AC%F0%9D%90%9E-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%83%F0%9D%90%9E%CC%81%F0%9D%90%9F%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AC%F0%9D%90%9E-%F0%9D%90%9D%F0%9D%90%AE-%F0%9D%90%9C%F0%9D%90%A8%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%9E%CC%80%F0%9D%90%A0%F0%9D%90%9E-%F0%9D%90%82%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%9E-%F0%9D%90%80%F0%9D%90%A2%F0%9D%90%A0%F0%9D%90%A5%F0%9D%90%9E-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%8B%F0%9D%90%9A/937106858454888",
+   "https://fr.linkedin.com/posts/ecole-de-lair_notred%C3%A9fense-activity-7245071117609017346-wOUd"
   ],
   "photo": null,
   "distinctions": []
