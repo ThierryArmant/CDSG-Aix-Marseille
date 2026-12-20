@@ -14,6 +14,39 @@
    "trouve_le": "2026-11-11"
   },
   {
+   "type": "partenaire",
+   "date": "2025-06-04",
+   "titre": "Soutien d’Airbus",
+   "extrait": "Airbus, acteur majeur du tissu industriel local, a également apporté son soutien sans avoir pu être présent.",
+   "resume": "Airbus a soutenu le projet du collège Grande-Bastide dans le cadre du concours, bien qu’il n’ait pas pu être présent à la cérémonie.",
+   "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
+   "page": "L’armée décerne des prix aux collégiens",
+   "site": "www.lamarseillaise.fr",
+   "trouve_le": "2026-12-20"
+  },
+  {
+   "type": "partenaire",
+   "date": "2025-06-04",
+   "titre": "Mécène Onet",
+   "extrait": "Des militaires étaient présents en soutien, ainsi que des mécènes tels que la société de nettoyage Onet, représentée par Dominique Lambaressé.",
+   "resume": "La société de nettoyage Onet, représentée par Dominique Lambaressé, a été l’un des mécènes présents lors de la remise des prix.",
+   "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
+   "page": "L’armée décerne des prix aux collégiens",
+   "site": "www.lamarseillaise.fr",
+   "trouve_le": "2026-12-20"
+  },
+  {
+   "type": "partenaire",
+   "date": "2025-06-04",
+   "titre": "Mécène Crédit Agricole",
+   "extrait": "et le Crédit Agricole.",
+   "resume": "Le Crédit Agricole a également apporté son soutien au projet du collège Grande-Bastide.",
+   "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
+   "page": "L’armée décerne des prix aux collégiens",
+   "site": "www.lamarseillaise.fr",
+   "trouve_le": "2026-12-20"
+  },
+  {
    "type": "distinction",
    "date": "2025-06-03",
    "titre": "Prix Armées zone Sud 2025",
@@ -135,6 +168,19 @@
    "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
    "site": "laprovence.com",
    "trouve_le": "2026-12-13"
+  },
+  {
+   "type": "ceremonie",
+   "date": "2025-06-03",
+   "titre": "Cérémonie de remise des prix Armées zone sud",
+   "extrait": "Ce mardi 3 juin, les collégiens ont reçu leur prix au fort Ganteaume.",
+   "resume": "Le 3 juin 2025, les collégiens du collège Grande-Bastide ont participé à la cérémonie de remise des prix au fort Ganteaume, en présence d’autorités civiles et militaires.",
+   "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
+   "page": "L’armée décerne des prix aux collégiens",
+   "site": "www.lamarseillaise.fr",
+   "image": "https://www.lamarseillaise.fr/binrepository/480x640/1c240/480d250/none/150910102/UORI/img_542-8540850_20250604071612.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-20"
   },
   {
    "type": "projet",

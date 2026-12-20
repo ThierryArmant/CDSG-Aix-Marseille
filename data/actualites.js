@@ -243,6 +243,18 @@ window.CDSG_ACTUS = [
  {
   "date": "2026-11-11",
   "type": "ceremonie",
+  "titre": "Cérémonie du 11 novembre Arc de triomphe Porte d’Aix",
+  "resume": "Le 11 novembre 2026, la classe défense du collège Stéphane Mallarmé a pris part à la cérémonie du 11 novembre à l'Arc de triomphe Porte d’Aix à Marseille, participation continue depuis 2018.",
+  "source": "https://linkedin.com/in/florence-mespiedre-871081139",
+  "image": null,
+  "site": "linkedin.com (extrait public)",
+  "fiche": "college-stephane-mallarme-marseille-13e",
+  "etab": "Collège Stéphane Mallarmé",
+  "ville": "Marseille 13e"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "ceremonie",
   "titre": "Cérémonie du 11 novembre, Citoyenneté et Devoir de Mémoire",
   "resume": "Le 11 novembre 2026, les élèves de la classe Défense du collège Jean Jaurès ont pris part à la cérémonie commémorative du devoir de mémoire organisée par la commune de Peyrolles‑en‑Provence.",
   "source": "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-du-11-novembre-Citoyennete-et-Devoir-de-Memoire.html",
@@ -275,17 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-jean-garcin-l-isle-sur-la-sorgue",
   "etab": "Collège Jean Garcin",
   "ville": "L'Isle-sur-la-Sorgue"
- },
- {
-  "date": "2026-11-11",
-  "type": "ceremonie",
-  "titre": "Commémoration du 11‑Novembre",
-  "resume": "La classe défense se prépare à participer à la cérémonie du 11 novembre 2026, jour de l’Armistice.",
-  "source": "https://www.ledauphine.com/societe/2026/11/06/la-classe-defense-se-prepare-pour-le-11-novembre",
-  "image": "https://cdn-s-www.ledauphine.com/images/762D3FE6-FDC0-4973-8ADE-A4AF1415F720/FB1200/photo-1793989579.jpg",
-  "site": "ledauphine.com",
-  "fiche": "college-les-garcins-briancon",
-  "etab": "Collège Les Garcins",
-  "ville": "Briançon"
  }
 ];

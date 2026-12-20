@@ -474,8 +474,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Les Gorguettes (Cassis) est toujours parrainée par le 1er Régiment étranger de cavalerie d’Aubagne, partenariat renouvelé le 28 avril 2025 avec des activités communes prévues entre élèves et légionnaires. Les professeurs référents de ce dispositif sont M. Berchadsky (histoire‑géographie) et M. Abel (lettres). La dernière activité signalée est la sortie d’intégration en accro‑branche au Cassis Forest, organisée le 29 mai 2023 avec le soutien de la mairie."
  },
  "lycee-frederic-mistral-avignon": {
-  "date": "07/12/2026",
-  "nb": 12,
+  "date": "20/12/2026",
+  "nb": 15,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-07/2015-07-17/20150717_1_2_7_1_1_obj9397229_1.jpg",
    "source": "https://www.laprovence.com/article/edition-arles/3498258/les-collegiens-laureats-du-concours-de-la-resistance.html",
@@ -557,6 +557,36 @@ window.CDSG_WEB = {
     "date": "2026-05",
     "titre": "5e prix - Frédéric Mistral",
     "resume": "Coralie Jorge a été classée 5e au concours de rédaction d'un devoir individuel en classe (première catégorie) au lycée Frédéric Mistral d'Avignon.",
+    "source": "https://www.vaucluse.fr/fileadmin/02_Page_accueil-Images/Actualites_2026/Mai/Concours_r%C3%A9sistance/Palmar%C3%A8s_2026.pdf",
+    "verifie": "officielle",
+    "sources": [
+     "https://www.vaucluse.fr/fileadmin/02_Page_accueil-Images/Actualites_2026/Mai/Concours_r%C3%A9sistance/Palmar%C3%A8s_2026.pdf"
+    ]
+   },
+   {
+    "date": "2026-05",
+    "titre": "14e prix - Anaëlle MAYET",
+    "resume": "Anaëlle Mayet a reçu le 14e prix du concours de rédaction d'un devoir individuel en classe, représentant le lycée Frédéric Mistral d'Avignon.",
+    "source": "https://www.vaucluse.fr/fileadmin/02_Page_accueil-Images/Actualites_2026/Mai/Concours_r%C3%A9sistance/Palmar%C3%A8s_2026.pdf",
+    "verifie": "officielle",
+    "sources": [
+     "https://www.vaucluse.fr/fileadmin/02_Page_accueil-Images/Actualites_2026/Mai/Concours_r%C3%A9sistance/Palmar%C3%A8s_2026.pdf"
+    ]
+   },
+   {
+    "date": "2026-05",
+    "titre": "12e prix - Norenn MOUMEN-THANOON",
+    "resume": "Norenn Moumen‑Thanoon a obtenu le 12e prix du même concours, pour le lycée Frédéric Mistral d'Avignon.",
+    "source": "https://www.vaucluse.fr/fileadmin/02_Page_accueil-Images/Actualites_2026/Mai/Concours_r%C3%A9sistance/Palmar%C3%A8s_2026.pdf",
+    "verifie": "officielle",
+    "sources": [
+     "https://www.vaucluse.fr/fileadmin/02_Page_accueil-Images/Actualites_2026/Mai/Concours_r%C3%A9sistance/Palmar%C3%A8s_2026.pdf"
+    ]
+   },
+   {
+    "date": "2026-05",
+    "titre": "5e prix - Coralie JORGE",
+    "resume": "Coralie Jorge a été classée 5e au concours de rédaction d'un devoir individuel en classe, représentant le lycée Frédéric Mistral d'Avignon.",
     "source": "https://www.vaucluse.fr/fileadmin/02_Page_accueil-Images/Actualites_2026/Mai/Concours_r%C3%A9sistance/Palmar%C3%A8s_2026.pdf",
     "verifie": "officielle",
     "sources": [
@@ -1020,7 +1050,7 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du collège Jean Zay a publié son projet éducatif destiné aux élèves de 4e et 3e le 2 juillet 2026. Le 16 juin 2026, les élèves de 4e ont remporté le premier prix du concours vidéo international « Buzzons contre le sexisme » (catégorie jeunesse 10‑14 ans). L’unité marraine de la classe est le 1er Régiment Étranger d’Aubagne, avec une convention de partenariat réactualisée en décembre 2025."
  },
  "college-pont-de-vivaux-marseille-10e": {
-  "date": "01/12/2026",
+  "date": "20/12/2026",
   "nb": 6,
   "photo": null,
   "derniere_activite": "2026-01-27",
@@ -1226,8 +1256,8 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du collège Jean‑Garcin a participé le 11 novembre 2026"
  },
  "college-stephane-mallarme-marseille-13e": {
-  "date": "13/12/2026",
-  "nb": 23,
+  "date": "20/12/2026",
+  "nb": 33,
   "photo": {
    "url": "https://www.lamarseillaise.fr/binrepository/480x640/1c240/480d250/none/150910102/UORI/img_542-8540850_20250604071612.jpg",
    "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
@@ -1242,16 +1272,16 @@ window.CDSG_WEB = {
     "source": "https://fr.linkedin.com/posts/florence-mespiedre-871081139_coll%C3%A8ge-mallarm%C3%A9-troph%C3%A9e-de-lafdet-2026-activity-7472655864693161985-SDqp"
    },
    "sortie": {
-    "date": "2022-02-21",
-    "titre": "Rencontre des ministres avec la classe Défense du collège Mallarmé",
-    "resume": "Le 21 février 2022, le ministre de l’Éducation nationale et la secrétaire d’État à la jeunesse ont visité la classe Défense du collège Stéphane Mallarmé à Marseille.",
-    "source": "https://www.lamarseillaise.fr/societe/avec-blanquer-l-ecole-se-met-au-pas-FN10486021"
+    "date": "2026-09-30",
+    "titre": "Forum des métiers du BMPM à la Foire de Marseille",
+    "resume": "Le mercredi 30 septembre 2026, les élèves de la classe défense ont visité le BMPM à la Foire de Marseille pour découvrir les métiers du bataillon.",
+    "source": "https://fr.linkedin.com/posts/florence-mespiedre-871081139_la-classe-d%C3%A9fense-du-coll%C3%A8ge-mallarm%C3%A9-a-particip%C3%A9-activity-7523744949167628288-xe0I"
    },
    "ceremonie": {
-    "date": "2025-06-03",
-    "titre": "Remise des prix au fort Ganteaume",
-    "resume": "Cérémonie de remise des Prix Armées zone Sud au fort Ganteaume, Marseille, le 3 juin 2025.",
-    "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud"
+    "date": "2026-11-11",
+    "titre": "Cérémonie du 11 novembre Arc de triomphe Porte d’Aix",
+    "resume": "Le 11 novembre 2026, la classe défense du collège Stéphane Mallarmé a pris part à la cérémonie du 11 novembre à l'Arc de triomphe Porte d’Aix à Marseille, participation continue depuis 2018.",
+    "source": "https://linkedin.com/in/florence-mespiedre-871081139"
    },
    "convention": {
     "date": "2022-09-22",
@@ -1304,6 +1334,16 @@ window.CDSG_WEB = {
     ]
    },
    {
+    "date": "2025-06-03",
+    "titre": "Premier prix Armées zone sud",
+    "resume": "Le collège Stéphane‑Mallarmé a reçu le premier prix Armées zone sud (1 000 €) pour son projet de jeu de l’oie, récompensé le 3 juin 2025.",
+    "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
+    "verifie": "presse",
+    "sources": [
+     "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358"
+    ]
+   },
+   {
     "date": "2025",
     "titre": "Prix armées zone Sud 2025",
     "resume": "Le général Laval a décerné le prix « armées zone Sud » 2025 aux élèves du collège Stéphane Mallarmé, reconnaissant leur projet de classe défense.",
@@ -1337,13 +1377,13 @@ window.CDSG_WEB = {
   ],
   "sources": [
    "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+   "https://linkedin.com/in/florence-mespiedre-871081139",
+   "https://fr.linkedin.com/posts/florence-mespiedre-871081139_la-classe-d%C3%A9fense-du-coll%C3%A8ge-mallarm%C3%A9-a-particip%C3%A9-activity-7523744949167628288-xe0I",
    "https://fr.linkedin.com/posts/florence-mespiedre-871081139_coll%C3%A8ge-mallarm%C3%A9-troph%C3%A9e-de-lafdet-2026-activity-7472655864693161985-SDqp",
+   "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_comm%C3%A9moration-du-11-novembre-1918-%C3%A0-lob%C3%A9lisque-activity-7394024853269422081-Bkpj",
    "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
    "https://www.facebook.com/ArmeesZoneSud/posts/prix-arm%C3%A9es-zone-sud-les-minots-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-%C3%A0-lhonneurle-g%C3%A9n%C3%A9ra/1141939894646723",
-   "https://www.lamarseillaise.fr/societe/avec-blanquer-l-ecole-se-met-au-pas-FN10486021",
-   "https://www.anmonm.org/news/remise-certificat-de-merite-468",
-   "https://bouches-du-rhone.anmonm.org/news/remise-certificat-de-merite-468",
-   "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400"
+   "https://www.lamarseillaise.fr/societe/avec-blanquer-l-ecole-se-met-au-pas-FN10486021"
   ],
   "resume": "La classe défense du collège Stéphane Mallarmé a reçu en 2025 le prix « Armées zone Sud » décerné par le général Laval, récompensant son projet. Elle"
  },
@@ -1761,7 +1801,7 @@ window.CDSG_WEB = {
   "resume": "Le 11 novembre 2026, les élèves de la classe défense du Collège Collines‑Durance ont participé à la commémoration à Sainte‑Anne et ont été félicités par la maire Hélène Gente pour leur engagement citoyen. En 2014, l’élève Anaïs Pauwlak a été lauréate"
  },
  "college-clair-soleil-marseille-14e": {
-  "date": "01/12/2026",
+  "date": "20/12/2026",
   "nb": 2,
   "photo": null,
   "derniere_activite": "2025-05-15",
@@ -1783,7 +1823,7 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400"
   ],
-  "resume": "La promotion 2024/2025 de la Classe Défense du collège Stéphane Mallarmé a été invitée le 15 mai 2025 par Valérie Boyer au Sénat. Depuis 2018, la classe est parrainée par les Marins Pompiers de Marseille. Aucun prix ou distinction n’est mentionné dans les éléments fournis."
+  "resume": "Le 15 mai 2025, la promotion 2024/2025 de la Classe Défense du collège Stéphane Mallarmé a été invitée par Valérie Boyer au Sénat. Depuis 2018, la classe est par"
  },
  "lycee-d-ormesson-chateaurenard": {
   "date": "12/12/2026",
@@ -2132,8 +2172,8 @@ window.CDSG_WEB = {
   "resume": "En mai 2026, les élèves de l’Option Défense du collège André Malraux ont participé à la cérémonie officielle du 8 mai 1945 sur la place des Producteurs à Fos‑sur‑Mer. L’option a obtenu le 5ᵉ prix départemental du concours de la Résistance en catégorie Devoir Collectif et le 19ᵉ prix en catégorie Devoir Individuel. Elle est soutenue en permanence par son unité marraine, le 25e Régiment du génie de l’air, ainsi que par l’Union locale des anciens combattants, le BMPM"
  },
  "college-jules-massenet-marseille-14e": {
-  "date": "03/12/2026",
-  "nb": 5,
+  "date": "20/12/2026",
+  "nb": 7,
   "photo": {
    "url": "https://www.quelcollege.fr/college/college-massenet-marseille-14e-arrondissement/opengraph-image?8e44622dea19aafd",
    "source": "https://www.journaldesfemmes.fr/maman/ecole/college-jules-massenet/college-0132207D",
@@ -2152,6 +2192,12 @@ window.CDSG_WEB = {
     "titre": "Invitation de la promotion 2024/2025 au Sénat",
     "resume": "Le 15 mai 2025, Valérie Boyer a invité la promotion 2024/2025 de la Classe Défense du collège Stéphane Mallarmé à une visite du Sénat.",
     "source": "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400"
+   },
+   "ceremonie": {
+    "date": "2024-11-11",
+    "titre": "Cérémonie 11 novembre, armistice",
+    "resume": "Le 11 novembre 2024, les élèves du collège Jules Massenet, dans le cadre de la classe défense, ont rendu hommage au soldat Théodore Laporte lors d’une cérémonie commémorative.",
+    "source": "https://fr.linkedin.com/posts/monnetdegand_c%C3%A9r%C3%A9monie-classedefense-coll%C3%A8gejulesmassenet-activity-7261860159663001601-BPFf"
    },
    "convention": {
     "date": "2022-09-01",
@@ -2174,9 +2220,12 @@ window.CDSG_WEB = {
   ],
   "sources": [
    "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400",
+   "https://fr.linkedin.com/posts/monnetdegand_c%C3%A9r%C3%A9monie-classedefense-coll%C3%A8gejulesmassenet-activity-7261860159663001601-BPFf",
+   "https://fr.linkedin.com/posts/monnetdegand_11novembre1918-baptistingrenon-veroniqueblua-activity-7129190378334760960-LzjO",
    "https://www.journaldesfemmes.fr/maman/ecole/college-jules-massenet/college-0132207D",
    "https://www.facebook.com/MartineVassalOfficiel/videos/instaur%C3%A9e-depuis-2016-la-c%C3%A9r%C3%A9monie-de-remise-des-prix-aux-coll%C3%A9giens-m%C3%A9ritants-d/2316376918578437"
-  ]
+  ],
+  "resume": "La dernière activité de la classe"
  },
  "lycee-pierre-mendes-france-vitrolles": {
   "date": "04/12/2026",
@@ -3369,8 +3418,8 @@ window.CDSG_WEB = {
   "resume": "En octobre 2026, la classe défense du collège Simone‑Veil a été distinguée lorsque Manon Goetz a reçu le prix du Concours national de la Résistance et de la Déportation (catégorie collège) pour son devoir individuel. Cette reconnaissance suit une mobilisation en mars 202"
  },
  "college-grande-bastide-marseille-9e": {
-  "date": "13/12/2026",
-  "nb": 16,
+  "date": "20/12/2026",
+  "nb": 20,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
    "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
@@ -3818,8 +3867,8 @@ window.CDSG_WEB = {
   "resume": "En octobre 2026, la classe défense du lycée Lucie‑Aubrac a signé (ou renouvelé)"
  },
  "college-georges-brassens-marignane": {
-  "date": "01/12/2026",
-  "resume": "La classe Défense du collège Georges‑Brassens a participé à la cérémonie de remise du Diplôme National du Brevet et du Certificat de Formation Générale le 15 octobre 2026. Elle s’inscrit dans le parcours « Cadets de la sécurité civile »",
+  "date": "20/12/2026",
+  "resume": "La classe Défense du Collège Georges‑Brassens a organisé le 15 octobre 2026 une cérémonie de remise du Diplôme National du Brevet et du Certificat de Formation Générale à ses élèves. Elle s’inscrit dans le dispositif",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/05/12/classe-defense-1747042461_9b17c0ea80286d127c0ea80285627cv_.jpg",
    "source": "https://www.laprovence.com/article/region/1838066081972715/a-marignane-les-collegiens-de-la-classe-defense-tissent-le-lien-entre-memoire-citoyennete-et-armee",
