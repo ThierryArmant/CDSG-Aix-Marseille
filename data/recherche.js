@@ -1138,8 +1138,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-francoise-dolto-saint-andiol": {
-  "date": "04/12/2026",
-  "nb": 19,
+  "date": "22/12/2026",
+  "nb": 22,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/02/09/forum-des-metiers-saint-andiol-1739109902_f05878a478a76455878a478a729587v_.jpg",
    "source": "https://www.laprovence.com/article/region/5596865884483414/a-saint-andiol-les-eleves-du-college-francoise-dolto-cherchent-leur-voie-au-forum-des-metiers",
@@ -1194,11 +1194,11 @@ window.CDSG_WEB = {
    "https://www.site.ac-aix-marseille.fr/clg-dolto/spip/2025-Defense-Sortie-cohesion-Martigues.html",
    "https://www.laprovence.com/article/region/5596865884483414/a-saint-andiol-les-eleves-du-college-francoise-dolto-cherchent-leur-voie-au-forum-des-metiers",
    "https://www.instagram.com/college.francoise_dolto",
+   "https://www.laprovence.com/article/region/49533457185451/les-collegiens-sur-les-pas-de-trois-sportifs-de-la-resistance-a-saint-andiol",
    "https://www.site.ac-aix-marseille.fr/clg-dolto/spip/2023-05-Visite-chez-le-gouverneur-militaire-de-Marseille-au-chateau-Saint.html",
    "https://www.site.ac-aix-marseille.fr/clg-dolto/spip/2022-05-Parcours-du-combattant-classe-Defense.html",
    "https://fr.wikipedia.org/wiki/Classes_d%C3%A9fense_et_s%C3%A9curit%C3%A9_globale",
-   "https://www.laprovence.com/article/edition-arles/4414489/une-semaine-citoyenne-et-solidaire-au-college-dolto.html",
-   "https://www.laprovence.com/article/edition-arles/3881238/semaine-citoyenne-et-solidaire-au-college-dolto.html"
+   "https://www.laprovence.com/article/edition-arles/4414489/une-semaine-citoyenne-et-solidaire-au-college-dolto.html"
   ]
  },
  "college-jean-garcin-l-isle-sur-la-sorgue": {
@@ -1938,7 +1938,7 @@ window.CDSG_WEB = {
   "resume": "En novembre 2025, les élèves de 4ᵉ et 3ᵉ CDSG du collège Jean‑Giono ont participé à la cérémonie du 11‑novembre à Orange et ont mené un projet de mémoire avec le Souvenir français. La même année, ils ont reçu le prix national Louis Quinio décerné par l’IHEDN, première distinction de ce type pour l’établissement (précédemment, le drapeau de la 2ᵉ DB du général Le"
  },
  "college-lou-garlaban-aubagne": {
-  "date": "04/12/2026",
+  "date": "22/12/2026",
   "nb": 30,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/A904B81F-A76A-4E1D-A1EF-70FDA606E331/FB1200/photo-1791886745.jpg",
@@ -2228,7 +2228,7 @@ window.CDSG_WEB = {
   "resume": "La dernière activité de la classe"
  },
  "lycee-pierre-mendes-france-vitrolles": {
-  "date": "04/12/2026",
+  "date": "22/12/2026",
   "nb": 9,
   "photo": {
    "url": "https://feminisonslaeronautique.fr/wp-content/uploads/2022/05/Prix-Special-BD23-La-conquˆte-de-Luna-College-jean-Giono-dOrange-copie.jpg",
@@ -2281,7 +2281,7 @@ window.CDSG_WEB = {
    "https://feminisonslaeronautique.fr/portfolio/prix-special-college-jean-giono-dorange-avec-airbus-helicopters-et-le-lycee-professionnel-lycee-pierre-mendes-france-de-vitrolles/",
    "https://www.instagram.com/p/DfhQYBvjn55"
   ],
-  "resume": "En décembre 2024, le lycée Pierre Mendès France a signé (ou renouvelé) une convention pour sa classe défense avec"
+  "resume": "La classe défense du lycée Pierre Mendès France a signé en décembre 2024 une convention avec l’unité BA 125 d’"
  },
  "lycee-l-emperi-salon-de-provence": {
   "date": "12/12/2026",
@@ -2585,7 +2585,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-jean-claude-izzo-marseille-13e": {
-  "date": "04/12/2026",
+  "date": "22/12/2026",
   "nb": 3,
   "photo": null,
   "derniere_activite": "2018",
@@ -2613,7 +2613,7 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.instagram.com/p/DfsRzmulH8V"
   ],
-  "resume": "En 2018, les élèves de la classe défense du collège Jean‑Claude Izzo ont réalisé le projet « Mémoire des soldats de Mazargues », présentant la vie des soldats morts pendant la Première Guerre mondiale. Chaque 11 novembre, la classe participe à la cérémonie commémorative organisée par le collège, comme rappelé dans une publication Instagram du lycée. Aucun prix ni partenariat n’est mentionné dans les éléments de veille."
+  "resume": "En 2018, les élèves de la classe défense du collège Jean‑Claude Izzo ont réalisé le projet « Mémoire des soldats de Mazargues », présentant la vie des soldats morts pendant la Première Guerre mondiale. Chaque 11 novembre, la classe participe à la cérémonie organisée par le collège en hommage aux morts pour la France, mobilisant l’ensemble de la communauté scolaire. Une publication Instagram du collège rappelle cette cérémonie et le travail de la classe défense sur la mémoire des soldats."
  },
  "college-andre-malraux-mazan": {
   "date": "08/12/2026",
@@ -2834,8 +2834,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-chape-marseille": {
-  "date": "05/12/2026",
-  "nb": 13,
+  "date": "22/12/2026",
+  "nb": 18,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-04/2015-04-15/20150415_1_5_1_1_0_obj8681876_1.jpg",
    "source": "https://www.laprovence.com/article/edition-marseille/3361908/cajazz-pour-les-eleves-du-college-chape.html",
@@ -2850,10 +2850,10 @@ window.CDSG_WEB = {
     "source": "https://www.site.ac-aix-marseille.fr/clg-chape/spip/Superbe-vitrine-realisee-par-les-6eD-pour-le-PLJM.html"
    },
    "sortie": {
-    "date": null,
-    "titre": "Rencontre avec la garde nationale",
-    "resume": "Les élèves du collège Chape ont participé à une rencontre avec la garde nationale, sortie de découverte d’une unité de défense.",
-    "source": "https://www.site.ac-aix-marseille.fr/clg-chape/spip/spip.php?page=plan&tri_arts=sansnum+titre"
+    "date": "2025-09-29",
+    "titre": "Sortie cohésion Paddle",
+    "resume": "Le 29 septembre 2025, les élèves ont pratiqué le stand‑up paddle à la plage de Pointe‑Rouge, encadrés par l’association Glisse pour tous.",
+    "source": "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf"
    },
    "ceremonie": {
     "date": null,
@@ -2898,9 +2898,9 @@ window.CDSG_WEB = {
    "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11243286/fr/les-classes-defense-de-l-academie-d-aix-marseille",
    "https://www.cgteduc-aixmarseille.org/lecole-de-la-guerre/",
    "https://www.laprovence.com/article/edition-marseille/3361908/cajazz-pour-les-eleves-du-college-chape.html",
+   "https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20251117_Journal%20n%C2%B01%20de%20la%208e%CC%80me%20promotion%20classe%20de%CC%81fense%20anne%CC%81e%20scolaire%202025-2026.pdf",
    "https://www.facebook.com/valerieboyer13/posts/depuis-2018-la-classe-d%C3%A9fense-du-coll%C3%A8ge-st%C3%A9phane-mallarm%C3%A9-de-marseille-parrain%C3%A9/1202152734615400",
-   "https://www.site.ac-aix-marseille.fr/clg-chape/spip/Superbe-vitrine-realisee-par-les-6eD-pour-le-PLJM.html",
-   "https://www.site.ac-aix-marseille.fr/clg-chape/spip/spip.php?page=plan&tri_arts=sansnum+titre"
+   "https://www.site.ac-aix-marseille.fr/clg-chape/spip/Superbe-vitrine-realisee-par-les-6eD-pour-le-PLJM.html"
   ],
   "resume": "En mars 2026, le Collège Chape a signé une convention de classe défense et une convention de partenariat pour son atelier défense avec le BRF Jacques Chevallier, brigade de fusiliers marins de la base navale de Toulon, qui constitue son unité marraine. Aucun prix ou distinction n’est mentionné dans les éléments de veille. Le BRF Jacques Chevallier reste le principal partenaire de la classe défense"
  },
