@@ -835,14 +835,14 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-val-de-durance-pertuis": {
-  "date": "06/12/2026",
+  "date": "23/12/2026",
   "resume": "Le 15 mai 2024, la classe de 1ᵉ générale du lycée Val‑de‑Durance (29 élèves) a reçu le troisième prix du Prix de l’Éducation citoyenne à Avignon pour son mémoire sur le débarquement de Provence et le rôle des tr",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=169,trim.height=1125,trim.width=2000/media/2024/05/18/FQ-CITOYENNETE-B.jpg",
    "source": "https://www.laprovence.com/article/region/165721892885615/des-eleves-avignonnais-recoivent-le-prix-de-l-education-citoyenne-des",
    "manuel": false
   },
-  "nb": 15,
+  "nb": 20,
   "derniere_activite": "2026-12-04",
   "derniers": {
    "distinction": {
@@ -894,6 +894,26 @@ window.CDSG_WEB = {
     ]
    },
    {
+    "date": "2014-06-04",
+    "titre": "Lauréats du concours de la Résistance",
+    "resume": "Neuf élèves du lycée Val de Durance ont été primés au Concours National de la Résistance et de la Déportation, dont trois prix d'excellence, lors d’une cérémonie le 4 juin 2014 à l’auditorium du Thor.",
+    "source": "https://www.laprovence.com/article/edition-sud-vaucluse/2901099/neuf-eleves-du-lycee-laureatsdu-concours-de-la-resistance.html",
+    "verifie": "presse",
+    "sources": [
+     "https://www.laprovence.com/article/edition-sud-vaucluse/2901099/neuf-eleves-du-lycee-laureatsdu-concours-de-la-resistance.html"
+    ]
+   },
+   {
+    "date": "2014",
+    "titre": "Premier prix pour Morgan Matthis",
+    "resume": "La classe de 2nde 11 a obtenu le premier prix du même concours grâce à une affiche réalisée par Morgan Matthis, en 2014.",
+    "source": "https://www.laprovence.com/article/edition-sud-vaucluse/2901099/neuf-eleves-du-lycee-laureatsdu-concours-de-la-resistance.html",
+    "verifie": "presse",
+    "sources": [
+     "https://www.laprovence.com/article/edition-sud-vaucluse/2901099/neuf-eleves-du-lycee-laureatsdu-concours-de-la-resistance.html"
+    ]
+   },
+   {
     "date": null,
     "titre": "Participation au Prix de la Citoyenneté",
     "resume": "Le projet prévoit la participation des élèves au Prix de la Citoyenneté, concours national valorisant l’engagement citoyen.",
@@ -908,8 +928,10 @@ window.CDSG_WEB = {
    "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE.html",
    "https://www.laprovence.com/article/region/20769476207938/un-forum-pour-savoir-si-l-avenir-des-collegiens-de-pertuis-se-conjuguera-via-le-secteur-de-la-defense",
    "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/spip/-Les-projets-d-equipe-.html",
+   "https://www.laprovence.com/article/region/4633268655786814/les-anciens-combattants-du-souvenir-francais-partent-a-la-rencontre-des-lyceens-a-pertuis",
    "https://www.laprovence.com/article/societe/25832799323081/les-lyceens-de-val-de-durance-a-pertuis-decouvrent-les-metiers-de-la-defense",
    "https://www.laprovence.com/article/region/165721892885615/des-eleves-avignonnais-recoivent-le-prix-de-l-education-citoyenne-des",
+   "https://www.laprovence.com/article/edition-sud-vaucluse/2901099/neuf-eleves-du-lycee-laureatsdu-concours-de-la-resistance.html",
    "https://www.site.ac-aix-marseille.fr/lyc-valdedurance/spip/3eme-Prepa-Metiers.html"
   ]
  },
@@ -1084,15 +1106,15 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Pont‑de"
  },
  "lycee-thiers-marseille": {
-  "date": "05/12/2026",
-  "resume": "Le conseil d’administration du lycée Thiers a validé le 6 juillet 2026 la création d’une classe défense, officialisant un partenariat de trois ans avec la Marine nationale qui prévoit des sorties pédagogiques dans des installations navales. Cette décision a suscité des manifestations, dont",
+  "date": "23/12/2026",
+  "resume": "La dernière actualité concerne le 20 novembre 2026, jour où un appel à la mobilisation a été lancé suite à l’annonce, le 18 novembre 2026, de l’abandon de la classe défense au lycée Thiers. Cette classe, mise en place à l’automne 2026, était soutenue par un partenariat de trois ans avec la",
   "photo": {
    "url": "https://marsactu.fr/wp-content/uploads/2026/07/photo-thiers.jpg",
    "source": "https://marsactu.fr/bref/la-direction-du-lycee-thiers-fait-voter-en-catimini-la-creation-dune-classe-defense/",
    "manuel": false
   },
-  "nb": 17,
-  "derniere_activite": "2026-10-03",
+  "nb": 21,
+  "derniere_activite": "2026-11-20",
   "derniers": {
    "sortie": {
     "date": "2026-07-07",
@@ -1113,27 +1135,27 @@ window.CDSG_WEB = {
     "source": "https://marsactu.fr/bref/la-direction-du-lycee-thiers-fait-voter-en-catimini-la-creation-dune-classe-defense/"
    },
    "article": {
-    "date": "2026-07-07",
-    "titre": "La direction du lycée Thiers fait voter en catimini la création d’une classe défense",
-    "resume": "Marsactu rapporte que le conseil d’administration du lycée Thiers a approuvé, le 6 juillet 2026, la mise en place d’une classe défense, suscitant des protestations.",
-    "source": "https://marsactu.fr/bref/la-direction-du-lycee-thiers-fait-voter-en-catimini-la-creation-dune-classe-defense/"
+    "date": "2026-11-18",
+    "titre": "VICTOIRE : CLASSE DÉFENSE ABANDONNÉE AU LYCÉE THIERS !",
+    "resume": "Le 18/11/2026, le site Jeunes Communistes 13 publie un article annonçant l’abandon de la classe défense au lycée Thiers et lance un appel à la mobilisation.",
+    "source": "http://www.jeunescommunistes13.fr/blog/actualite/victoire-classe-defense-abandonnee-au-lycee-thiers.html"
    },
    "projet": {
-    "date": "2026-07-07",
-    "titre": "Projet pédagogique classe défense",
-    "resume": "Les élèves de la future classe défense devront collecter des témoignages militaires, les transformer en théâtre documentaire, visiter des sites et participer à des événements de la Marine nationale.",
-    "source": "https://marsactu.fr/bref/la-direction-du-lycee-thiers-fait-voter-en-catimini-la-creation-dune-classe-defense/"
+    "date": "2026-09-30",
+    "titre": "Découverte du projet Classe de défense",
+    "resume": "Le 30 septembre 2026, les parents ont découvert le projet de classe défense, initié par deux enseignantes de la classe de 1ère8 du lycée Thiers.",
+    "source": "https://www.change.org/p/retrait-de-la-classe-d%C3%A9fense-au-lyc%C3%A9e-thiers"
    }
   },
   "sources": [
+   "http://www.jeunescommunistes13.fr/blog/actualite/victoire-classe-defense-abandonnee-au-lycee-thiers.html",
    "https://www.lutte-ouvriere.org/portail/communiques/sans-profs-sans-courage-197632.html",
+   "https://www.change.org/p/retrait-de-la-classe-d%C3%A9fense-au-lyc%C3%A9e-thiers",
    "https://marsactu.fr/bref/la-direction-du-lycee-thiers-fait-voter-en-catimini-la-creation-dune-classe-defense/",
    "https://www.laprovence.com/article/region/3088185170850514/18-septembre-200-manifestants-contre-l-austerite-bloquent-le-lycee-thiers-a-marseille",
    "https://www.revolutionpermanente.fr/Militarisme-au-lycee-Thiers-de-Marseille-la-direction-acte-l-ouverture-d-une-classe-defense",
    "https://vis-ma-classe.fr/etablissement/13232-marseille/college-thiers-0131931d",
-   "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-thiers-13.html",
-   "https://www.facebook.com/marsactu/posts/bref-la-direction-du-lyc%C3%A9e-thiers-fait-voter-en-catimini-la-cr%C3%A9ation-dune-classe/1471183788366936",
-   "https://www.instagram.com/p/Daf9pqPF9oH"
+   "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-thiers-13.html"
   ],
   "distinctions": []
  },
@@ -1388,7 +1410,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Stéphane Mallarmé a reçu en 2025 le prix « Armées zone Sud » décerné par le général Laval, récompensant son projet. Elle"
  },
  "college-francois-raspail-carpentras": {
-  "date": "05/12/2026",
+  "date": "23/12/2026",
   "nb": 52,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/05/12/classe-chad-carpentras-1778601707_6664a240230a6ba64a240230aee64av_.jpg",
@@ -3207,7 +3229,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-saint-charles-prive-arles": {
-  "date": "05/12/2026",
+  "date": "23/12/2026",
   "nb": 7,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-04/2015-04-29/20150429_1_2_7_2_1_obj8794197_1.jpg",
@@ -3728,7 +3750,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Les Garcins a repris les cours le 24 septembre 2026 avec une première séance de 16 élèves, encadr"
  },
  "college-frederic-mistral-rep-port-de-bouc": {
-  "date": "05/12/2026",
+  "date": "23/12/2026",
   "nb": 8,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=7,trim.height=353,trim.width=642/media/hermes/2020-09/2020-09-02/20200902_1_2_6_1_1_obj23049449_1.jpg",
@@ -3765,7 +3787,7 @@ window.CDSG_WEB = {
    "https://www.facebook.com/VilledePortdeBouc13110/posts/ca-y-est-la-classe-des-cadettes-et-des-cadets-de-s%C3%A9curit%C3%A9-civile-du-coll%C3%A8ge-fr%C3%A9d/4821714621187186",
    "https://www.lamarseillaise.fr/societe/a-port-de-bouc-la-cite-educative-aide-une-politique-volontariste-EO11970026"
   ],
-  "resume": "En juin 2026,"
+  "resume": "La classe défense du collège Frédéric Mistral a signé en juin 2026 une"
  },
  "eboli-jas-de-bouffan-aix-en-provence": {
   "date": "14/12/2026",

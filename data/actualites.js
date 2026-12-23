@@ -121,6 +121,18 @@ window.CDSG_ACTUS = [
   "ville": "Salon-de-Provence"
  },
  {
+  "date": "2026-11-18",
+  "type": "article",
+  "titre": "VICTOIRE : CLASSE DÉFENSE ABANDONNÉE AU LYCÉE THIERS !",
+  "resume": "Le 18/11/2026, le site Jeunes Communistes 13 publie un article annonçant l’abandon de la classe défense au lycée Thiers et lance un appel à la mobilisation.",
+  "source": "http://www.jeunescommunistes13.fr/blog/actualite/victoire-classe-defense-abandonnee-au-lycee-thiers.html",
+  "image": "http://www.jeunescommunistes13.fr/medias/images/1000103957.jpg?v=1",
+  "site": "Jeunes Communistes 13",
+  "fiche": "lycee-thiers-marseille",
+  "etab": "Lycée Thiers",
+  "ville": "Marseille"
+ },
+ {
   "date": "2026-11-16",
   "type": "projet",
   "titre": "Bar à mémoire de la Première Guerre Mondiale",
@@ -275,17 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-jean-giono-orange",
   "etab": "Collège Jean Giono",
   "ville": "Orange"
- },
- {
-  "date": "2026-11-11",
-  "type": "ceremonie",
-  "titre": "Commémoration de l’Armistice du 11 novembre 1918",
-  "resume": "Le 11/11/2026, la commune a organisé une commémoration de l’Armistice avec une messe, un défilé et une cérémonie au monument aux morts, où les élèves du collège Jean Garcin ont participé.",
-  "source": "https://www.islesurlasorgue.fr/evenements/evenement/commemoration-de-larmistice-du-11-novembre-1918",
-  "image": "https://www.islesurlasorgue.fr/fileadmin/_processed_/d/2/csm_SAS-EVENEMENTS_0964753855.jpg",
-  "site": "islesurlasorgue.fr",
-  "fiche": "college-jean-garcin-l-isle-sur-la-sorgue",
-  "etab": "Collège Jean Garcin",
-  "ville": "L'Isle-sur-la-Sorgue"
  }
 ];
