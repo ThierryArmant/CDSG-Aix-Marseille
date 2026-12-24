@@ -1,7 +1,7 @@
 // Résumés de la veille web — généré par recherche/recherche_web.py (détail : classes/<fiche>/veille.json)
 window.CDSG_WEB = {
  "college-jean-giono-orange": {
-  "date": "06/12/2026",
+  "date": "24/12/2026",
   "resume": "",
   "nb": 114,
   "derniere_activite": "2026-11-11",
@@ -725,14 +725,14 @@ window.CDSG_WEB = {
   "resume": "Le 14 octobre 2026, les élèves de la classe Défense du lycée Provence ont suivi un stage de neuroéducation de deux jours et demi à La Ciot"
  },
  "college-paul-gauthier-cavaillon": {
-  "date": "06/12/2026",
+  "date": "24/12/2026",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=169,trim.height=1125,trim.width=2000/media/2024/05/18/FQ-CITOYENNETE-B.jpg",
    "source": "https://www.laprovence.com/article/region/165721892885615/des-eleves-avignonnais-recoivent-le-prix-de-l-education-citoyenne-des",
    "manuel": false
   },
-  "nb": 21,
-  "derniere_activite": "2024-05-18",
+  "nb": 24,
+  "derniere_activite": "2024-10-10",
   "derniers": {
    "distinction": {
     "date": "2024-05-15",
@@ -824,14 +824,14 @@ window.CDSG_WEB = {
    }
   ],
   "sources": [
+   "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
    "https://www.laprovence.com/article/region/165721892885615/des-eleves-avignonnais-recoivent-le-prix-de-l-education-citoyenne-des",
    "https://www.laprovence.com/article/edition-vaucluse/3966643/le-gouverneur-militaire-recompense-la-classe-defense-du-college-paul-gauthier.html",
    "https://www.laprovence.com/article/papier/3961564/la-classe-defense-decouvre-larmee-de-lair.html",
    "https://www.laprovence.com/article/edition-vaucluse/3950959/les-sapeurs-pompiers-au-secours-des-collegiens-de-paul-gauthier.html",
    "https://www.laprovence.com/article/edition-sud-vaucluse/3773811/une-classe-labellisee-defense-et-securite.html",
-   "https://www.echodumardi.com/tag/college-paul-gauthier?print=print-search",
-   "https://www.youtube.com/watch?v=A605AvvDujw",
-   "https://www.facebook.com/ArmeesZoneSud/posts/dans-le-cadre-de-leur-enseignement-d%C3%A9fense-les-jeunes-de-la-classe-de-4%C3%A8me-du-co/2381934751827897"
+   "https://www.laprovence.com/article/edition-sud-vaucluse/3665836/le-college-paul-gauthier-signe-un-partenariat-avec-larmee-de-lair.html",
+   "https://www.echodumardi.com/tag/college-paul-gauthier?print=print-search"
   ]
  },
  "lycee-val-de-durance-pertuis": {
@@ -2998,7 +2998,7 @@ window.CDSG_WEB = {
   ]
  },
  "college-joseph-roumanille-avignon": {
-  "date": "06/12/2026",
+  "date": "24/12/2026",
   "nb": 18,
   "photo": {
    "url": "https://www.lamarseillaise.fr/binrepository/480x360/1c74/480d250/none/150910102/MLXH/img_542-8524987_20250528072009.jpg",
@@ -3269,8 +3269,8 @@ window.CDSG_WEB = {
   "resume": "En juin 2026, le collège Saint‑Charles d’Arles a renouvelé et signé plusieurs conventions, dont une avec la Gendarmerie du groupement 13, pour mettre en place la Classe Défense. La même période a vu l’annonce, sur la page Facebook de l’établissement, du lancement d’un parcours Classe Défense destiné aux élèves de 4ᵉ"
  },
  "college-arausio-orange": {
-  "date": "06/12/2026",
-  "nb": 19,
+  "date": "24/12/2026",
+  "nb": 21,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/72DC19CA-55C7-46E9-B64C-6A6ACC73DDC1/FB1200/photo-1794594378.jpg",
    "source": "https://www.ledauphine.com/defense-guerre-conflit/2026/11/13/arausio-la-classe-defense-cheffe-d-orchestre-du-souvenir",
@@ -3332,10 +3332,10 @@ window.CDSG_WEB = {
    "https://www.ledauphine.com/education/2026/02/13/arausio-et-briand-decouvrent-la-base-aerienne-115",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-arausio-84.html",
    "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11273574/es/palmares-academique-du-concours-clemenceau-2025",
+   "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
    "https://www.ledauphine.com/culture-loisirs/2024/04/18/policiers-pompiers-gendarmes-les-collegiens-d-arausio-decouvrent-les-metiers-de-la-securite",
    "https://www.ledauphine.com/culture-loisirs/2023/06/06/classe-defense-d-arausio-journee-de-cohesion",
-   "https://www.ledauphine.com/culture-loisirs/2023/03/08/le-college-arausio-a-desormais-une-classe-defense-et-securite-en-partenariat-avec-la-gendarmerie",
-   "https://www.laprovence.com/article/edition-haut-vaucluse/1403962/ba-115-lavenir-professionnel-peut-decoller-sur-le-tarmac.html"
+   "https://www.ledauphine.com/culture-loisirs/2023/03/08/le-college-arausio-a-desormais-une-classe-defense-et-securite-en-partenariat-avec-la-gendarmerie"
   ],
   "resume": "Le 13 novembre 2026, la classe défense du collège"
  },
@@ -3810,8 +3810,8 @@ window.CDSG_WEB = {
   "resume": "En 2022, le Collège Muriel Hurtis (Jas de Bouffan) à Aix‑en‑Provence a été identifié comme l’un des six établissements de la Défense répertoriés par le ministère des Armées. Il participe depuis 2018 au « plan lycées », visant à élargir l’offre de formation, rénover les infrastructures et renforcer l’excellence comportementale. Une réunion d’information a récemment été organisée pour la classe des cadets de la sécurité, témoignant d’une activité continue de sensibilisation et de recrutement."
  },
  "college-du-pays-de-sault-sault": {
-  "date": "07/12/2026",
-  "nb": 3,
+  "date": "24/12/2026",
+  "nb": 5,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/09/18/maud-a-invite-les-les-eleves-a-reflechir-sur-le-gaspillage-alimentaire-1789725802_384575de69aa64c4575de69aa10557v_.jpg",
    "source": "https://www.laprovence.com/article/region/3727600961750414/les-eleves-du-college-de-sault-ont-ete-sensibilises-au-gaspillage-alimentaire",
@@ -3842,9 +3842,10 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514",
    "https://www.laprovence.com/article/region/3727600961750414/les-eleves-du-college-de-sault-ont-ete-sensibilises-au-gaspillage-alimentaire",
+   "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
    "https://www.ledauphine.com/vaucluse/2015/02/17/exercice-d-evacuation-reussi-au-college"
   ],
-  "resume": "Le 9 septembre 2026, le Collège du Pays de Sault a présenté sa classe défense, initiant les élèves de 3e aux métiers de l’armée. La convention encadrant cette classe a été actualisée en novembre 2025. Un exercice d’évacuation réussi, mené le 17 février 2015, a également démontré la capacité du collège à gérer des situations d’urgence."
+  "resume": "Le 9 septembre 2026, le Collège du Pays de Sault a présenté sa classe défense, où les élèves de 3e ont été initiés aux métiers de l’armée. La convention de cette classe défense a été actualisée en novembre 2025. L’unité marraine de la classe est le 2e Régiment étranger de génie."
  },
  "college-lucie-aubrac-bollene": {
   "date": "08/12/2026",

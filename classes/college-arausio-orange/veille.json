@@ -81,6 +81,17 @@
    "trouve_le": "2026-11-18"
   },
   {
+   "type": "partenaire",
+   "date": "2024-10-10",
+   "titre": "Unité marraine du Collège Arausio",
+   "extrait": "Collège Arausio (Orange) : BA 115 + Gendarmerie",
+   "resume": "Le Collège Arausio d'Orange a pour unité marraine la BA 115 et la Gendarmerie d'Orange, selon le post LinkedIn du 10 octobre 2024.",
+   "source": "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
+   "page": "Zoom sur les 16 Classes défense du Vaucluse et leur unité marraine: | Julien Cuminetto",
+   "site": "fr.linkedin.com (extrait public)",
+   "trouve_le": "2026-12-24"
+  },
+  {
    "type": "article",
    "date": "2024-04-18",
    "titre": "Policiers, pompiers, gendarmes... les collégiens d’Arausio ont découvert les métiers de la sécurité",
@@ -183,6 +194,17 @@
    "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=16,trim.top=0,trim.height=981,trim.width=1750/media/hermes/20240530/20240530_1_1_4_1_0_obj29359689_1.jpg"
   },
   {
+   "type": "projet",
+   "date": "2014-05-12",
+   "titre": "Les lycéens et collégiens se souviennent de... 14-18",
+   "extrait": "Deux collégiens de 5e du collège Arausio, Dan et Alice, ont participé au spectacle.",
+   "resume": "En 2014, deux élèves de 5e du collège Arausio, Dan et Alice, ont pris part au spectacle sur la Première Guerre mondiale organisé par le lycée de l'Arc, dans le cadre du projet d’établissement initié par Mme Pépin.",
+   "source": "https://www.laprovence.com/article/edition-haut-vaucluse/2873655/les-lyceens-et-collegiens-se-souviennent-de-14-18.html",
+   "page": "Les lycéens et collégiens se souviennent de... 14-18",
+   "site": "laprovence.com",
+   "trouve_le": "2026-12-24"
+  },
+  {
    "type": "sortie",
    "date": "2011-10-14",
    "titre": "Visite de la basse aérienne 115",
@@ -258,18 +280,29 @@
    "date": "2026-12-06",
    "pages": 13,
    "nouveaux": 1
+  },
+  {
+   "date": "2026-12-24",
+   "pages": 14,
+   "nouveaux": 2
   }
  ],
  "exclus": [],
  "pages_lues": [
+  "http://www.defense.gouv.fr/air/actualites/ceremonie-macaronage-orange-70-ans-dinstruction-helicopteres",
   "http://www.defense.gouv.fr/air/actualites/rencontre-aviateurs-immersion-base-aerienne-dorange",
   "http://www.terre.defense.gouv.fr/centac/nos-activites-rayonnement/classes-defense",
   "https://college-lycee.com/college-arausio/Orange-0840764Z",
   "https://educanou.fr/annuaire/etablissement/0840764Z-college-arausio",
+  "https://fr.linkedin.com/posts/d%C3%A9partement-de-vaucluse_vaucluse-coll%C3%A8ges-presse-activity-7445772089145556992-MaqU",
+  "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
   "https://tavily.com/knowledge/company/3HtAweJebkFp",
   "https://unssvaucluse.org/wp-content/uploads/2024/02/classement-unss-colleges-2024.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/ministere-armees/17.04.2024%20Patricia%20Miralle%CC%80s%2C%20secre%CC%81taire%20d%E2%80%99E%CC%81tat%20aupre%CC%80s%20du%20ministre%20des%20Arme%CC%81es%2C%20charge%CC%81e%20des%20Anciens%20combattants%20et%20de%20la%20Me%CC%81moire%2C%20se%20rendra%20en%20Vaucluse%20le%20vendredi%2019%20avril..pdf",
   "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Note%20aux%20r%C3%A9dations_D%C3%A9placement%20de%20Madame%20Patricia%20Miralles%20dans%20le%20Vaucluse%20au%20coll%C3%A8ge%20Jean%20Giono%20%C3%A0%20la%20veille%20de%20la%20Journ%C3%A9e%20internationale%20des%20droits%20de%20femmes%20%C3%A0%20Orange%20le%20vendredi%207%20mars%202025.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
+  "https://www.echodumardi.com/actualite/vaucluse-quand-les-collegiens-deviennent-reporters-en-herbe/",
   "https://www.echodumardi.com/tag/college-arausio/?print=print-search",
   "https://www.education.gouv.fr/ivac/2023/0840764z/college-arausio",
   "https://www.facebook.com/MairieSerignan84/posts/flash-back-comm%C3%A9moration-du-11-novembrehier-matin-a-eu-lieu-la-c%C3%A9r%C3%A9monie-comm%C3%A9mo/1583534526910227",
@@ -287,6 +320,7 @@
   "https://www.laprovence.com/article/edition-haut-vaucluse/1673199/de-jeunes-artistes-decorent-un-mur-du-college-arausio.html",
   "https://www.laprovence.com/article/edition-haut-vaucluse/2008666/les-collegiens-darausio-aiment-leffort-sportif.html",
   "https://www.laprovence.com/article/edition-haut-vaucluse/2156977/prevention-routiere-pour-500-collegiens-darausio.html",
+  "https://www.laprovence.com/article/edition-haut-vaucluse/2873655/les-lyceens-et-collegiens-se-souviennent-de-14-18.html",
   "https://www.laprovence.com/article/edition-vaucluse/4269470/des-eleves-de-3e-darausio-creent-leur-journal-numerique.html",
   "https://www.laprovence.com/article/region/1456644008162115/lutte-contre-le-harcelement-scolaire-des-ecoles-colleges-et-lycees-recompenses-a-aix-pour-leur-engagement",
   "https://www.laprovence.com/article/region/52594413958248/a-orange-les-choristes-du-college-arausio-vont-monter-sur-la-scene-du-theatre-antique",
@@ -302,6 +336,7 @@
   "https://www.ledauphine.com/defense-guerre-conflit/2025/11/12/pres-de-150-personnes-pour-commemorer-l-armistice-de-1918",
   "https://www.ledauphine.com/defense-guerre-conflit/2026/11/13/arausio-la-classe-defense-cheffe-d-orchestre-du-souvenir",
   "https://www.ledauphine.com/edition-vaucluse/2019/12/14/echecs-un-tournoi-interne-au-college-arausio",
+  "https://www.ledauphine.com/edition-vaucluse/2020/05/05/journee-de-la-citoyennete-un-flash-mob-pour-sourire",
   "https://www.ledauphine.com/education/2021/06/25/18-collegiens-vauclusiens-recompenses-pour-leur-elocution",
   "https://www.ledauphine.com/education/2024/03/15/non-au-harcelement-les-eleves-d-arausio-laureats-du-concours-academique",
   "https://www.ledauphine.com/education/2024/09/06/sandrine-bellavista-une-nouvelle-principale-au-college-arausio",
@@ -329,12 +364,17 @@
   "https://www.site.ac-aix-marseille.fr/clg-arausio/",
   "https://www.site.ac-aix-marseille.fr/clg-arausio/spip",
   "https://www.tiktok.com/@mymy1402.06/photo/7574028713914928386",
+  "https://www.vaucluse.fr/information-transversale/actualites-109/colleges-les-reporters-en-herbe-recompenses-6768.html",
+  "https://www.vaucluse.gouv.fr/Actions-de-l-Etat/Education-et-formation",
+  "https://www.vaucluse.gouv.fr/Archives-internet-Prefecture/Education-et-culture",
+  "https://www.vaucluse.gouv.fr/Archives-internet-Prefecture/Education-et-culture/L-Inspection-Academique-de-Vaucluse",
   "https://www.vaucluse.gouv.fr/Demarches/Permis-de-conduire/Passer-le-permis-de-conduire/Permis-de-conduire-trouver-une-ecole-labellisee-pres-de-chez-vous",
+  "https://www.vaucluse.gouv.fr/contenu/telechargement/22765/168386/file/rapport_2023_rn7_orange.pdf",
   "https://www.vaucluse.gouv.fr/index.php/Actions-de-l-Etat/Education-et-formation/Education/Carte-scolaire-2025",
   "https://www.ville-orange.fr/IMG/pdf/magazine_municipal_-_arausio_no2-2.pdf",
   "https://www.ville-orange.fr/IMG/pdf/magazine_municipal_-_arausio_no2.pdf"
  ],
  "etablissement": "Collège Arausio (Orange)",
- "referents_cites": "Geoffrey",
- "unite_citee": "BA 115"
+ "referents_cites": "Mme Pépin",
+ "unite_citee": "BA 115 + Gendarmerie"
 }
