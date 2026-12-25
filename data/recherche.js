@@ -474,8 +474,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Les Gorguettes (Cassis) est toujours parrainée par le 1er Régiment étranger de cavalerie d’Aubagne, partenariat renouvelé le 28 avril 2025 avec des activités communes prévues entre élèves et légionnaires. Les professeurs référents de ce dispositif sont M. Berchadsky (histoire‑géographie) et M. Abel (lettres). La dernière activité signalée est la sortie d’intégration en accro‑branche au Cassis Forest, organisée le 29 mai 2023 avec le soutien de la mairie."
  },
  "lycee-frederic-mistral-avignon": {
-  "date": "20/12/2026",
-  "nb": 15,
+  "date": "25/12/2026",
+  "nb": 16,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-07/2015-07-17/20150717_1_2_7_1_1_obj9397229_1.jpg",
    "source": "https://www.laprovence.com/article/edition-arles/3498258/les-collegiens-laureats-du-concours-de-la-resistance.html",
@@ -488,6 +488,12 @@ window.CDSG_WEB = {
     "titre": "14e prix – rédaction d’un devoir individuel",
     "resume": "Anaëlle Mayet, élève du lycée Frédéric Mistral d'Avignon, a reçu le 14e prix du concours de rédaction d’un devoir individuel en classe, catégorie première, en 2026.",
     "source": "https://www.vaucluse.fr/fileadmin/02_Page_accueil-Images/Actualites_2026/Mai/Concours_r%C3%A9sistance/Palmar%C3%A8s_2026.pdf"
+   },
+   "sortie": {
+    "date": "2017-05-08",
+    "titre": "Première sortie du drapeau",
+    "resume": "Les élèves du lycée porteront le drapeau le 8 mai 2017 lors de la cérémonie du 8 mai.",
+    "source": "https://www.laprovence.com/article/edition-vaucluse/4433551/le-drapeau-rhin-et-danube-remis-par-le-souvenir-francais.html"
    },
    "ceremonie": {
     "date": "2015-07-17",
@@ -609,9 +615,10 @@ window.CDSG_WEB = {
    "https://fr.wikipedia.org/wiki/Cit%C3%A9_scolaire_Fr%C3%A9d%C3%A9ric-Mistral",
    "https://www.ledauphine.com/education/2025/11/30/les-eleves-du-college-mistral-recoivent-leur-brevet",
    "https://www.ledauphine.com/education/2026/10/11/le-lycee-mistral-aureole-pour-son-ouverture-a-l-europe",
+   "https://www.laprovence.com/article/edition-vaucluse/4433551/le-drapeau-rhin-et-danube-remis-par-le-souvenir-francais.html",
    "https://www.laprovence.com/article/edition-arles/3498258/les-collegiens-laureats-du-concours-de-la-resistance.html"
   ],
-  "resume": "La classe défense du lycée Frédéric‑Mistral"
+  "resume": "La classe défense du lycée Frédéric‑Mistral d’Avignon a obtenu en mai 2026 trois prix au concours de rédaction d’un devoir individuel en première catégorie (5�"
  },
  "mfr-de-lambesc-4e-lambesc": {
   "date": "19/12/2026",
@@ -1224,15 +1231,21 @@ window.CDSG_WEB = {
   ]
  },
  "college-jean-garcin-l-isle-sur-la-sorgue": {
-  "date": "07/12/2026",
-  "nb": 22,
+  "date": "25/12/2026",
+  "nb": 28,
   "photo": {
-   "url": "https://cdn-s-www.ledauphine.com/images/98755E81-C2E4-4D73-A62A-DAE4DEBE2BFB/FB1200/photo-1717267774.jpg",
-   "source": "https://www.ledauphine.com/education/2024/06/01/le-college-jean-garcin-a-celebre-le-80e-anniversaire-de-la-liberation-de-la-ville",
+   "url": "https://cdn-s-www.ledauphine.com/images/4742BBC0-A198-4DF8-97BE-3014FF1FDBE5/FB1200/photo-1715968812.jpg",
+   "source": "https://www.ledauphine.com/education/2024/05/17/le-college-jean-garcin-mobilise-aux-cotes-des-enfants-hospitalises",
    "manuel": false
   },
   "derniere_activite": "2026-11-11",
   "derniers": {
+   "distinction": {
+    "date": "2024-05-17",
+    "titre": "Remise de diplômes d’école solidaires",
+    "resume": "En mai 2024, la classe de 3e défense du collège Jean‑Garcin a reçu deux diplômes d’école solidaires, reconnaissance de son engagement citoyen.",
+    "source": "https://www.ledauphine.com/education/2024/05/17/le-college-jean-garcin-mobilise-aux-cotes-des-enfants-hospitalises"
+   },
    "sortie": {
     "date": "2025-03-13",
     "titre": "Rallye citoyen à la Base aérienne 115 d'Orange",
@@ -1246,10 +1259,10 @@ window.CDSG_WEB = {
     "source": "https://www.islesurlasorgue.fr/evenements/evenement/commemoration-de-larmistice-du-11-novembre-1918"
    },
    "convention": {
-    "date": null,
-    "titre": "Signature d’une convention de partenariat pour la mise en œuvre de la classe défense",
-    "resume": "Le 21 novembre (année non précisée) le collège Jean Garcin a signé une convention avec la délégation militaire départementale afin de mettre en place la classe défense.",
-    "source": "https://www.site.ac-aix-marseille.fr/clg-jean-garcin/spip/Classe-3e-Defense-au-college-Jean-Garcin-des-eleves-engages-au-service-des.html"
+    "date": "2024-10-10",
+    "titre": "Unité marraine de la classe défense",
+    "resume": "Le Collège Jean Garcin à L'Isle‑sur‑la‑Sorgue est rattaché à l'unité marraine DMD 84, selon le post LinkedIn du 10 octobre 2024.",
+    "source": "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW"
    },
    "article": {
     "date": "2026-01-12",
@@ -1264,16 +1277,27 @@ window.CDSG_WEB = {
     "source": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/17.04.2024%20Patricia%20Miralle%CC%80s%2C%20secre%CC%81taire%20d%E2%80%99E%CC%81tat%20aupre%CC%80s%20du%20ministre%20des%20Arme%CC%81es%2C%20charge%CC%81e%20des%20Anciens%20combattants%20et%20de%20la%20Me%CC%81moire%2C%20se%20rendra%20en%20Vaucluse%20le%20vendredi%2019%20avril..pdf"
    }
   },
-  "distinctions": [],
+  "distinctions": [
+   {
+    "date": "2024-05-17",
+    "titre": "Remise de diplômes d’école solidaires",
+    "resume": "En mai 2024, la classe de 3e défense du collège Jean‑Garcin a reçu deux diplômes d’école solidaires, reconnaissance de son engagement citoyen.",
+    "source": "https://www.ledauphine.com/education/2024/05/17/le-college-jean-garcin-mobilise-aux-cotes-des-enfants-hospitalises",
+    "verifie": "presse",
+    "sources": [
+     "https://www.ledauphine.com/education/2024/05/17/le-college-jean-garcin-mobilise-aux-cotes-des-enfants-hospitalises"
+    ]
+   }
+  ],
   "sources": [
    "https://www.islesurlasorgue.fr/evenements/evenement/commemoration-de-larmistice-du-11-novembre-1918",
+   "https://www.ledauphine.com/defense-guerre-conflit/2026/06/19/forte-participation-de-la-jeunesse-l-isloise-a-la-commemoration-de-l-appel-du-18-juin-40",
    "https://www.site.ac-aix-marseille.fr/clg-jean-garcin/spip/-La-classe-defense-du-college-Jean-Garcin-.html",
    "https://www.site.ac-aix-marseille.fr/clg-jean-garcin/spip/3e-Defense-et-Citoyennete-rentree-2025.html",
+   "https://www.ledauphine.com/defense-guerre-conflit/2024/11/12/la-ville-a-honore-la-memoire-des-combattants-de-1914-1918",
+   "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
    "https://www.ledauphine.com/education/2024/06/01/le-college-jean-garcin-a-celebre-le-80e-anniversaire-de-la-liberation-de-la-ville",
-   "https://www.defense.gouv.fr/sites/default/files/ministere-armees/17.04.2024%20Patricia%20Miralle%CC%80s%2C%20secre%CC%81taire%20d%E2%80%99E%CC%81tat%20aupre%CC%80s%20du%20ministre%20des%20Arme%CC%81es%2C%20charge%CC%81e%20des%20Anciens%20combattants%20et%20de%20la%20Me%CC%81moire%2C%20se%20rendra%20en%20Vaucluse%20le%20vendredi%2019%20avril..pdf",
-   "https://www.facebook.com/OnacvgPACA/posts/journ%C3%A9e-m%C3%A9morielle-en-vaucluseen-cette-ann%C3%A9e-2024-lactivit%C3%A9-m%C3%A9morielle-est-foiso/443366391388447",
-   "https://www.ledauphine.com/societe/2023/04/16/le-college-jean-garcin-devient-le-gardien-du-drapeau-des-aieux",
-   "https://www.site.ac-aix-marseille.fr/clg-jean-garcin/spip/Classe-3e-Defense-au-college-Jean-Garcin-des-eleves-engages-au-service-des.html"
+   "https://www.ledauphine.com/education/2024/05/17/le-college-jean-garcin-mobilise-aux-cotes-des-enfants-hospitalises"
   ],
   "resume": "La classe Défense du collège Jean‑Garcin a participé le 11 novembre 2026"
  },
@@ -2020,8 +2044,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du"
  },
  "college-marcel-pagnol-pertuis": {
-  "date": "07/12/2026",
-  "nb": 13,
+  "date": "25/12/2026",
+  "nb": 15,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2016-06/2016-06-02/20160602_1_1_4_1_0_obj11908111_1.jpg",
    "source": "https://www.laprovence.com/article/edition-vaucluse/3966987/la-resistance-passe-par-les-arts-et-la-litterature.html",
@@ -2052,6 +2076,12 @@ window.CDSG_WEB = {
     "titre": "Convention avec la Base navale de Toulon (compagnie de marins‑pompiers)",
     "resume": "Le collège Marcel Pagnol a signé une convention avec la Base navale de Toulon, compagnie de marins‑pompiers, du 1 décembre 2023 jusqu’en septembre 2024.",
     "source": "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-marcel-pagnol-84.html"
+   },
+   "article": {
+    "date": "2015-03-25",
+    "titre": "2 000 euros pour les collégiens de Marcel‑Pagnol",
+    "resume": "Article de La Provence du 25 mars 2015 relatant le financement et le déplacement de mémoire des élèves du collège Marcel‑Pagnol.",
+    "source": "https://www.laprovence.com/article/edition-sud-vaucluse/3328284/2-000-euros-pour-les-collegiens-de-marcel-pagnol.html"
    },
    "projet": {
     "date": "2025-06-02",
@@ -2107,6 +2137,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/societe/65901574538986/au-college-marcel-pagnol-de-pertuis-une-jeunesse-engagee-pour-ne-jamais-oublier",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-marcel-pagnol-84.html",
    "https://www.laprovence.com/article/edition-vaucluse/3966987/la-resistance-passe-par-les-arts-et-la-litterature.html",
+   "https://www.laprovence.com/article/edition-sud-vaucluse/3328284/2-000-euros-pour-les-collegiens-de-marcel-pagnol.html",
    "https://www.laprovence.com/article/edition-sud-vaucluse/2881315/le-college-pagnol-distingue-au-concours-de-la-resistance.html",
    "https://www.laprovence.com/article/edition-sud-vaucluse/2872223/le-souvenir-francais-remet-1-000-euros-au-college-pagnol.html",
    "https://www.facebook.com/Ville.de.Pertuis/posts/-pertuis-ville-solidairece-matin-le-maire-de-pertuis-%C3%A9tait-pr%C3%A9sent-pour-la-remis/1499783199027569"
@@ -2481,7 +2512,7 @@ window.CDSG_WEB = {
   "resume": "En juin 2026, la classe défense du lycée professionnel Martin‑Bret de Manosque a été désignée la"
  },
  "lycee-philippe-de-girard-avignon": {
-  "date": "07/12/2026",
+  "date": "25/12/2026",
   "nb": 4,
   "photo": {
    "url": "https://www.campus-avignon.fr/wp-content/uploads/2024/12/campus-actu-BA115.jpg",
@@ -2537,7 +2568,7 @@ window.CDSG_WEB = {
    "https://www.campus-avignon.fr/les-eleves-du-lycee-philippe-de-girard-feront-leur-classe-avec-la-ba115",
    "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514"
   ],
-  "resume": "La classe défense du lycée Philippe de Girard forme des élèves de 3e aux métiers de l’armée, comme le montre la vidéo diffusée par Réunion la 1ère. En mars 2026, l’équipe « Girard » a remporté la première place du challenge « Passe Ton Hack d’Abord 2026 » dans la catégorie bac professionnel, recevant le prix lors d’une cérémonie au campus cyber de La Défense. Depuis le"
+  "resume": "Le lycée Philippe de Girard d’Avignon a récemment présenté, via une vidéo de Réunion la 1ère, ses élèves de 3e formés aux métiers de l’armée dans le cadre de la classe défense. En mars 2026, l’équipe « Girard » a remporté la première place et le prix de la 4ᵉ édition du challenge « Passe Ton Hack d’Abord » dans la catégorie bac professionnel, décerné par le Commandement de la cyberdéfense. Le 25 novembre 2024, la"
  },
  "lycee-saint-exupery-marseille-15e": {
   "date": "21/12/2026",
@@ -2638,14 +2669,14 @@ window.CDSG_WEB = {
   "resume": "En 2018, les élèves de la classe défense du collège Jean‑Claude Izzo ont réalisé le projet « Mémoire des soldats de Mazargues », présentant la vie des soldats morts pendant la Première Guerre mondiale. Chaque 11 novembre, la classe participe à la cérémonie organisée par le collège en hommage aux morts pour la France, mobilisant l’ensemble de la communauté scolaire. Une publication Instagram du collège rappelle cette cérémonie et le travail de la classe défense sur la mémoire des soldats."
  },
  "college-andre-malraux-mazan": {
-  "date": "08/12/2026",
-  "nb": 17,
+  "date": "25/12/2026",
+  "nb": 21,
   "photo": {
-   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/03/13/la-classe-securite-defense-du-college-andre-malraux-mazan-1741851002_06a88cd681d761aa88cd681d7fda88v_.jpg",
-   "source": "https://www.laprovence.com/article/societe/55806051107439/au-college-andre-malraux-de-mzan-la-classe-securite-defense-recoit-le-psig",
+   "url": "https://cdn-s-www.ledauphine.com/images/9AA9822D-D1ED-4763-AF00-FCF0C6F24DAB/FB1200/photo-1710870157.jpg",
+   "source": "https://www.ledauphine.com/education/2024/03/19/1-500-pour-financer-un-voyage-a-paris-pour-le-devoir-de-memoire",
    "manuel": false
   },
-  "derniere_activite": "2025-10-16",
+  "derniere_activite": "2025-11-04",
   "derniers": {
    "distinction": {
     "date": "2025-06-02",
@@ -2654,10 +2685,10 @@ window.CDSG_WEB = {
     "source": "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11273574/es/palmares-academique-du-concours-clemenceau-2025"
    },
    "sortie": {
-    "date": "2025-10-16",
-    "titre": "Première intervention de la gendarmerie de Mormoiron en classe Défense",
-    "resume": "Le 16 octobre 2025, la gendarmerie de Mormoiron est intervenue dans la classe Défense du collège André Malraux à Mazan.",
-    "source": "https://www.site.ac-aix-marseille.fr/clg-mazan/spip/-Nos-informations-.html"
+    "date": "2025-11-03",
+    "titre": "Visite de la brigade de gendarmerie de Mormoiron",
+    "resume": "Le lundi 3 novembre 2025, la brigade de gendarmerie de Mormoiron a effectué une visite pédagogique auprès de la classe Défense et Sécurité du collège André Malraux (Mazan), pour la seconde année consécutive.",
+    "source": "https://www.ledauphine.com/education/2025/11/04/les-gendarmes-en-visite-dans-la-classe-defense-et-securite-du-college"
    },
    "ceremonie": {
     "date": "2024-07-05",
@@ -2666,16 +2697,16 @@ window.CDSG_WEB = {
     "source": "https://www.ledauphine.com/education/2024/07/05/ouverture-d-une-classe-defense-et-securite-globale-a-la-rentree"
    },
    "convention": {
-    "date": "2024-09-02",
-    "titre": "Signature de la convention de partenariat",
-    "resume": "Le principal Thierry Poulain et le colonel Cédric Garence ont signé la convention de partenariat avec la gendarmerie, en présence de plusieurs responsables.",
-    "source": "https://www.laprovence.com/article/region/1106720134372715/une-classe-securite-defense-au-college-andre-malraux-de-mazan"
+    "date": "2024-10-10",
+    "titre": "Unité marraine du Collège André Malraux",
+    "resume": "La classe défense du Collège André Malraux à Mazan est rattachée au Groupement Gendarmerie de Carpentras comme unité marraine.",
+    "source": "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW"
    },
    "article": {
-    "date": "2025-06-02",
-    "titre": "Palmarès académique du concours Clemenceau 2025",
-    "resume": "L’article publié le 2 juin 2025 présente le palmarès du concours Clemenceau et rappelle le rôle des classes de défense et de sécurité globale dans l’éducation citoyenne.",
-    "source": "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11273574/es/palmares-academique-du-concours-clemenceau-2025"
+    "date": "2025-11-04",
+    "titre": "Les gendarmes en visite dans la classe défense et sécurité du collège",
+    "resume": "Le 4 novembre 2025, Le Dauphiné Libéré publie un article relatant la visite des gendarmes de la brigade de Mormoiron auprès des élèves de la classe Défense et Sécurité du collège André Malraux à Mazan.",
+    "source": "https://www.ledauphine.com/education/2025/11/04/les-gendarmes-en-visite-dans-la-classe-defense-et-securite-du-college"
    },
    "projet": {
     "date": "2024-09-02",
@@ -2696,6 +2727,16 @@ window.CDSG_WEB = {
     ]
    },
    {
+    "date": "2024-03-19",
+    "titre": "1 500 € pour financer un voyage à Paris pour le devoir de mémoire",
+    "resume": "Le collège André‑Malraux de Mazan a obtenu une subvention de la Fédération nationale André‑Maginot (section 145 de Caumont) afin de financer un déplacement à Paris dans le cadre du devoir de mémoire de la classe de 3e.",
+    "source": "https://www.ledauphine.com/education/2024/03/19/1-500-pour-financer-un-voyage-a-paris-pour-le-devoir-de-memoire",
+    "verifie": "presse",
+    "sources": [
+     "https://www.ledauphine.com/education/2024/03/19/1-500-pour-financer-un-voyage-a-paris-pour-le-devoir-de-memoire"
+    ]
+   },
+   {
     "date": "2016-11-18",
     "titre": "Remise de diplômes de secouriste aux 4e",
     "resume": "Le 18 novembre 2016, les élèves de quatrième du collège André Malraux ont reçu leurs diplômes de secouriste après la formation suivie l'année précédente.",
@@ -2707,14 +2748,14 @@ window.CDSG_WEB = {
    }
   ],
   "sources": [
+   "https://www.ledauphine.com/education/2025/11/04/les-gendarmes-en-visite-dans-la-classe-defense-et-securite-du-college",
    "https://www.site.ac-aix-marseille.fr/clg-mazan/spip/-Nos-informations-.html",
    "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11273574/es/palmares-academique-du-concours-clemenceau-2025",
    "https://www.laprovence.com/article/societe/55806051107439/au-college-andre-malraux-de-mzan-la-classe-securite-defense-recoit-le-psig",
+   "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
    "https://www.laprovence.com/article/region/1106720134372715/une-classe-securite-defense-au-college-andre-malraux-de-mazan",
    "https://www.ledauphine.com/education/2024/07/05/ouverture-d-une-classe-defense-et-securite-globale-a-la-rentree",
-   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-andre-malraux-84.html",
-   "https://www.facebook.com/departementdevaucluse/posts/les-coll%C3%A9giens-reporters-en-herbe-r%C3%A9compens%C3%A9sorganis%C3%A9-par-le-club-de-la-presse-d/1425203299652111",
-   "https://www.laprovence.com/article/edition-vaucluse/4204942/mazan-formation-de-secourisme-lexemple-du-college-malraux.html"
+   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-andre-malraux-84.html"
   ],
   "resume": "Le 16 octobre 2025, la gendarmerie de Mormoiron est intervenue dans la classe Défense du collège André‑Malraux à Mazan. Le collège a remporté le premier prix du concours Clemenceau 2025, consacré à l’action des policiers et gendarmes auprès de la jeunesse. Il bénéficie d’un partenariat avec le groupement de gendarmerie du Vaucluse (compagnie de Carpentras), la Mission locale et le Psig, qui assurent visites, démonstrations et stages pour les élèves."
  },

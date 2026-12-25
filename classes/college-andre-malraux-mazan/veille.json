@@ -2,6 +2,30 @@
  "fiche": "college-andre-malraux-mazan",
  "elements": [
   {
+   "type": "article",
+   "date": "2025-11-04",
+   "titre": "Les gendarmes en visite dans la classe défense et sécurité du collège",
+   "extrait": "Les gendarmes de la brigade de Mormoiron ont pu montrer concrètement les différentes facettes de leur métier aux collégiens.",
+   "resume": "Le 4 novembre 2025, Le Dauphiné Libéré publie un article relatant la visite des gendarmes de la brigade de Mormoiron auprès des élèves de la classe Défense et Sécurité du collège André Malraux à Mazan.",
+   "source": "https://www.ledauphine.com/education/2025/11/04/les-gendarmes-en-visite-dans-la-classe-defense-et-securite-du-college",
+   "page": "Mazan. Les gendarmes en visite dans la classe défense et sécurité du collège",
+   "site": "ledauphine.com",
+   "image": "https://cdn-s-www.ledauphine.com/images/DCB29C8C-A453-4F83-8462-4B8CC80E4047/FB1200/photo-1762278542.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-25"
+  },
+  {
+   "type": "sortie",
+   "date": "2025-11-03",
+   "titre": "Visite de la brigade de gendarmerie de Mormoiron",
+   "extrait": "la visite de la brigade de gendarmerie de Mormoiron de la classe Défense et sécurité du collège de Mazan",
+   "resume": "Le lundi 3 novembre 2025, la brigade de gendarmerie de Mormoiron a effectué une visite pédagogique auprès de la classe Défense et Sécurité du collège André Malraux (Mazan), pour la seconde année consécutive.",
+   "source": "https://www.ledauphine.com/education/2025/11/04/les-gendarmes-en-visite-dans-la-classe-defense-et-securite-du-college",
+   "page": "Mazan. Les gendarmes en visite dans la classe défense et sécurité du collège",
+   "site": "ledauphine.com",
+   "trouve_le": "2026-12-25"
+  },
+  {
    "type": "sortie",
    "date": "2025-10-16",
    "titre": "Première intervention de la gendarmerie de Mormoiron en classe Défense",
@@ -59,6 +83,17 @@
    "page": "Au collège André-Malraux de Mazan, la classe Sécurité défense reçoit le Psig",
    "site": "laprovence.com",
    "trouve_le": "2026-11-19"
+  },
+  {
+   "type": "convention",
+   "date": "2024-10-10",
+   "titre": "Unité marraine du Collège André Malraux",
+   "extrait": "Collège André Malraux (Mazan) : Groupement Gendarmerie Carpentras",
+   "resume": "La classe défense du Collège André Malraux à Mazan est rattachée au Groupement Gendarmerie de Carpentras comme unité marraine.",
+   "source": "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
+   "page": "Zoom sur les 16 Classes défense du Vaucluse et leur unité marraine: | Julien Cuminetto",
+   "site": "fr.linkedin.com (extrait public)",
+   "trouve_le": "2026-12-25"
   },
   {
    "type": "article",
@@ -195,6 +230,19 @@
   },
   {
    "type": "distinction",
+   "date": "2024-03-19",
+   "titre": "1 500 € pour financer un voyage à Paris pour le devoir de mémoire",
+   "extrait": "Cette année encore, le collège André-Malraux de Mazan a reçu une subvention de la Fédération nationale André-Maginot section 145 de Caumont.",
+   "resume": "Le collège André‑Malraux de Mazan a obtenu une subvention de la Fédération nationale André‑Maginot (section 145 de Caumont) afin de financer un déplacement à Paris dans le cadre du devoir de mémoire de la classe de 3e.",
+   "source": "https://www.ledauphine.com/education/2024/03/19/1-500-pour-financer-un-voyage-a-paris-pour-le-devoir-de-memoire",
+   "page": "Mazan. 1 500 € pour financer un voyage à Paris pour le devoir de mémoire",
+   "site": "ledauphine.com",
+   "image": "https://cdn-s-www.ledauphine.com/images/9AA9822D-D1ED-4763-AF00-FCF0C6F24DAB/FB1200/photo-1710870157.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-25"
+  },
+  {
+   "type": "distinction",
    "date": "2016-11-18",
    "titre": "Remise de diplômes de secouriste aux 4e",
    "extrait": "les élèves de quatrième du collège André Malraux de Mazan ont reçu leurs diplômes de secouriste",
@@ -225,17 +273,28 @@
    "date": "2026-12-08",
    "pages": 12,
    "nouveaux": 0
+  },
+  {
+   "date": "2026-12-25",
+   "pages": 17,
+   "nouveaux": 4
   }
  ],
  "exclus": [],
  "pages_lues": [
   "https://0451241e.index-education.net/pronote/pageetablissement.html",
   "https://annuaire-education.fr/etablissement/mazan/college-andre-malraux/0841043C.html",
+  "https://archives.defense.gouv.fr/jeunesse/eveiller-a-l-esprit-de-defense/stages-3e/stages-de-3e.html",
   "https://clg-malraux-asnieres.ac-versailles.fr/spip.php?rubrique234=",
   "https://cvrduvaucluse.canalblog.com/2024/06/mercredi-12-juin-2024-au-thor-remise-des-prix-aux-laureats-vauclusiens-du-concours-national-de-la-resistance-et-de-la-deportation.html",
   "https://fossafm.com/au-college-andre-malraux-les-eleves-font-vivre-le-devoir-de-memoire",
+  "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_zoom-sur-les-16-classes-d%C3%A9fense-du-vaucluse-activity-7250101171988656128-gpHW",
   "https://tavily.com/knowledge/company/8dVVpqa4qz1X",
   "https://tavily.com/knowledge/company/x8dlpj3staTq",
+  "https://www.bienpublic.com/actualite/2015/11/11/morts-pour-la-france",
+  "https://www.defense.gouv.fr/sites/default/files/mission-liberation/Livret%20du%208%20mai.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/sga/SGA-DRHMD_INSCRIPTIONS%20SCOLAIRES-CONTACTS-UTILES.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/SGA-DRHMD_INSCRIPTIONS%20SCOLAIRES-LETTRES-TYPES.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
   "https://www.facebook.com/LaProvenceVaucluse/posts/35-%C3%A9l%C3%A8ves-du-coll%C3%A8ge-andr%C3%A9-malraux-de-mazan-ont-particip%C3%A9-et-remport%C3%A9-le-premier/1586730036789969",
@@ -256,23 +315,31 @@
   "https://www.laprovence.com/article/societe/16611264486611/erasmus-le-college-andre-malraux-de-mazan-accueille-28-jeunes-italiens-en-immersion",
   "https://www.laprovence.com/article/societe/18438305424767/vingt-eleves-du-college-andre-malraux-de-mazan-ont-rendu-visite-a-leurs-correspondants-irlandais",
   "https://www.laprovence.com/article/societe/30961115420864/de-mazan-a-la-pologne-les-eleves-du-college-andre-malraux-sur-les-traces-de-la-shoah",
+  "https://www.laprovence.com/article/societe/54180441879548/mazan-les-collegiens-participent-a-des-collectes-solidaires-dans-leur-etablissement",
   "https://www.laprovence.com/article/societe/55806051107439/au-college-andre-malraux-de-mzan-la-classe-securite-defense-recoit-le-psig",
   "https://www.laprovence.com/article/societe/9478835911991314/reporters-en-herbe-les-apprentis-journalistes-de-mazan-recoivent-le-premier-prix",
   "https://www.laprovence.com/article/sports/1158507103778514/handball-les-u15-du-college-malraux-de-mazan-en-finale-du-championnat-de-france",
+  "https://www.ledauphine.com/culture-loisirs/2022/11/12/la-jeunesse-tres-presente-a-la-ceremonie-du-11-novembre",
+  "https://www.ledauphine.com/defense-guerre-conflit/2025/11/09/un-hommage-intergenerationnel-pour-le-11-novembre",
   "https://www.ledauphine.com/education/2021/11/17/le-college-malraux-recompense-au-festival-de-provencal-de-fuveau",
   "https://www.ledauphine.com/education/2022/10/19/les-eleves-du-college-malraux-decouvrent-les-vendanges",
+  "https://www.ledauphine.com/education/2023/04/04/quand-des-collegiens-vauclusiens-rencontrent-une-rescapee-de-la-shoah",
   "https://www.ledauphine.com/education/2023/04/07/des-anciens-combattants-viennent-en-soutien-aux-collegiens",
   "https://www.ledauphine.com/education/2023/05/20/150-eleves-du-college-malraux-ont-couru-pour-la-bonne-cause",
+  "https://www.ledauphine.com/education/2024/03/19/1-500-pour-financer-un-voyage-a-paris-pour-le-devoir-de-memoire",
   "https://www.ledauphine.com/education/2024/05/11/les-5e-du-college-andre-malraux-ont-visite-rome",
   "https://www.ledauphine.com/education/2024/06/25/le-college-andre-malraux-confirme-son-engagement-d-ouverture-a-l-international",
   "https://www.ledauphine.com/education/2024/07/05/ouverture-d-une-classe-defense-et-securite-globale-a-la-rentree",
   "https://www.ledauphine.com/education/2025/10/08/le-college-andre-malraux-a-l-heure-italienne",
+  "https://www.ledauphine.com/education/2025/11/04/les-gendarmes-en-visite-dans-la-classe-defense-et-securite-du-college",
   "https://www.ledauphine.com/education/2026/03/05/le-college-andre-malraux-a-l-heure-roumaine",
+  "https://www.ledauphine.com/education/2026/04/05/des-collegiens-de-mazan-remportent-le-concours-reporter-en-herbe",
   "https://www.ledauphine.com/education/2026/11/13/bel-accueil-pour-les-eleves-italiens",
   "https://www.ledauphine.com/sport/2026/04/03/handball-l-equipe-feminine-du-college-malraux-qualifiee-pour-le-championnat-de-france",
   "https://www.ledauphine.com/vaucluse/2019/05/21/le-college-malraux-en-bleu-pour-soutenir-ses-handballeuses",
   "https://www.ledauphine.com/vaucluse/2019/06/01/le-college-malraux-court-et-lutte-contre-la-faim-dans-le-monde",
   "https://www.ledauphine.com/vaucluse/2019/06/20/lecture-danse-et-chant-au-menu-du-gala-du-college-malraux",
+  "https://www.ledauphine.com/vaucluse/2019/06/25/ecologie-voyages-le-college-malraux-a-le-vent-en-poupe",
   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-andre-malraux-84.html",
   "https://www.mazan.fr/agenda/ceremonie-republicaine-de-remise-des-diplomes.html",
   "https://www.mazan.fr/decouvrir-mazan/pratique/mes-enfants/au-college.html",
@@ -296,11 +363,17 @@
   "https://www.site.ac-aix-marseille.fr/clg-mazan/spip/",
   "https://www.site.ac-aix-marseille.fr/clg-mazan/spip/-Nos-informations-.html",
   "https://www.site.ac-aix-marseille.fr/clg-mazan/spip/Comme-chaque-annee-les-eleves-de-3eme3-option.html",
+  "https://www.vaucluse.gouv.fr/Actions-de-l-Etat/Collectivites-territoriales/Service-des-relations-avec-les-collectivites-territoriales/Vie-des-collectivites-territoriales/Affaires-scolaires",
   "https://www.vaucluse.gouv.fr/Actions-de-l-Etat/Education-et-formation",
   "https://www.vaucluse.gouv.fr/Actions-de-l-Etat/Jeunesse.-sports-et-vie-associative/Actions-en-direction-de-la-jeunesse-et-de-l-education-populaire/Politiques-Educatives-Territoriales/Plan-Mercredi",
+  "https://www.vaucluse.gouv.fr/Archives-internet-Prefecture/Cohesion-sociale/Developpement-territorial.-educatif-et-sportif/Developpement-territorial.-educatif-et-sportif-contacts",
+  "https://www.vaucluse.gouv.fr/Archives-internet-Prefecture/Education-et-culture",
   "https://www.vaucluse.gouv.fr/index.php/Actions-de-l-Etat/Education-et-formation/Education/Carte-scolaire-2025"
  ],
  "etablissement": "Collège André Malraux (Mazan)",
- "referents_cites": "Bonnet, Bourgues",
- "unite_citee": "groupement de gendarmerie départementale du Vaucluse"
+ "referents_cites": [
+  "Léa Bourgues",
+  "Cécile Bonnet"
+ ],
+ "unite_citee": "Brigade de gendarmerie de Mormoiron"
 }
