@@ -226,6 +226,19 @@
    "trouve_le": "2026-11-11"
   },
   {
+   "type": "sortie",
+   "date": "2022-08-28",
+   "titre": "Visite de la Légion étrangère",
+   "extrait": "Les collégiens et leurs enseignants seront également invités à découvrir la Légion étrangère de l’intérieur.",
+   "resume": "Les élèves et leurs professeurs seront conviés à une visite guidée de la Légion étrangère pour observer son fonctionnement et son savoir‑faire.",
+   "source": "https://www.solidarite-legion-etrangere.fr/actualites/transmettre-un-heritage",
+   "page": "Transmettre un héritage",
+   "site": "solidarite-legion-etrangere.fr",
+   "image": "https://www.solidarite-legion-etrangere.fr/uploads/images/article/capture-d-ecran-2022-08-23-103156-630490fb0a691950724008.png",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-26"
+  },
+  {
    "type": "convention",
    "date": "2022-06",
    "titre": "Signature de convention de partenariat",
@@ -282,6 +295,30 @@
    "page": "Des prix pour ne jamais oublier la résistance et la déportation",
    "site": "Fréquence Mistral",
    "trouve_le": "2026-11-20"
+  },
+  {
+   "type": "ceremonie",
+   "date": "2018-06-06",
+   "titre": "Remise des prix du CNRD 2018",
+   "extrait": "La cérémonie de remise des prix du Concours national de la Résistance et de la Déportation s'est déroulée mercredi matin à Digne-les-Bains.",
+   "resume": "Le 6 juin 2018, la cérémonie de remise des prix du Concours national de la Résistance et de la Déportation a eu lieu à la préfecture de Digne-les-Bains, en présence d’élus et d’élèves participants.",
+   "source": "https://www.hauteprovenceinfo.com/actualite-20505-alpes-de-haute-provence-collegiens-et-lyceens-perpetuent-la-memoire-de-la-resistance",
+   "page": "Alpes-de-Haute-Provence : Collégiens et lycéens perpétuent la mémoire de la Résistance",
+   "site": "hauteprovenceinfo.com",
+   "image": "https://medias.hauteprovenceinfo.com/photos/1200/20505/",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-26"
+  },
+  {
+   "type": "distinction",
+   "date": "2018-06-06",
+   "titre": "1er prix travaux collectifs – Collège du Pays de Banon",
+   "extrait": "Travaux collectifs Collège : 1er prix Laura CANDAELE, Romain DARDANELLI, Mikaël RANQUE, Elise SENES (Collège du Pays de Banon)",
+   "resume": "Le Collège du Pays de Banon a remporté le premier prix des travaux collectifs du CNRD 2018 avec l’équipe Laura Candaele, Romain Dardaneli, Mikaël Ranque et Elise Senes.",
+   "source": "https://www.hauteprovenceinfo.com/actualite-20505-alpes-de-haute-provence-collegiens-et-lyceens-perpetuent-la-memoire-de-la-resistance",
+   "page": "Alpes-de-Haute-Provence : Collégiens et lycéens perpétuent la mémoire de la Résistance",
+   "site": "hauteprovenceinfo.com",
+   "trouve_le": "2026-12-26"
   },
   {
    "type": "distinction",
@@ -534,6 +571,17 @@
    "page": "\"Une journée très sportive pour les élèves de la classe Défense ! Une expérience immersive ...",
    "site": "instagram.com (extrait public)",
    "trouve_le": "2026-12-08"
+  },
+  {
+   "type": "ceremonie",
+   "date": null,
+   "titre": "Accompagnement aux grands rassemblements nationaux",
+   "extrait": "Le 2ème REG va accompagner les élèves lors des cérémonies des grands rassemblements nationaux.",
+   "resume": "Le régiment accompagnera les collégiens lors des commémorations nationales (ex. 11 novembre, 8 mai) pour expliquer la symbolique et l’histoire.",
+   "source": "https://www.solidarite-legion-etrangere.fr/actualites/transmettre-un-heritage",
+   "page": "Transmettre un héritage",
+   "site": "solidarite-legion-etrangere.fr",
+   "trouve_le": "2026-12-26"
   }
  ],
  "recherches": [
@@ -556,10 +604,16 @@
    "date": "2026-12-08",
    "pages": 15,
    "nouveaux": 4
+  },
+  {
+   "date": "2026-12-26",
+   "pages": 18,
+   "nouveaux": 4
   }
  ],
  "exclus": [],
  "pages_lues": [
+  "https://alpesdusud.alpes1.com/news/locales/18371/les-prix-du-concours-national-de-la-resistance-remis-aux-laureats",
   "https://annuaire-education.fr/bassin/pays-de-banon-du/004002.html",
   "https://annuaire-education.fr/etablissement/banon/college-du-pays-de-banon/0040002F.html",
   "https://banon.fr/wp-content/uploads/2024/01/05.-BanonActus_decembre_2023.pdf",
@@ -567,7 +621,12 @@
   "https://copainsdavant.linternaute.com/photo/4-a-college-910621",
   "https://theatre-mandin.fr/mardi-10-et-jeudi-12-novembre/",
   "https://weekly.fr/article/des-distributeurs-de-lecture-une-piscine-a-balles-geante-et-un-college-exemplaire_3860.html",
+  "https://www.alpes-de-haute-provence.gouv.fr/Services-de-l-Etat/Direction-des-services-departementaux-de-l-education-nationale",
   "https://www.alpes-de-haute-provence.gouv.fr/content/download/10147/57298/file/Palmar",
+  "https://www.alpes-de-haute-provence.gouv.fr/contenu/telechargement/25969/147890/file/raa%2068%20partie%201.pdf",
+  "https://www.alpes-de-haute-provence.gouv.fr/contenu/telechargement/32407/181536/file/coordonn%C3%A9es%20des%20pr%C3%A9sidents%20des%20EPCI.pdf",
+  "https://www.alpes-de-haute-provence.gouv.fr/contenu/telechargement/33395/199876/file/recueil-04-2023-034-recueil-des-actes-administratifs.pdf",
+  "https://www.alpes-de-haute-provence.gouv.fr/contenu/telechargement/42565/254089/file/Banon.pdf",
   "https://www.alpes-de-haute-provence.gouv.fr/euismod-ex-ideo-illum-jugis-nisl-plaga-suscipit-ymo/recueil-des-actes-administratifs/2017-de-juillet-octobre",
   "https://www.alpes-de-haute-provence.gouv.fr/euismod-ex-ideo-illum-jugis-nisl-plaga-suscipit-ymo/recueil-des-actes-administratifs/2018-de-juillet-octobre",
   "https://www.alpes-de-haute-provence.gouv.fr/euismod-ex-ideo-illum-jugis-nisl-plaga-suscipit-ymo/recueil-des-actes-administratifs/2020-de-juillet-decembre",
@@ -575,6 +634,8 @@
   "https://www.clg-banon.ac-aix-marseille.fr/spip",
   "https://www.defense.gouv.fr/chemins-memoire/actions-pedagogiques-enseignement-defense/soutenir-projet-pedagogique/appel-projets-pedagogiques",
   "https://www.defense.gouv.fr/lycees-defense-0",
+  "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/sga/SGA-DRHMD_INSCRIPTIONS%20SCOLAIRES-CONTACTS-UTILES.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
   "https://www.education.gouv.fr/ivac/2022/0040002f/college-pays-de-banon-du",
   "https://www.facebook.com/GendarmerieAlpesDeHauteProvence/posts/visite-de-la-classe-de-seconde-option-defensece-19-mai-la-classe-de-2nde-option-/1309086378076281",
@@ -585,6 +646,7 @@
   "https://www.facebook.com/lexpress.mu/posts/zubeida-hafsah-banon-dahoo-centre-laur%C3%A9ate-du-coll%C3%A8ge-droopnath-ramphul-science-/10156165129879540",
   "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514",
   "https://www.frequencemistral.com/Des-prix-pour-ne-jamais-oublier-la-resistance-et-la-deportation_a6285.html",
+  "https://www.hauteprovenceinfo.com/actualite-20505-alpes-de-haute-provence-collegiens-et-lyceens-perpetuent-la-memoire-de-la-resistance",
   "https://www.hauteprovenceinfo.com/actualite-2233-banon-les-eleves-du-college-re-ccedil-oivent-le-drapeau-du-souvenir",
   "https://www.hauteprovenceinfo.com/actualite-42671-banon-connaissez-vous-les-classes-defense",
   "https://www.ici.fr/infos/education/le-college-de-banon-maintient-ses-20-minutes-de-lecture-obligatoire-pour-tous-1506616134",
@@ -595,7 +657,9 @@
   "https://www.laprovence.com/article/edition-alpes/3673651/changement-de-fournisseur-a-la-cantine-de-lecole.html",
   "https://www.laprovence.com/article/edition-alpes/4015544/college-11-eleves-primes-au-niveau-local-et-national.html",
   "https://www.laprovence.com/article/edition-alpes/4108977/du-mouvement-pour-la-rentree-des-collegiens.html",
+  "https://www.laprovence.com/article/edition-alpes/4296872/le-college-laureat-du-prix-innovation-de-la-lecture.html",
   "https://www.laprovence.com/article/food/4801374378681314/serveurs-cuisiniers-maitres-dhotel-un-restaurant-de-165-couverts-dans-la-salle-de-la-bugadiere-a-banon",
+  "https://www.laprovence.com/article/papier/3664483/ceremonies-du-11-novembre.html",
   "https://www.laprovence.com/article/region/53751683313439/plusieurs-colleges-evacues-dans-les-alpes-de-haute-provence-a-la-suite-dune-alerte-a-la-bombe",
   "https://www.laprovence.com/article/societe/1121225547043914/rentree-scolaire-2026-dans-les-alpes-de-haute-provence-les-images-du-retour-en-classe-sur-le-territoire",
   "https://www.laprovence.com/article/societe/1389723252176215/l-education-nationale-distribue-ses-notes-decouvrez-levaluation-annuelle-des-lycees-et-colleges-en-provence",
@@ -605,28 +669,34 @@
   "https://www.ledauphine.com/culture-loisirs/2025/05/17/c-est-la-fete-du-fromage",
   "https://www.ledauphine.com/defense-guerre-conflit/2023/09/29/eleves-professeurs-et-militaires-retirent-des-kilos-de-dechets-du-toulourenc",
   "https://www.ledauphine.com/economie/2023/05/30/le-gaec-de-la-bellimure-obtient-la-medaille-d-or-banon-2023",
+  "https://www.ledauphine.com/education/2022/09/01/colleges-des-hautes-alpes-40-millions-d-euros-de-travaux-jusqu-en-2025",
   "https://www.ledauphine.com/education/2023/11/06/plusieurs-colleges-evacues-apres-une-alerte-a-la-bombe",
   "https://www.ledauphine.com/education/resultats-examens?departmentCode=4&city=Banon&diplomaCode=670",
   "https://www.ledauphine.com/faits-divers-justice/2021/02/28/c-est-a-l-adulte-de-controler-ses-pulsions-face-a-de-jeunes-adolescentes",
   "https://www.ledauphine.com/faits-divers-justice/2023/11/15/quinze-fausses-alertes-a-la-bombe-en-dix-jours-comment-faire-face",
+  "https://www.ledauphine.com/hautes-alpes/2013/04/19/a-la-decouverte-de-banon-le-village-au-fameux-fromage",
   "https://www.ledauphine.com/pour-sortir/Marche-brocante-vide-grenier/Marches/Provence-alpes-cote-d-azur/Alpes-de-haute-provence/Banon",
   "https://www.ledauphine.com/vaucluse/2013/08/17/banon",
   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-du-pays-de-banon-04.html",
+  "https://www.museedelaresistanceenligne.org/pedago_atelier.php?id=34&page=305",
   "https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/alpes-de-haute-provence/college-du-pays-de-banon",
   "https://www.saint-joseph-auxerre.fr/la-classe-defense-participe-au-prix-national-des-classes-de-defense-terre-p745.html",
   "https://www.servicehistorique.sga.defense.gouv.fr/ark/1444895",
   "https://www.servicehistorique.sga.defense.gouv.fr/ark/578692",
   "https://www.site.ac-aix-marseille.fr/clg-banon/",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip",
+  "https://www.site.ac-aix-marseille.fr/clg-banon/spip/-Option-Memoires-Defense-et-Citoyennete-.html",
+  "https://www.site.ac-aix-marseille.fr/clg-banon/spip/CEREMONIE-REPUBLICAINE-POUR-LA-REMISE-DES-DIPLOMES-2025.html",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Ceremonie-commemorative-autour-du-11-novembre.html",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Les-elus-a-la-rencontre-des-collegiens-de-la-classe-memoire-defense-citoyennete.html",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Nouvel-article-No-52.html",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/Presentation-de-l-etablissement.html",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/spip.php?lang=fr&page=plan",
   "https://www.site.ac-aix-marseille.fr/clg-banon/spip/spip.php?page=plan",
+  "https://www.solidarite-legion-etrangere.fr/actualites/transmettre-un-heritage",
   "https://www.trombi.com/Ecoles/Banon/College/Charles-Vial-de-Banon-S-2U4D-S"
  ],
  "etablissement": "Collège du Pays de Banon (Banon)",
  "referents_cites": "Devrieux Corinne",
- "unite_citee": "2e REG (Saint‑Christol)"
+ "unite_citee": "2ème Régiment étranger de génie"
 }

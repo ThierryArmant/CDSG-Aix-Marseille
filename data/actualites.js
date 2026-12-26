@@ -206,6 +206,18 @@ window.CDSG_ACTUS = [
  },
  {
   "date": "2026-11-12",
+  "type": "ceremonie",
+  "titre": "Invitation d'André Vedel par le capitaine Bastien Carlier",
+  "resume": "Lors des commémorations de l’armistice, le capitaine Bastien Carlier a invité l’artiste‑peintre André Vedel au collège Marie‑Mauron pour une rencontre et une démonstration.",
+  "source": "https://www.laprovence.com/article/region/1655191277613514/les-collegiens-et-les-lyceens-de-pertuis-entretiennent-le-devoir-de-memoire-de-la-premiere-guerre-mondiale",
+  "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/11/raymond-colombard-et-lidia-llario-ont-ete-mis-a-lhonneur-pour-leur-engagement-1794398061_5c78153014fa68088153014fa64881v_.jpg",
+  "site": "laprovence.com",
+  "fiche": "college-marie-mauron-pertuis",
+  "etab": "Collège Marie Mauron",
+  "ville": "Pertuis"
+ },
+ {
+  "date": "2026-11-12",
   "type": "partenaire",
   "titre": "Partenaires et intervenants",
   "resume": "Les partenaires, dont le Souvenir français et la base aérienne, ont soutenu l’inauguration de la classe Défense.",
@@ -275,17 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-jean-jaures-peyrolles-en-provence",
   "etab": "Collège Jean Jaurès",
   "ville": "Peyrolles-en-Provence"
- },
- {
-  "date": "2026-11-11",
-  "type": "ceremonie",
-  "titre": "Cérémonie du 11 novembre",
-  "resume": "Le 11 novembre 2026, plus de 50 élèves de 4e et 3e CDSG du collège Jean‑Giono ont assisté à la cérémonie au monument aux Morts du cimetière Saint‑Clément à Orange, en présence de civils, militaires et associations d’anciens combattants.",
-  "source": "https://www.laprovence.com/article/societe/1080358257656814/11-novembre-les-eleves-du-college-jean-giono-dorange-rendent-hommage-aux-poilus",
-  "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/11/11/les-classes-cdsg-du-college-giono-ont-participe-a-la-ceremonie-aux-monuments-aux-morts-1762883413_43f850c843196d7f850c843197cf85v_.jpg",
-  "site": "laprovence.com",
-  "fiche": "college-jean-giono-orange",
-  "etab": "Collège Jean Giono",
-  "ville": "Orange"
  }
 ];

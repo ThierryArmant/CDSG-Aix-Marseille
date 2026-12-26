@@ -238,8 +238,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-du-pays-de-banon-banon": {
-  "date": "08/12/2026",
-  "nb": 46,
+  "date": "26/12/2026",
+  "nb": 50,
   "photo": {
    "url": "https://www.frequencemistral.com/photo/art/grande/22805138-25347338.jpg?v=1528305277",
    "source": "https://www.frequencemistral.com/Des-prix-pour-ne-jamais-oublier-la-resistance-et-la-deportation_a6285.html",
@@ -313,6 +313,16 @@ window.CDSG_WEB = {
     "verifie": "presse",
     "sources": [
      "https://www.frequencemistral.com/Des-prix-pour-ne-jamais-oublier-la-resistance-et-la-deportation_a6285.html"
+    ]
+   },
+   {
+    "date": "2018-06-06",
+    "titre": "1er prix travaux collectifs – Collège du Pays de Banon",
+    "resume": "Le Collège du Pays de Banon a remporté le premier prix des travaux collectifs du CNRD 2018 avec l’équipe Laura Candaele, Romain Dardaneli, Mikaël Ranque et Elise Senes.",
+    "source": "https://www.hauteprovenceinfo.com/actualite-20505-alpes-de-haute-provence-collegiens-et-lyceens-perpetuent-la-memoire-de-la-resistance",
+    "verifie": "presse",
+    "sources": [
+     "https://www.hauteprovenceinfo.com/actualite-20505-alpes-de-haute-provence-collegiens-et-lyceens-perpetuent-la-memoire-de-la-resistance"
     ]
    },
    {
@@ -1545,14 +1555,14 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-pierre-gilles-de-gennes-digne-les-bains": {
-  "date": "09/12/2026",
-  "nb": 12,
+  "date": "26/12/2026",
+  "nb": 13,
   "photo": {
    "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/57O-x8UIVk7DL7Ld-er3B2pLIkY=/0x0:1280x720/1280x0/images/Une-nouvelle-classe-defense-a-Digne-Les-Bains-1040649.jpg",
    "source": "https://www.bfmtv.com/bfm-dici/replay-emissions/bonjour-dici/une-nouvelle-classe-defense-a-digne-les-bains_VN-202106040071.html",
    "manuel": false
   },
-  "derniere_activite": "2026-09-28",
+  "derniere_activite": "2026-11-11",
   "derniers": {
    "sortie": {
     "date": null,
@@ -1573,24 +1583,24 @@ window.CDSG_WEB = {
     "source": "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-pierre-gilles-de-gennes-04.html"
    },
    "article": {
-    "date": "2021-06-13",
-    "titre": "Article dans La Provence",
-    "resume": "Un article publié dans le quotidien La Provence le 13 juin 2021 annonce la création de la classe Défense au lycée Pierre‑Gilles de Gennes.",
-    "source": "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/La-classe-Defense-est-creee.html"
+    "date": "2026-11-11",
+    "titre": "La classe défense et d’autres élèves de Pierre‑Gilles de Gennes",
+    "resume": "Le 11 novembre 2026, la classe défense du lycée Pierre‑Gilles de Gennes a publié un post LinkedIn présentant ses activités avec d’autres élèves.",
+    "source": "https://linkedin.com/in/jenicaise"
    }
   },
   "distinctions": [],
   "sources": [
+   "https://linkedin.com/in/jenicaise",
    "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/Topographie-et-CO-au-programme-de-la-classe-Defense.html",
    "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-pierre-gilles-de-gennes-04.html",
    "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/La-classe-Defense-est-creee.html",
    "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/La-Provence-13062021-_-Classe-Defense.html",
    "https://www.facebook.com/BFMDICI/videos/une-nouvelle-classe-d%C3%A9fense-%C3%A0-digne-les-bains/567955724367491",
    "https://www.bfmtv.com/bfm-dici/replay-emissions/bonjour-dici/une-nouvelle-classe-defense-a-digne-les-bains_VN-202106040071.html",
-   "https://www.facebook.com/GendarmerieAlpesDeHauteProvence/posts/visite-de-la-classe-de-seconde-option-defensece-19-mai-la-classe-de-2nde-option-/1309086378076281",
-   "https://www.site.ac-aix-marseille.fr/lyc-gillesdegennes/spip/"
+   "https://www.facebook.com/GendarmerieAlpesDeHauteProvence/posts/visite-de-la-classe-de-seconde-option-defensece-19-mai-la-classe-de-2nde-option-/1309086378076281"
   ],
-  "resume": "La classe Défense du lycée Pierre‑Gilles de Gennes a participé le 28 septembre 2026 à la présentation des armées, où les élèves ont testé leurs connaissances en histoire‑géographie et culture générale. Elle entretient des partenariats avec les forces armées"
+  "resume": "La classe Défense du lycée Pierre"
  },
  "lpp-latecoere-istres": {
   "date": "11/12/2026",
@@ -3141,8 +3151,8 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du lycée des métiers de l’Estaque a été mise en avant le 16 novembre 2025 par Imène Koulla sur LinkedIn, qui a présenté les projets réalisés par les élèves. Elle poursuit son partenariat avec le 503ᵉ Régiment du train, qui la parraine pour la cinquième année consécutive et avec lequel une convention d’atelier défense a été signée en septembre 2023. Les élèves rencontrent régulièrement les militaires du régiment et participent à la commémoration du 11 novembre."
  },
  "college-charles-de-gaulle-apt": {
-  "date": "08/12/2026",
-  "nb": 6,
+  "date": "26/12/2026",
+  "nb": 11,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/DB94770D-D0FC-4709-B8A6-6A52F2ECB3E4/FB1200/photo-1634053276.jpg",
    "source": "https://www.ledauphine.com/faits-divers-justice/2021/10/12/alerte-a-la-bombe-a-apt-le-college-evacue",
@@ -3150,11 +3160,23 @@ window.CDSG_WEB = {
   },
   "derniere_activite": "2025-12",
   "derniers": {
+   "sortie": {
+    "date": "2016-03-22",
+    "titre": "Visite de la base St‑Christol",
+    "resume": "Dans le même programme, la classe a également visité la base militaire de Saint‑Christol, renforçant le lien avec les forces armées.",
+    "source": "https://www.laprovence.com/article/edition-sud-vaucluse/3856641/les-eleves-de-seconde-en-visite-sur-la-base-aerienne-dorange.html"
+   },
    "convention": {
     "date": "2025-12",
     "titre": "Renouvellement de la convention",
     "resume": "Convention de partenariat renouvelée en décembre 2025 pour la classe défense et sécurité globales du collège.",
     "source": "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-charles-de-gaulle-84.html"
+   },
+   "article": {
+    "date": "2016-03-22",
+    "titre": "Les élèves de seconde en visite sur la base aérienne d'Orange",
+    "resume": "Article publié le 22 mars 2016 relatant la visite d’une classe de seconde du collège Charles de Gaulle sur la base aérienne d’Orange.",
+    "source": "https://www.laprovence.com/article/edition-sud-vaucluse/3856641/les-eleves-de-seconde-en-visite-sur-la-base-aerienne-dorange.html"
    },
    "projet": {
     "date": null,
@@ -3167,9 +3189,11 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-charles-de-gaulle-84.html",
    "https://www.ledauphine.com/faits-divers-justice/2021/10/12/alerte-a-la-bombe-a-apt-le-college-evacue",
+   "https://www.laprovence.com/article/edition-sud-vaucluse/3856641/les-eleves-de-seconde-en-visite-sur-la-base-aerienne-dorange.html",
+   "https://www.laprovence.com/article/edition-grand-vaucluse/3842671/le-2e-reg-partenaire-des-lyceens-aptesiens.html",
    "https://www.facebook.com/InstitutionSainteMarieRibeauville/videos/port%C3%A9e-par-mme-arnaud-la-classe-d%C3%A9fense-du-coll%C3%A8ge-r%C3%A9unit-vingt-%C3%A9l%C3%A8ves-de-4%E1%B5%89-et-/1308829426903751"
   ],
-  "resume": "La convention de partenariat pour la classe Défense et Sécurité Globales du collège Charles‑de‑Gaulle d’Apt a été renouvelée en décembre 2025. Le 2e Régiment Étranger de Génie de Saint‑Christol reste l’unité marraine, tandis que Mme Fageot est la professeure référente et Mme Arnaud encadre vingt élèves de 4ᵉ et 3ᵉ autour d’un projet éducatif et citoyen. Aucun prix ou distinction n’est mentionné dans les éléments fournis."
+  "resume": "La convention de partenariat a été renouvelée en décembre 2025 pour la classe défense et sécurité globales du collège Charles‑de‑Gaulle d’Apt. Le 2e Régiment Étranger de Génie de Saint‑Christol demeure l’unité marraine et principal partenaire de la classe, avec Mme"
  },
  "college-marcel-andre-seyne-les-alpes": {
   "date": "09/12/2026",
@@ -3400,11 +3424,11 @@ window.CDSG_WEB = {
   "resume": "La classe défense a été lancée le 6 octobre 2025 au lycée des métiers Les Alpilles à Miramas, avec une immersion militaire prévue pour les élèves. Aucun prix, distinction ou partenariat n’est mentionné dans les sources disponibles. Aucun autre fait marquant n’est répertorié à ce jour."
  },
  "college-marie-mauron-pertuis": {
-  "date": "08/12/2026",
-  "nb": 11,
+  "date": "26/12/2026",
+  "nb": 12,
   "photo": {
-   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/03/13/la-classe-defense-du-college-marie-mauron-en-sortie-consacree-a-l-aeronautique-photo-d-r-1773398153_3cfdb85292b96200eb85292b9e30ebv_.jpg",
-   "source": "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-de-la-classe-d%C3%A9fense-du-coll%C3%A8ge-marie-mauron-de-pertuis-ont-particip%C3%A9/1383090087195485",
+   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/11/11/raymond-colombard-et-lidia-llario-ont-ete-mis-a-lhonneur-pour-leur-engagement-1794398061_5c78153014fa68088153014fa64881v_.jpg",
+   "source": "https://www.laprovence.com/article/region/1655191277613514/les-collegiens-et-les-lyceens-de-pertuis-entretiennent-le-devoir-de-memoire-de-la-premiere-guerre-mondiale",
    "manuel": false
   },
   "derniere_activite": "2026-12-01",
@@ -3414,6 +3438,12 @@ window.CDSG_WEB = {
     "titre": "Visite du musée de l’Artillerie à Draguignan",
     "resume": "Le 1 decembre 2026, la classe défense du collège Marie Mauron (Pertuis) a effectué une sortie au musée de l’Artillerie de Draguignan, en compagnie du dispositif ULIS.",
     "source": "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/"
+   },
+   "ceremonie": {
+    "date": "2026-11-12",
+    "titre": "Invitation d'André Vedel par le capitaine Bastien Carlier",
+    "resume": "Lors des commémorations de l’armistice, le capitaine Bastien Carlier a invité l’artiste‑peintre André Vedel au collège Marie‑Mauron pour une rencontre et une démonstration.",
+    "source": "https://www.laprovence.com/article/region/1655191277613514/les-collegiens-et-les-lyceens-de-pertuis-entretiennent-le-devoir-de-memoire-de-la-premiere-guerre-mondiale"
    },
    "convention": {
     "date": "2025-11",
@@ -3431,6 +3461,7 @@ window.CDSG_WEB = {
   "distinctions": [],
   "sources": [
    "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/",
+   "https://www.laprovence.com/article/region/1655191277613514/les-collegiens-et-les-lyceens-de-pertuis-entretiennent-le-devoir-de-memoire-de-la-premiere-guerre-mondiale",
    "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-de-la-classe-d%C3%A9fense-du-coll%C3%A8ge-marie-mauron-de-pertuis-ont-particip%C3%A9/1383090087195485",
    "https://www.laprovence.com/article/societe/1036329933248314/les-eleves-du-college-marie-mauron-de-pertuis-participent-a-une-sortie-scolaire-sur-l-aeronautique",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-marie-mauron-84.html",
@@ -3438,7 +3469,7 @@ window.CDSG_WEB = {
    "https://www.youtube.com/watch?v=d39pflpQSzo",
    "https://www.site.ac-aix-marseille.fr/clg-mauron-pertuis/spip/Classe-MEMOIRE-CITOYENNETE-DEFENSE-VISITE-D-AIRBUS.html"
   ],
-  "resume": "La classe Défense du collège Marie Mauron (Pertuis) a effectué le 1 décembre 2026 une sortie au musée de l’Artillerie de Draguignan et au cimetière américain de la même ville, en compagnie du dispositif ULIS. Elle est parrainée par le CIRFA d’Aix, convention renouvelée en novembre 2025, avec M. Morille comme professeur référent et Mme Armogathe comme chef d’établissement. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
+  "resume": "La classe défense du collège Marie‑Mauron (Pertuis) a effectué le 1 décembre 2026 une sortie au musée de l’Artillerie de Draguignan et au cimetière américain, en compagnie du dispositif ULIS. Elle est parrainée par le CIRFA d"
  },
  "college-de-la-batie-neuve-la-batie-neuve": {
   "date": "14/12/2026",
@@ -3889,8 +3920,8 @@ window.CDSG_WEB = {
   "resume": "Le 9 septembre 2026, le Collège du Pays de Sault a présenté sa classe défense, où les élèves de 3e ont été initiés aux métiers de l’armée. La convention de cette classe défense a été actualisée en novembre 2025. L’unité marraine de la classe est le 2e Régiment étranger de génie."
  },
  "college-lucie-aubrac-bollene": {
-  "date": "08/12/2026",
-  "nb": 7,
+  "date": "26/12/2026",
+  "nb": 12,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/BD00710A-430F-4C85-90B5-6920199B6CC4/FB1200/photo-1744308432.jpg",
    "source": "https://www.ledauphine.com/education/2025/04/10/l-aubrac-confirme-son-bon-niveau-au-classement-des-lycees-vauclusiens",
@@ -3904,6 +3935,12 @@ window.CDSG_WEB = {
     "resume": "Le projet de recherche sur les poilus a reçu une reconnaissance académique, ouvrant la voie à une éventuelle labellisation de la mission centenaire.",
     "source": "https://www.laprovence.com/article/edition-vaucluse/4445256/les-collegiens-et-lyceens-a-la-recherche-des-poilus.html"
    },
+   "sortie": {
+    "date": "2021-11-11",
+    "titre": "Exercice de simulation d'attaque terroriste au lycée Lucie‑Aubrac",
+    "resume": "Le 11 novembre 2021, le lycée Lucie‑Aubrac de Bollène a accueilli un exercice de simulation d'attaque terroriste conduit par le chef d'escadron Gwenn Vallée, commandant de la Compagnie de gendarmerie d'Orange, avec la participation de gendarmes, PSIG et policiers, les élèves jouant les otages.",
+    "source": "https://www.laprovence.com/article/faits-divers-justice/6556741/le-lycee-aubrac-theatre-dune-attaque-terroriste.html"
+   },
    "convention": {
     "date": "2026-10",
     "titre": "Convention de partenariat",
@@ -3911,10 +3948,10 @@ window.CDSG_WEB = {
     "source": "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-lucie-aubrac-84.html"
    },
    "article": {
-    "date": "2017-05-12",
-    "titre": "Les collégiens et lycéens à la recherche des Poilus",
-    "resume": "Article publié le 12 mai 2017 présentant le projet de recherche sur les poilus mené par le collège Paul‑Éluard et le lycée Lucie‑Aubrac.",
-    "source": "https://www.laprovence.com/article/edition-vaucluse/4445256/les-collegiens-et-lyceens-a-la-recherche-des-poilus.html"
+    "date": "2021-11-11",
+    "titre": "À Bollène, le lycée Aubrac théâtre d'une attaque terroriste",
+    "resume": "Article publié le 11 novembre 2021 décrivant un exercice de simulation d'attaque terroriste réalisé au lycée Lucie‑Aubrac de Bollène.",
+    "source": "https://www.laprovence.com/article/faits-divers-justice/6556741/le-lycee-aubrac-theatre-dune-attaque-terroriste.html"
    },
    "projet": {
     "date": "2016",
@@ -3939,6 +3976,9 @@ window.CDSG_WEB = {
    "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-general-et-technologique-lucie-aubrac-84.html",
    "https://www.site.ac-aix-marseille.fr/lyc-bollene/spip/",
    "https://www.ledauphine.com/education/2025/04/10/l-aubrac-confirme-son-bon-niveau-au-classement-des-lycees-vauclusiens",
+   "https://www.laprovence.com/article/faits-divers-justice/6556741/le-lycee-aubrac-theatre-dune-attaque-terroriste.html",
+   "https://www.ici.fr/infos/faits-divers-justice/en-images-les-gendarmes-simulent-une-intrusion-terroriste-au-lycee-lucie-aubrac-de-bollene-1636575077",
+   "https://www.ledauphine.com/faits-divers-justice/2021/11/10/bollene-au-lycee-aubrac-les-gendarmes-s-entrainent-autour-d-une-scene-terroriste-fictive",
    "https://www.laprovence.com/article/edition-vaucluse/4445256/les-collegiens-et-lyceens-a-la-recherche-des-poilus.html"
   ],
   "resume": "En octobre 2026, la classe défense du lycée Lucie‑Aubrac a signé (ou renouvelé)"
