@@ -71,7 +71,22 @@
    "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
    "site": "laprovence.com",
    "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
-   "trouve_le": "2026-11-11"
+   "trouve_le": "2026-11-11",
+   "variantes_fusionnees": [
+    {
+     "type": "article",
+     "date": "2025-06-03",
+     "titre": "Ça donne envie de travailler dans l'armée",
+     "extrait": "Des collégiens marseillais lauréats des Prix Armées zone Sud.",
+     "resume": "Article de La Provence du 3 juin 2025 relatant la victoire des classes du Mallarmé et du Grande Bastide aux Prix Armées zone Sud.",
+     "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+     "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
+     "site": "laprovence.com",
+     "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
+     "image_nature": "illustration_article",
+     "trouve_le": "2026-12-27"
+    }
+   ]
   },
   {
    "type": "sortie",
@@ -144,6 +159,17 @@
      "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
      "site": "laprovence.com",
      "trouve_le": "2026-11-29"
+    },
+    {
+     "type": "ceremonie",
+     "date": "2025-06-03",
+     "titre": "Remise des prix Armées zone Sud",
+     "extrait": "Ce mardi 3 juin a eu lieu la remise des prix Armées zone Sud de l'académie d'Aix-Marseille au fort Ganteaume de Marseille.",
+     "resume": "La cérémonie de remise des prix s’est déroulée au fort Ganteaume à Marseille, où les élèves du Grande Bastide ont été honorés.",
+     "source": "https://www.laprovence.com/article/region/47785561469458/ca-donne-envie-de-travailler-dans-larmee-des-collegiens-marseillais-laureats-des-prix-armees-zone-sud",
+     "page": "\"Ça donne envie de travailler dans l'armée\" : des collégiens marseillais lauréats des Prix Armées zone Sud",
+     "site": "laprovence.com",
+     "trouve_le": "2026-12-27"
     }
    ]
   },

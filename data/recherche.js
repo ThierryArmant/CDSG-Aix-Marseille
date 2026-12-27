@@ -484,7 +484,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Les Gorguettes (Cassis) est toujours parrainée par le 1er Régiment étranger de cavalerie d’Aubagne, partenariat renouvelé le 28 avril 2025 avec des activités communes prévues entre élèves et légionnaires. Les professeurs référents de ce dispositif sont M. Berchadsky (histoire‑géographie) et M. Abel (lettres). La dernière activité signalée est la sortie d’intégration en accro‑branche au Cassis Forest, organisée le 29 mai 2023 avec le soutien de la mairie."
  },
  "lycee-frederic-mistral-avignon": {
-  "date": "25/12/2026",
+  "date": "27/12/2026",
   "nb": 16,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-07/2015-07-17/20150717_1_2_7_1_1_obj9397229_1.jpg",
@@ -628,7 +628,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/edition-vaucluse/4433551/le-drapeau-rhin-et-danube-remis-par-le-souvenir-francais.html",
    "https://www.laprovence.com/article/edition-arles/3498258/les-collegiens-laureats-du-concours-de-la-resistance.html"
   ],
-  "resume": "La classe défense du lycée Frédéric‑Mistral d’Avignon a obtenu en mai 2026 trois prix au concours de rédaction d’un devoir individuel en première catégorie (5�"
+  "resume": "La classe défense du lycée Frédéric‑Mistral d’Avignon"
  },
  "mfr-de-lambesc-4e-lambesc": {
   "date": "19/12/2026",
@@ -1312,8 +1312,8 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du collège Jean‑Garcin a participé le 11 novembre 2026"
  },
  "college-stephane-mallarme-marseille-13e": {
-  "date": "20/12/2026",
-  "nb": 33,
+  "date": "27/12/2026",
+  "nb": 35,
   "photo": {
    "url": "https://www.lamarseillaise.fr/binrepository/480x640/1c240/480d250/none/150910102/UORI/img_542-8540850_20250604071612.jpg",
    "source": "https://www.lamarseillaise.fr/societe/l-armee-decerne-des-prix-aux-collegiens-GN18268358",
@@ -1912,7 +1912,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-jean-giono-manosque": {
-  "date": "09/12/2026",
+  "date": "27/12/2026",
   "nb": 29,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/11/11/les-classes-cdsg-du-college-giono-ont-participe-a-la-ceremonie-aux-monuments-aux-morts-1762883413_43f850c843196d7f850c843197cf85v_.jpg",
@@ -2347,8 +2347,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée Pierre Mendès France a signé en décembre 2024 une convention avec l’unité BA 125 d’"
  },
  "lycee-l-emperi-salon-de-provence": {
-  "date": "12/12/2026",
-  "nb": 21,
+  "date": "27/12/2026",
+  "nb": 22,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/06/01/les-laureats-du-concours-ont-ete-recompenses-au-lycee-l-emperi-pour-leur-remarquable-travail-de-rech-1780291849_aa229d79fa1a69e229d79fa1a62329v_.jpg",
    "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
@@ -2419,6 +2419,16 @@ window.CDSG_WEB = {
     ]
    },
    {
+    "date": "2025-05-14",
+    "titre": "Remise des prix du Concours national de la Résistance et de la Déportation",
+    "resume": "Le lycée l’Empéri de Salon‑de‑Provence a accueilli le mercredi 14 mai 2025 la cérémonie de remise des prix aux lauréats départementaux du Concours national de la Résistance et de la Déportation, en présence de personnalités civiles, militaires et académiques.",
+    "source": "https://bouches-du-rhone.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896",
+    "verifie": "officielle",
+    "sources": [
+     "https://bouches-du-rhone.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896"
+    ]
+   },
+   {
     "date": "2024",
     "titre": "Cérémonie du concours national de la Résistance et de la Déportation (CNRD)",
     "resume": "En 2024, le lycée L'Empéri a vu 310 de ses élèves recevoir des prix lors de la cérémonie départementale du CNRD.",
@@ -2437,7 +2447,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
    "https://www.site.ac-aix-marseille.fr/lyc-emperi/spip/spip.php?page=plan&tri_arts=sansnum+titre",
    "https://www.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896",
-   "https://www.laprovence.com/article/region/11563059866276/vous-devez-etre-des-passeurs-de-memoire-1-000-eleves-de-salon-de-provence-engages-pour-le-devoir-de-memoire"
+   "https://bouches-du-rhone.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896"
   ],
   "resume": "Le 19 novembre 2026, le lycée L’Empéri a inauguré sa classe de défense en présence d’élèves, de représentants de l’É"
  },
@@ -2467,8 +2477,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée professionnel Pierre‑Paul Saint‑André a officialisé son partenariat le 29 août 2022 en signant une convention avec l’unité marraine du 1er REC. Elle a déjà mené une immersion au cœur des services de l’État le 11 juin 2022, organisée par la préfecture. Aucun prix ou distinction n’est signalé dans les éléments disponibles."
  },
  "lp-martin-bret-manosque": {
-  "date": "09/12/2026",
-  "nb": 6,
+  "date": "27/12/2026",
+  "nb": 17,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/A2378B2D-CD19-4A06-A676-D47BF8B6643A/FB1200/photo-1782580617.jpg",
    "source": "https://www.ledauphine.com/education/2026/06/27/concours-national-de-la-resistance-les-jeunes-laureats-recompenses",
@@ -2488,11 +2498,23 @@ window.CDSG_WEB = {
     "resume": "Dans le même déplacement à Toulon, les collégiens ont découvert la frégate Auvergne, renforçant leur connaissance du milieu naval.",
     "source": "https://www.laprovence.com/article/papier/4991585/la-parole-a-la-defense-pour-les-collegiens-de-giono.html"
    },
+   "ceremonie": {
+    "date": "2025",
+    "titre": "Manifestation rétrospective du projet Mémoire et Résistance",
+    "resume": "Le projet « Mémoire et Résistance » a culminé lors d’une manifestation rétrospective où élèves, élus locaux, personnel enseignant, porte‑drapeaux, anciens combattants et représentants de la résistance étaient présents.",
+    "source": "https://www.hauteprovenceinfo.com/actualite-47229-manosque-devoir-de-memoire-tout-le-talent-que-les-eleves-peuvent-avoir-dans-le-cadre-d-un-lycee-des-metiers"
+   },
    "convention": {
     "date": "2022-09-01",
     "titre": "Signature de convention pour la classe défense",
     "resume": "Le lycée professionnel Louis Martin Bret a signé une convention le 1er septembre 2022, mise à jour en novembre 2025, relative à la mise en place ou au suivi de la classe défense.",
     "source": "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-professionnel-louis-martin-bret-lycee-des-metiers-de-lhotellerie-restauration-des-secteurs-tertiaire-et-industriel-04.html"
+   },
+   "article": {
+    "date": "2017-03-04",
+    "titre": "Les Chasseurs de Gap marchent avec Martin‑Bret",
+    "resume": "Article publié le 4 mars 2017 décrivant le partenariat entre le lycée Martin‑Bret et le 4e RCh de Gap.",
+    "source": "https://www.laprovence.com/article/edition-alpes/4347132/les-chasseurs-de-gap-marchent-avec-martin-bret.html"
    },
    "projet": {
     "date": "2024-04-05",
@@ -2511,13 +2533,27 @@ window.CDSG_WEB = {
     "sources": [
      "https://www.ledauphine.com/education/2026/06/27/concours-national-de-la-resistance-les-jeunes-laureats-recompenses"
     ]
+   },
+   {
+    "date": "2026-06-19",
+    "titre": "Deuxième prix du Concours national de la Résistance et de la Déportation",
+    "resume": "Le 19 juin 2026, lors de la cérémonie du Concours national de la Résistance et de la Déportation organisée dans les jardins de la préfecture de Digne‑les‑Bains, le lycée Louis‑Martin‑Bret de Manosque a reçu le deuxième prix dans la catégorie « travail collectif ».",
+    "source": "https://www.laprovence.com/article/region/1022971685377714/des-eleves-d-oraison-manosque-et-pierrevert-recompenses-pour-leur-travail-sur-la-resistance-et-la-deportation",
+    "verifie": "presse",
+    "sources": [
+     "https://www.laprovence.com/article/region/1022971685377714/des-eleves-d-oraison-manosque-et-pierrevert-recompenses-pour-leur-travail-sur-la-resistance-et-la-deportation"
+    ]
    }
   ],
   "sources": [
    "https://www.ledauphine.com/education/2026/06/27/concours-national-de-la-resistance-les-jeunes-laureats-recompenses",
+   "https://www.laprovence.com/article/region/1022971685377714/des-eleves-d-oraison-manosque-et-pierrevert-recompenses-pour-leur-travail-sur-la-resistance-et-la-deportation",
+   "https://www.hauteprovenceinfo.com/actualite-47229-manosque-devoir-de-memoire-tout-le-talent-que-les-eleves-peuvent-avoir-dans-le-cadre-d-un-lycee-des-metiers",
    "https://www.bfmtv.com/bfm-dici/replay-emissions/bonjour-dici/manosque-des-lyceens-derriere-la-confection-de-plaques-commemoratives_VN-202404050463.html",
    "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-professionnel-louis-martin-bret-lycee-des-metiers-de-lhotellerie-restauration-des-secteurs-tertiaire-et-industriel-04.html",
-   "https://www.laprovence.com/article/papier/4991585/la-parole-a-la-defense-pour-les-collegiens-de-giono.html"
+   "https://www.laprovence.com/article/papier/4991585/la-parole-a-la-defense-pour-les-collegiens-de-giono.html",
+   "https://www.laprovence.com/article/edition-alpes/4347132/les-chasseurs-de-gap-marchent-avec-martin-bret.html",
+   "https://www.laprovence.com/article/edition-alpes/3689941/colleges-lycees-la-parole-a-la-defense.html"
   ],
   "resume": "En juin 2026, la classe défense du lycée professionnel Martin‑Bret de Manosque a été désignée la"
  },
@@ -2797,8 +2833,8 @@ window.CDSG_WEB = {
   "resume": "La classe défense du Collège des Hautes Vallées (Guillestre) a été présentée dans un post de Réunion la 1ère, où les élèves de 3e sont initiés aux métiers de l’armée. Sous la direction de Mme Arnaud, elle réunit aujourd’hui une vingtaine d’élèves de 4e et 3e autour d’un projet éducatif et citoyen. Depuis 2015, le collège intègre les Journées défense"
  },
  "college-itard-oraison": {
-  "date": "09/12/2026",
-  "nb": 24,
+  "date": "27/12/2026",
+  "nb": 27,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/A2378B2D-CD19-4A06-A676-D47BF8B6643A/FB1200/photo-1782580617.jpg",
    "source": "https://www.ledauphine.com/education/2026/06/27/concours-national-de-la-resistance-les-jeunes-laureats-recompenses",
@@ -2903,7 +2939,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/edition-alpes/6811593/deux-eleves-du-college-itard-laureates-au-concours-national-de-la-resistance.html",
    "https://www.laprovence.com/article/edition-alpes/3434461/le-drapeau-du-souvenir-francais-a-ete-remis-aux-collegiens.html",
    "https://www.laprovence.com/article/edition-alpes/4169477/au-college-la-securite-sapprend-sur-le-terrain.html",
-   "https://www.laprovence.com/article/edition-alpes/2940126/une-belle-mention-tres-bien-pour-les-collegiens.html"
+   "https://www.laprovence.com/article/edition-alpes/3608152/journee-de-sensibilisation-pour-les-collegiens-ditard.html"
   ]
  },
  "college-chape-marseille": {
@@ -3196,7 +3232,7 @@ window.CDSG_WEB = {
   "resume": "La convention de partenariat a été renouvelée en décembre 2025 pour la classe défense et sécurité globales du collège Charles‑de‑Gaulle d’Apt. Le 2e Régiment Étranger de Génie de Saint‑Christol demeure l’unité marraine et principal partenaire de la classe, avec Mme"
  },
  "college-marcel-andre-seyne-les-alpes": {
-  "date": "09/12/2026",
+  "date": "27/12/2026",
   "nb": 17,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/25/un-bel-echange-transgenerationnel-sur-les-traces-du-debarquement-en-provence-1750845340_c0fbd7dc30586c4fbd7dc3058c8fbdv_.jpg",
@@ -3241,7 +3277,7 @@ window.CDSG_WEB = {
    "https://www.instagram.com/p/DWq7GrfjPAt",
    "https://www.ledauphine.com/haute-provence/2015/02/20/la-responsabilite-penale-des-mineurs-expliquee-aux-collegiens"
   ],
-  "resume": "La classe défense du Collège Marcel André a organisé, le 13 novembre"
+  "resume": "Le 13 nov"
  },
  "lycee-joliot-curie-aubagne": {
   "date": "12/12/2026",
@@ -3513,7 +3549,7 @@ window.CDSG_WEB = {
   "resume": "En octobre 2026, la classe défense du collège Simone‑Veil a été distinguée lorsque Manon Goetz a reçu le prix du Concours national de la Résistance et de la Déportation (catégorie collège) pour son devoir individuel. Cette reconnaissance suit une mobilisation en mars 202"
  },
  "college-grande-bastide-marseille-9e": {
-  "date": "21/12/2026",
+  "date": "27/12/2026",
   "nb": 21,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/06/03/monsieur-cuminetto-felicite-les-deux-classes-laureates-parmi-six-candiadts-au-fort-ganteaume-le-3-ju-1748983215_e58b8f601f386f98b8f601f38cd8b8v_.jpg",
@@ -3612,8 +3648,8 @@ window.CDSG_WEB = {
   "resume": "En septembre 2022, la classe défense du Collège Grande Bastide a signé une convention d’atelier défense, l’unité BMPM étant désignée comme marraine. Elle a ensuite participé à la compétition « Prix armées zone Sud », où elle était l’une des 14 classes de la zone à concourir. Aucun autre prix ou distinction n’est mentionné dans les éléments de veille."
  },
  "lpp-poutrain-saint-jean-saint-nicolas": {
-  "date": "10/12/2026",
-  "nb": 21,
+  "date": "27/12/2026",
+  "nb": 43,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/D8455D69-3EA7-4423-9FF2-7130B7140BF9/FB1200/photo-1670782070.jpg",
    "source": "https://www.ledauphine.com/education/2022/12/11/la-seule-classe-defense-du-departement-au-lycee-poutrain",
@@ -3628,10 +3664,10 @@ window.CDSG_WEB = {
     "source": "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/"
    },
    "ceremonie": {
-    "date": null,
-    "titre": "Cérémonie d'ouverture de la classe défense",
-    "resume": "Le lycée Poutrain a organisé une cérémonie d'ouverture de sa classe défense.",
-    "source": "https://www.instagram.com/p/Cl8x2oLsULI"
+    "date": "2025-05",
+    "titre": "Cérémonie journée nationale de la résistance",
+    "resume": "En mai 2025 le groupe défense a pris part à la cérémonie officielle de la journée nationale de la résistance.",
+    "source": "https://lyceepoutrain.fr/les-options/"
    },
    "convention": {
     "date": "2022-12-11",
@@ -3658,10 +3694,10 @@ window.CDSG_WEB = {
    "https://lyceepoutrain.fr/3035-2/",
    "https://lyceepoutrain.fr/une-annee-dimmersion-et-de-decouvertes-pour-le-groupe-defense-du-lycee/",
    "https://lyceepoutrain.fr/le-groupe-defense-au-sdis/",
-   "https://lyceepoutrain.fr/le-groupe-defense-en-entrainement-de-survie-en-milieu-montagnard/",
-   "https://www.journal-officiel.gouv.fr/telechargements/ASSOCIATIONS/DCA/PDF/2023/3108/782449110_31082023.pdf",
-   "https://www.ledauphine.com/education/2022/12/11/la-seule-classe-defense-du-departement-au-lycee-poutrain",
-   "https://www.laprovence.com/article/echoplanete/3930336/fiche-metier-chauffagiste-fabrice-met-du-soleil-dans-ses-chaudieres.html"
+   "https://lyceepoutrain.fr/quand-le-passe-eclaire-le-present-les-1eres-bac-pro-au-camp-des-milles/",
+   "https://lyceepoutrain.fr/les-options/",
+   "https://lyceepoutrain.fr/ceremonie-en-lhonneur-de-la-journee-nationale-de-la-resistance/",
+   "https://lyceepoutrain.fr/2966-2/"
   ],
   "resume": "Le groupe Défense du lycée Pierre‑et‑Louis Poutrain a clôturé son « année d’immersion et de découvertes » le 24 juin 2026, avec notamment la visite du Musée des Troupes de Montagne à Grenoble et l’accueil d’une délégation de la 2ᵉ division. Depuis la signature d’une convention le 11 décembre 2022, le 4ᵉ Rég"
  },

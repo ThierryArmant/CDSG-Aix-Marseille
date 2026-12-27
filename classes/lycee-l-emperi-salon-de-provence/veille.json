@@ -102,7 +102,8 @@
    "source": "https://www.laprovence.com/article/region/1157703935950515/193-laureats-recompenses-lors-du-concours-national-de-la-resistance-et-de-la-deportation",
    "page": "193 lauréats récompensés lors du concours national de la résistance et de la déportation",
    "site": "laprovence.com",
-   "trouve_le": "2026-11-29"
+   "trouve_le": "2026-11-29",
+   "image": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/06/01/les-laureats-du-concours-ont-ete-recompenses-au-lycee-l-emperi-pour-leur-remarquable-travail-de-rech-1780291849_aa229d79fa1a69e229d79fa1a62329v_.jpg"
   },
   {
    "type": "article",
@@ -162,6 +163,19 @@
    "image": "https://www.anmonm.org/ressources/temp/images/100_1000x1000_926653805_2025181938-le-president-et-le-drapeau.jpg",
    "image_nature": "illustration_article",
    "trouve_le": "2026-11-23"
+  },
+  {
+   "type": "distinction",
+   "date": "2025-05-14",
+   "titre": "Remise des prix du Concours national de la Résistance et de la Déportation",
+   "extrait": "Cérémonie de remise des prix aux lauréats départementaux du Concours national de la Résistance et de la Déportation (CNRD)",
+   "resume": "Le lycée l’Empéri de Salon‑de‑Provence a accueilli le mercredi 14 mai 2025 la cérémonie de remise des prix aux lauréats départementaux du Concours national de la Résistance et de la Déportation, en présence de personnalités civiles, militaires et académiques.",
+   "source": "https://bouches-du-rhone.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896",
+   "page": "Hommage aux valeurs de la Résistance au lycée l’Emperi",
+   "site": "bouches-du-rhone.anmonm.org",
+   "image": "https://bouches-du-rhone.anmonm.org/ressources/temp/images/100_1000x1000_926653805_2025181938-le-president-et-le-drapeau.jpg",
+   "image_nature": "illustration_article",
+   "trouve_le": "2026-12-27"
   },
   {
    "type": "projet",
@@ -269,6 +283,7 @@
  "pages_lues": [
   "http://www.defense.gouv.fr/sga/au-service-nation-du-public/jeunesse/vous-avez-entre-13-18-ans/lycees-militaires-defense",
   "https://annuaire-education.fr/etablissement/salon-de-provence/lycee-de-lemperi/0130160D.html",
+  "https://bouches-du-rhone.anmonm.org/news/hommage-aux-valeurs-de-la-resistance-au-lycee-l-emperi-1896",
   "https://college-lycee.com/lycee-de-l-emperi/Salon-de-Provence-0130160D",
   "https://copainsdavant.linternaute.com/e/lycee-de-l-emperi-40757",
   "https://copainsdavant.linternaute.com/p/beatrice-martin-2537161",
