@@ -378,9 +378,13 @@ window.CDSG_WEB = {
   ]
  },
  "college-d-altitude-vauban-briancon": {
-  "date": "10/12/2026",
-  "nb": 9,
-  "photo": null,
+  "date": "28/12/2026",
+  "nb": 14,
+  "photo": {
+   "url": "https://cdn-s-www.ledauphine.com/images/6E377525-5440-4C35-BCCA-1F4C97427BCD/FB1200/photo-1685900293.jpg",
+   "source": "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
+   "manuel": false
+  },
   "derniere_activite": "2026-11-19",
   "derniers": {
    "distinction": {
@@ -390,10 +394,10 @@ window.CDSG_WEB = {
     "source": "https://www.facebook.com/100090451230218/posts/s%C3%A9curit%C3%A9ce-jeudi-19-mars-2026-le-coll%C3%A8ge-vauban-de-brian%C3%A7on-%C3%A0-linitiative-du-pro/896696980022002"
    },
    "ceremonie": {
-    "date": "2023-11-08",
-    "titre": "Hommage aux poilus",
-    "resume": "Le 8 novembre 2023, les élèves de 3ᵉ du collège des Garcins, accompagnés d’une classe du collège Vauban, ont déposé un vibrant hommage aux poilus sur la place du monument aux morts de Briançon.",
-    "source": "https://www.facebook.com/villedebriancon/posts/la-le%C3%A7on-de-citoyennet%C3%A9-des-coll%C3%A9giens-brian%C3%A7onnaisles-7-et-8-novembre-180-coll%C3%A9/2621077484643772"
+    "date": "2024-03-18",
+    "titre": "Forum des métiers de la sécurité et de la Défense",
+    "resume": "Le 18 mars 2024, le collège Vauban de Briançon a accueilli un forum des métiers de la sécurité et de la Défense destiné aux élèves de 4e et 3e, avec la participation du 7e bataillon de chasseurs alpins (Varces).",
+    "source": "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_forum-des-m%C3%A9tiers-de-la-s%C3%A9curit%C3%A9-et-de-la-activity-7175527096578932736-CoV4"
    },
    "convention": {
     "date": "2023",
@@ -406,6 +410,12 @@ window.CDSG_WEB = {
     "titre": "Présentation des CRS de montagne",
     "resume": "Le collège Vauban a organisé une présentation des CRS de montagne le 19 novembre 2026, afin de faire découvrir aux élèves le rôle de ces unités de sécurité.",
     "source": "https://www.site.ac-aix-marseille.fr/clg-vauban/spip/"
+   },
+   "projet": {
+    "date": "2023-06-04",
+    "titre": "Atelier Mémoire et avenir",
+    "resume": "L’atelier « Mémoire et avenir » du collège a produit un film sur la Première Guerre mondiale, sensibilisant les jeunes à l’esprit de défense et au devoir de mémoire.",
+    "source": "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire"
    }
   },
   "distinctions": [
@@ -418,16 +428,28 @@ window.CDSG_WEB = {
     "sources": [
      "https://www.facebook.com/100090451230218/posts/s%C3%A9curit%C3%A9ce-jeudi-19-mars-2026-le-coll%C3%A8ge-vauban-de-brian%C3%A7on-%C3%A0-linitiative-du-pro/896696980022002"
     ]
+   },
+   {
+    "date": "2023-06-04",
+    "titre": "Prix du gouverneur militaire",
+    "resume": "Les élèves de la classe de 3e « Les Giraudes » du Collège d’altitude Vauban ont été primés pour leur film sur la Première Guerre mondiale, recevant le Prix du gouverneur militaire de Marseille.",
+    "source": "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
+    "verifie": "presse",
+    "sources": [
+     "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire"
+    ]
    }
   ],
   "sources": [
    "https://www.site.ac-aix-marseille.fr/clg-vauban/spip/",
    "https://www.facebook.com/100090451230218/posts/s%C3%A9curit%C3%A9ce-jeudi-19-mars-2026-le-coll%C3%A8ge-vauban-de-brian%C3%A7on-%C3%A0-linitiative-du-pro/896696980022002",
+   "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_forum-des-m%C3%A9tiers-de-la-s%C3%A9curit%C3%A9-et-de-la-activity-7175527096578932736-CoV4",
    "https://www.facebook.com/villedebriancon/posts/la-le%C3%A7on-de-citoyennet%C3%A9-des-coll%C3%A9giens-brian%C3%A7onnaisles-7-et-8-novembre-180-coll%C3%A9/2621077484643772",
+   "https://www.ledauphine.com/education/2023/06/04/des-eleves-recoivent-le-prix-du-gouverneur-militaire",
    "https://www.letudiant.fr/lycee/annuaire-des-lycees/fiche/lycee-polyvalent-daltitude-05.html",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-climatique-vauban-05.html"
   ],
-  "resume": "La classe défense du Collège d’altitude Vauban a été très active en novembre 2026, avec une présentation des CRS de montagne le 19 novembre et des interventions conjointes de la police municipale et de la police nationale le 9 novembre pour sensibiliser les élèves à la sécurité et aux gestes de défense. Le collège bénéficie d’une convention de partenariat signée en 2023 pour la mise en place de la classe défense, dont le référent est M. Doret (HG), et est soutenu par le 7ᵉ Bataillon de chasseurs alpins de Varces, unité marraine du dispositif. Aucun prix ou distinction n’est mentionné dans les éléments de veille."
+  "resume": "La classe défense du Collège d’altitude Vauban a organisé, le"
  },
  "college-les-gorguettes-cassis": {
   "date": "17/12/2026",
@@ -1603,9 +1625,9 @@ window.CDSG_WEB = {
   "resume": "La classe Défense du lycée Pierre"
  },
  "lpp-latecoere-istres": {
-  "date": "11/12/2026",
+  "date": "28/12/2026",
   "resume": "<|start|>assistant",
-  "nb": 13,
+  "nb": 19,
   "derniere_activite": "2026-10-07",
   "derniers": {
    "distinction": {
@@ -1627,10 +1649,10 @@ window.CDSG_WEB = {
     "source": "https://www.unacita-istres.com/pages/celebration-du-11-novembre-a-istres.html"
    },
    "convention": {
-    "date": "2024-07-04",
-    "titre": "Renouvellement de la classe défense",
-    "resume": "Le 4 juillet 2024, le lycée professionnel Latécoère d'Istres a signé un accord renouvelant la classe défense, en présence du proviseur, de trois élèves et du commandant de l'Escadron de Protection, sous la tutelle de la BA 125 Istres.",
-    "source": "https://fr.linkedin.com/posts/lycee-professionnel-latecoere-istres_jeudi-4-juillet-le-lycée-professionnel-activity-7216705506965389315-9Kct"
+    "date": "2024-10-07",
+    "titre": "Partenariat continu entre la Classe Défense et la Base Aérienne 125 Istres",
+    "resume": "Le post du 7 octobre 2024 rappelle le partenariat en cours entre la Classe Défense du lycée Latécoère et la Base Aérienne 125 d'Istres.",
+    "source": "https://fr.linkedin.com/posts/lycee-professionnel-latecoere-istres_arm%C3%A9e-securite-latecoere-activity-7248990303968182275-VKkU"
    },
    "article": {
     "date": null,
@@ -1644,10 +1666,10 @@ window.CDSG_WEB = {
    "https://www.instagram.com/p/DE4k9X3IpbE",
    "https://fr.linkedin.com/posts/lycee-professionnel-latecoere-istres_classed%C3%A9fense-marinenationale-tonnerre-activity-7513609427095040001-7SAA",
    "https://fr.linkedin.com/posts/lycee-professionnel-latecoere-istres_classed%C3%A9fense-olympiadess%C3%A9curit%C3%A9-fili%C3%A8res%C3%A9curit%C3%A9-activity-7338832833500635136-RsuG",
+   "https://fr.linkedin.com/posts/lycee-professionnel-latecoere-istres_classed%C3%A9fense-policenationale-citoyennet%C3%A9-activity-7327705137383116802-XRtQ",
+   "https://fr.linkedin.com/posts/lycee-professionnel-latecoere-istres_armee-ba125-securite-activity-7288223571057790977-i9F2",
    "https://www.unacita-istres.com/pages/celebration-du-11-novembre-a-istres.html",
-   "https://fr.linkedin.com/posts/lycee-professionnel-latecoere-istres_jeudi-4-juillet-le-lycée-professionnel-activity-7216705506965389315-9Kct",
-   "https://www.facebook.com/baseaerienne125istres/posts/lienarmeenationce-jeudi-4-juillet-une-convention-entre-le-lycée-latecoere-et-la-/917864880377721/",
-   "https://fr.linkedin.com/posts/bureau-des-entreprises-lycée-professionnel-latecoere-istres_vendredi-4-octobre-dans-la-continuité-du-activity-7248990303968182275-irCj"
+   "https://fr.linkedin.com/posts/lycee-professionnel-latecoere-istres_arm%C3%A9e-securite-latecoere-activity-7248990303968182275-VKkU"
   ],
   "photo": {
    "url": "https://astatic.ccmbg.com/www.linternaute.com/img/annuaire_palmareslycees/picto-partage-facebook.jpg",
@@ -1668,7 +1690,7 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-des-metiers-sevigne-gap": {
-  "date": "10/12/2026",
+  "date": "28/12/2026",
   "nb": 6,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/FB1DB2D6-E4CC-4D1A-A44E-A34B93511F24/FB1200/photo-1673721988.jpg",
@@ -3804,8 +3826,8 @@ window.CDSG_WEB = {
   "resume": "Le 11 novembre 2026, les élèves de la classe Défense du collège Jean Jaurès ont participé à la cérémonie commémorative du devoir de mémoire organisée par la commune de Peyrolles‑en‑Provence. En juin 2023, la classe a reçu le 2ᵉ prix d’honneur des Armées Zone Sud. Elle est soutenue par l’un"
  },
  "college-les-garcins-briancon": {
-  "date": "10/12/2026",
-  "nb": 36,
+  "date": "28/12/2026",
+  "nb": 37,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/762D3FE6-FDC0-4973-8ADE-A4AF1415F720/FB1200/photo-1793989579.jpg",
    "source": "https://www.ledauphine.com/societe/2026/11/06/la-classe-defense-se-prepare-pour-le-11-novembre",
@@ -3855,7 +3877,7 @@ window.CDSG_WEB = {
    "https://www.facebook.com/Gendarmeriedeshautesalpes/posts/prise-de-commandement-ccie-brian%C3%A7onpr%C3%A9sentez-armeslors-dune-c%C3%A9r%C3%A9monie-militaire-/941981761304436",
    "https://www.sudeduc05.org/wp-content/uploads/2026/04/tract-militarisation-v3.pdf"
   ],
-  "resume": "La classe défense du collège Les Garcins a repris les cours le 24 septembre 2026 avec une première séance de 16 élèves, encadr"
+  "resume": "Le 16 novembre 2026, la classe défense du collège Les Garcins a organisé un « bar à mémoire » consacré à la Première Guerre mondiale dans le"
  },
  "college-frederic-mistral-rep-port-de-bouc": {
   "date": "23/12/2026",
@@ -4251,15 +4273,15 @@ window.CDSG_WEB = {
   "sources": []
  },
  "college-fernand-leger-berre-l-etang": {
-  "date": "10/12/2026",
-  "resume": "La classe défense du Collège Fernand Léger a récemment organisé une cérémonie de clôture, accompagnée d’interventions et de visites des différents corps de la défense et de la sécurité. Son unique partenaire déclaré est le Groupement de gendarmerie, unité marraine depuis au moins 201",
+  "date": "28/12/2026",
+  "resume": "La classe défense du Collège Fernand Léger a organisé une cérémonie du 11 novembre",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/2014/12/17/_iva9477.jpg",
    "source": "https://www.laprovence.com/article/actualites/3182035/la-nouvelle-carte-de-leducation-prioritaire.html",
    "manuel": false
   },
-  "nb": 9,
-  "derniere_activite": "2025-11",
+  "nb": 10,
+  "derniere_activite": "2026-11-11",
   "derniers": {
    "sortie": {
     "date": null,
@@ -4268,10 +4290,10 @@ window.CDSG_WEB = {
     "source": "https://www.facebook.com/61568331065098/posts/pour-information-une-classe-defense-sur-th%C3%A8me-de-la-d%C3%A9fense-et-de-la-s%C3%A9curit%C3%A9-ci/122168372096611035"
    },
    "ceremonie": {
-    "date": null,
-    "titre": "Clap de fin pour la Classe Défense",
-    "resume": "Une cérémonie de clôture a été organisée pour la Classe Défense du Collège Fernand Léger, labellisée par l'Éducation nationale et les Armées, offrant aux élèves une immersion dans les métiers de la sécurité.",
-    "source": "https://www.facebook.com/villedeberre/posts/securite-%F0%9D%97%96%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%BD-%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%97%B3%F0%9D%97%B6%F0%9D%97%BB-%F0%9D%97%BD%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%B9%F0%9D%97%AE-%F0%9D%97%96%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%80%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%97%F0%9D%97%B2%CC%81%F0%9D%97%B3%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%80%F0%9D%97%B2-%F0%9D%97%B1%F0%9D%98%82-%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%B9%F0%9D%97%B2%CC%80%F0%9D%97%B4%F0%9D%97%B2-%F0%9D%97%99%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%BB%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B1-%F0%9D%97%9F%F0%9D%97%B2%CC%81%F0%9D%97%B4%F0%9D%97%B2%F0%9D%97%BF-jeudi-de/1659196949546467"
+    "date": "2026-11-11",
+    "titre": "Commémoration du 11 novembre",
+    "resume": "Une cérémonie du 11 novembre a été organisée avec les élèves de CM2 de l'école Méret et du Collège Fernand Léger, sous l'égide de l'inspectrice Valérie Fieffé, remerciant Mme Blanchard pour son accompagnement.",
+    "source": "https://fr.linkedin.com/posts/val%C3%A9rie-fieff%C3%A9-65861512a_petitquevilly-dsden76-activity-7526290511393955840-PoR7"
    },
    "convention": {
     "date": "2025-11",
@@ -4293,6 +4315,7 @@ window.CDSG_WEB = {
    }
   },
   "sources": [
+   "https://fr.linkedin.com/posts/val%C3%A9rie-fieff%C3%A9-65861512a_petitquevilly-dsden76-activity-7526290511393955840-PoR7",
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-fernand-leger-13.html",
    "https://www.site.ac-aix-marseille.fr/clg-leger/spip/-PER-13-.html",
    "https://fr.linkedin.com/posts/julien-cuminetto-b391bab5_signature-de-la-convention-entre-la-classe-activity-7244968210540695552-WGLc",

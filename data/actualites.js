@@ -243,6 +243,18 @@ window.CDSG_ACTUS = [
  {
   "date": "2026-11-11",
   "type": "ceremonie",
+  "titre": "Commémoration du 11 novembre",
+  "resume": "Une cérémonie du 11 novembre a été organisée avec les élèves de CM2 de l'école Méret et du Collège Fernand Léger, sous l'égide de l'inspectrice Valérie Fieffé, remerciant Mme Blanchard pour son accompagnement.",
+  "source": "https://fr.linkedin.com/posts/val%C3%A9rie-fieff%C3%A9-65861512a_petitquevilly-dsden76-activity-7526290511393955840-PoR7",
+  "image": null,
+  "site": "fr.linkedin.com (extrait public)",
+  "fiche": "college-fernand-leger-berre-l-etang",
+  "etab": "Collège Fernand Léger",
+  "ville": "Berre-l'Étang"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "ceremonie",
   "titre": "Félicitations du maire de Mallemort",
   "resume": "Le 11 novembre 2026, les élèves ont été félicités par la maire Hélène Gente pour leur engagement citoyen lors de la commémoration à Sainte‑Anne.",
   "source": "https://www.laprovence.com/article/edition-salon/2925249/les-collegiens-se-souviennent-des-martyrs-de-sainte-anne.html",
@@ -275,17 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-stephane-mallarme-marseille-13e",
   "etab": "Collège Stéphane Mallarmé",
   "ville": "Marseille 13e"
- },
- {
-  "date": "2026-11-11",
-  "type": "ceremonie",
-  "titre": "Cérémonie du 11 novembre, Citoyenneté et Devoir de Mémoire",
-  "resume": "Le 11 novembre 2026, les élèves de la classe Défense du collège Jean Jaurès ont pris part à la cérémonie commémorative du devoir de mémoire organisée par la commune de Peyrolles‑en‑Provence.",
-  "source": "https://www.site.ac-aix-marseille.fr/clg-jaures-peyrolles/spip/Ceremonie-du-11-novembre-Citoyennete-et-Devoir-de-Memoire.html",
-  "image": null,
-  "site": "site.ac-aix-marseille.fr",
-  "fiche": "college-jean-jaures-peyrolles-en-provence",
-  "etab": "Collège Jean Jaurès",
-  "ville": "Peyrolles-en-Provence"
  }
 ];
