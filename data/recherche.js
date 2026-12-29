@@ -1817,7 +1817,7 @@ window.CDSG_WEB = {
   ]
  },
  "college-collines-durance-mallemort": {
-  "date": "11/12/2026",
+  "date": "29/12/2026",
   "nb": 10,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2014-06/2014-06-18/20140618_1_2_3_1_1_obj6669670_1.jpg",
@@ -1904,8 +1904,8 @@ window.CDSG_WEB = {
   "resume": "Le 15 mai 2025, la promotion 2024/2025 de la Classe Défense du collège Stéphane Mallarmé a été invitée par Valérie Boyer au Sénat. Depuis 2018, la classe est par"
  },
  "lycee-d-ormesson-chateaurenard": {
-  "date": "12/12/2026",
-  "resume": "La classe défense du lycée Jean d’Ormesson de Châteaurenard a récemment vu la reconduction, pour une année supplémentaire, de l’expérimentation de la tenue unique, confirmée par l’État et la Région le 28 mars 2025. Le même jour, le président de la Région PACA a présenté le projet Agora Défense, citant le lycée comme exemple de tenue unique. La Gendarmerie a été proposée comme unité marraine pour la classe, selon le communiqué du 16 mai 2025.",
+  "date": "29/12/2026",
+  "resume": "La classe défense du lycée Jean d’Ormesson de Châteaurenard a récemment vu la reconduction, pour une année supplémentaire, de l’expérimentation de la tenue unique, confirmée par l’État et la Région PACA le 28 mars 2025. Le même jour, le président de la Région PACA a présenté le projet Agora Défense, citant le lycée comme exemple de tenue unique. En mai 2025, la Gendarmerie a été proposée comme unité marraine de la classe défense.",
   "photo": {
    "url": "https://www.ici.fr/pikapi/images/8d6b5504-accc-4155-93ee-173ce2c669b2/1200x630?webp=false",
    "source": "https://www.ici.fr/emissions/l-invite-de-7h45-d-ici-provence/je-maintiens-la-tenue-unique-au-lycee-d-ormesson-a-chateaurenard-dit-renaud-muselier-6759480",
@@ -2474,7 +2474,7 @@ window.CDSG_WEB = {
   "resume": "Le 19 novembre 2026, le lycée L’Empéri a inauguré sa classe de défense en présence d’élèves, de représentants de l’É"
  },
  "lpp-saint-andre-marseille-16e": {
-  "date": "11/12/2026",
+  "date": "29/12/2026",
   "nb": 2,
   "photo": null,
   "derniere_activite": "2022-08-29",
@@ -2496,7 +2496,7 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.facebook.com/prefetaube/posts/classed%C3%A9fense-une-immersion-au-c%C5%93ur-de-l%C3%A9tat-jeudi-11-juin-charles-no%C3%AFn-sous-pr%C3%A9/1626614756130626"
   ],
-  "resume": "La classe défense du lycée professionnel Pierre‑Paul Saint‑André a officialisé son partenariat le 29 août 2022 en signant une convention avec l’unité marraine du 1er REC. Elle a déjà mené une immersion au cœur des services de l’État le 11 juin 2022, organisée par la préfecture. Aucun prix ou distinction n’est signalé dans les éléments disponibles."
+  "resume": "La classe défense du lycée professionnel Pierre‑Paul Saint‑André a officialisé son partenariat avec l’unité marraine du 1er REC par la signature d’une convention le 29 août 2022. Auparavant, le 11 juin 2022, les élèves ont participé à une immersion au sein des services de l’État organisée par la préfecture. Aucun prix ni distinction n’a été communiqué à ce jour."
  },
  "lp-martin-bret-manosque": {
   "date": "27/12/2026",
@@ -4397,7 +4397,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-alphonse-silve-monteux": {
-  "date": "11/12/2026",
+  "date": "29/12/2026",
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/6B0F49EA-F921-4A2C-8FD2-33DC7CAD8B08/FB1200/photo-1778441283.jpg",
    "source": "https://www.ledauphine.com/societe/2026/05/10/le-comite-de-jumelage-recompense-la-classe-defense-du-college-silve",
@@ -4700,8 +4700,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-ubelka-auriol": {
-  "date": "11/12/2026",
-  "resume": "Le collège Ubelka d’Auriol a pour unité marraine la Légion étrangère, via la Maison du légionnaire d’Auriol. Aucun autre élément d’activité récente, de distinction ou de fait marquant n’est fourni dans les données disponibles.",
+  "date": "29/12/2026",
+  "resume": "Le collège Ubelka d’Auriol est soutenu par la Légion étrangère, qui agit comme unité marraine via la Maison du légionnaire d’Auriol. Aucune activité récente, distinction ou prix n’a été signalé dans les éléments de veille.",
   "nb": 1,
   "sources": [
    "https://www.journaldesfemmes.fr/maman/ecole/college-ubelka/college-0133510V"
