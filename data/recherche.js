@@ -2369,7 +2369,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée Pierre Mendès France a signé en décembre 2024 une convention avec l’unité BA 125 d’"
  },
  "lycee-l-emperi-salon-de-provence": {
-  "date": "27/12/2026",
+  "date": "30/12/2026",
   "nb": 22,
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/06/01/les-laureats-du-concours-ont-ete-recompenses-au-lycee-l-emperi-pour-leur-remarquable-travail-de-rech-1780291849_aa229d79fa1a69e229d79fa1a62329v_.jpg",
@@ -2828,7 +2828,7 @@ window.CDSG_WEB = {
   "resume": "Le 16 octobre 2025, la gendarmerie de Mormoiron est intervenue dans la classe Défense du collège André‑Malraux à Mazan. Le collège a remporté le premier prix du concours Clemenceau 2025, consacré à l’action des policiers et gendarmes auprès de la jeunesse. Il bénéficie d’un partenariat avec le groupement de gendarmerie du Vaucluse (compagnie de Carpentras), la Mission locale et le Psig, qui assurent visites, démonstrations et stages pour les élèves."
  },
  "college-des-hautes-vallees-guillestre": {
-  "date": "12/12/2026",
+  "date": "30/12/2026",
   "nb": 3,
   "photo": null,
   "derniere_activite": "2015-01-22",
@@ -2852,7 +2852,7 @@ window.CDSG_WEB = {
    "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514",
    "https://www.facebook.com/InstitutionSainteMarieRibeauville/videos/port%C3%A9e-par-mme-arnaud-la-classe-d%C3%A9fense-du-coll%C3%A8ge-r%C3%A9unit-vingt-%C3%A9l%C3%A8ves-de-4%E1%B5%89-et-/1308829426903751"
   ],
-  "resume": "La classe défense du Collège des Hautes Vallées (Guillestre) a été présentée dans un post de Réunion la 1ère, où les élèves de 3e sont initiés aux métiers de l’armée. Sous la direction de Mme Arnaud, elle réunit aujourd’hui une vingtaine d’élèves de 4e et 3e autour d’un projet éducatif et citoyen. Depuis 2015, le collège intègre les Journées défense"
+  "resume": "La classe Défense du Collège des Hautes Vallées (Guillestre) intègre les « Journées défense et citoyenneté » au sein du domaine 1 du socle commun (début 2015). Elle a été présentée lors d’un post de réunion, où les élèves de 3e sont initiés aux métiers de l’armée, et est aujourd’hui portée par Mme Arnaud, qui réunit une vingtaine d’élèves de 4e et 3e autour d’un projet éducatif et citoyen. Aucun prix, distinction ou partenariat spécifique n’est mentionné dans les sources disponibles."
  },
  "college-itard-oraison": {
   "date": "27/12/2026",
@@ -3302,7 +3302,7 @@ window.CDSG_WEB = {
   "resume": "Le 13 nov"
  },
  "lycee-joliot-curie-aubagne": {
-  "date": "12/12/2026",
+  "date": "30/12/2026",
   "nb": 0,
   "photo": null,
   "derniere_activite": null,
@@ -3463,7 +3463,7 @@ window.CDSG_WEB = {
   "resume": "Le 13 novembre 2026, la classe défense du collège"
  },
  "lycee-les-alpilles-miramas": {
-  "date": "12/12/2026",
+  "date": "30/12/2026",
   "nb": 1,
   "photo": null,
   "derniere_activite": "2025-10-06",
@@ -3479,7 +3479,7 @@ window.CDSG_WEB = {
   "sources": [
    "https://fr.linkedin.com/posts/sylvie-andre-754a6a263_lyc%C3%A9e-des-m%C3%A9tiers-les-alpilles-miramas-activity-7380925602046062592-vrKR"
   ],
-  "resume": "La classe défense a été lancée le 6 octobre 2025 au lycée des métiers Les Alpilles à Miramas, avec une immersion militaire prévue pour les élèves. Aucun prix, distinction ou partenariat n’est mentionné dans les sources disponibles. Aucun autre fait marquant n’est répertorié à ce jour."
+  "resume": "La classe défense du lycée des métiers Les Alpilles à Miramas a été lancée officiellement le 6 octobre 2025, comme annoncé dans une publication LinkedIn. Cette mise en place inclut une immersion militaire destinée aux élèves du lycée. Aucun prix, distinction ou partenariat supplémentaire n’est mentionné dans les éléments de veille."
  },
  "college-marie-mauron-pertuis": {
   "date": "26/12/2026",
@@ -3724,7 +3724,7 @@ window.CDSG_WEB = {
   "resume": "Le groupe Défense du lycée Pierre‑et‑Louis Poutrain a clôturé son « année d’immersion et de découvertes » le 24 juin 2026, avec notamment la visite du Musée des Troupes de Montagne à Grenoble et l’accueil d’une délégation de la 2ᵉ division. Depuis la signature d’une convention le 11 décembre 2022, le 4ᵉ Rég"
  },
  "college-saint-louis-prive-orange": {
-  "date": "13/12/2026",
+  "date": "30/12/2026",
   "nb": 5,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/E5DB99FE-97B1-4DE3-B47C-059B49E5F38E/FB1200/photo-1788109017.jpg",
@@ -3758,7 +3758,7 @@ window.CDSG_WEB = {
    "https://www.laprovence.com/article/societe/23036480529890/les-eleves-du-college-saint-louis-a-orange-formes-aux-gestes-de-premiers-secours",
    "https://www.zoomdici.fr/actualite/rang-serre-garde-vous-la-classe-defense-de-st-louis-devient-operationnelle"
   ],
-  "resume": "Le 30 août 2026, le collège Saint‑Louis d’Orange a ouvert une classe défense en partenariat avec la Délégation militaire départementale. Le dispositif bénéficie également d’une convention annuelle avec l’Union départementale des sapeurs‑pompiers du Vaucluse pour"
+  "resume": "Le 30 août 2026, le collège Saint‑Louis d’Orange a ouvert une classe défense en partenariat avec la Délégation militaire départementale. Le dispositif bénéficie également d’une convention annuelle avec l’Union départementale des sapeurs‑pompiers du Vaucluse, qui encadre la formation aux gestes qui sauvent. Parmi les faits marquants, les élèves de 3e ont été formés au rang serré, au garde‑à‑vous et à la manipulation du drapeau lors d’une séance pratique au Puy‑en‑Velay le 8 novembre 2023."
  },
  "college-jean-jaures-peyrolles-en-provence": {
   "date": "21/12/2026",
