@@ -2673,7 +2673,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du lycée Saint‑Ex"
  },
  "lycee-professionnel-la-floride-marseille": {
-  "date": "14/12/2026",
+  "date": "31/12/2026",
   "resume": "La classe défense du lycée professionnel La Floride, encadrée par le lieutenant Royer, est parrainée par le 503e Régiment du train. Le 30 septembre 2026, cinq élèves de cette classe",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/09/30/lycee-paul-langevin-martigues-mobilisation-lyceens-blocus-lycee-1790758866_ae0f411fccba6821f411fccba761f4v_.jpg",
@@ -4326,7 +4326,7 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-francois-mitterrand-veynes": {
-  "date": "13/12/2026",
+  "date": "31/12/2026",
   "nb": 4,
   "photo": {
    "url": "https://feminisonslaeronautique.fr/wp-content/uploads/2022/05/ah-gkbqhqyg-2.png",
@@ -4375,7 +4375,7 @@ window.CDSG_WEB = {
    "https://feminisonslaeronautique.fr/portfolio/college-francois-mitterrand-veynes-airbus-helicopters-paca/",
    "https://www.facebook.com/PresseOcean/posts/camarades-de-classe-coll%C3%A8gues-en-alternance-et-amis-alexis-faichaud-et-alban-pig/1614110180724502"
   ],
-  "resume": "Le collège François Mitterrand de Veynes a remporté le 1er prix du concours « Féminisons les métiers de l’aéronautique », organisé avec Airbus Helic"
+  "resume": "En février 2022, le collège François Mitterrand de Veynes a remporté le premier prix du concours « Féminisons les métiers de l’aéronautique », organisé avec Airbus Helicopters. La même"
  },
  "college-philibert-le-puy-sainte-reparade": {
   "date": "15/12/2026",
@@ -4647,15 +4647,15 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-jules-verne-le-pontet": {
-  "date": "13/12/2026",
-  "resume": "<|start|>",
+  "date": "31/12/2026",
+  "resume": "En juillet 2016, le projet « Histoire » des élèves de 3e du Collège Jules Verne a été financé avec le soutien du ministère de la Défense",
   "photo": {
-   "url": "https://i.servimg.com/u/f58/17/51/81/51/100_0210.jpg",
-   "source": "https://www.passionmilitaria.com/t58212-college-jules-vernes-a-avignon-le-pontet",
+   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2016-07/2016-07-14/20160714_1_1_3_1_1_obj12246790_1.jpg",
+   "source": "https://www.laprovence.com/article/edition-vaucluse/4031881/les-3e-de-jules-verne-devoilent-leur-projet-histoire.html",
    "manuel": false
   },
-  "nb": 5,
-  "derniere_activite": "2013-10-11",
+  "nb": 7,
+  "derniere_activite": "2016-07-14",
   "derniers": {
    "distinction": {
     "date": null,
@@ -4668,6 +4668,12 @@ window.CDSG_WEB = {
     "titre": "Visite de l'association des Poilus du Vaucluse",
     "resume": "Les élèves ont visité la Salle F1 où M. Grobon et l’association des Poilus du Vaucluse ont présenté le quotidien des Poilus de 1914‑1918.",
     "source": "https://www.passionmilitaria.com/t58212-college-jules-vernes-a-avignon-le-pontet"
+   },
+   "ceremonie": {
+    "date": "2014",
+    "titre": "Échange interscolaire avec Von Brentano (Hochheim)",
+    "resume": "À l’occasion du centenaire du déclenchement de la Première Guerre mondiale, le collège participe à un échange interscolaire avec le collège Von Brentano de Hochheim en 2014.",
+    "source": "https://www.laprovence.com/article/edition-avignon-grand-avignon/2621632/le-college-jules-verne-recoit-la-medaille-de-la-ville.html"
    },
    "article": {
     "date": "2013-10-11",
@@ -4683,6 +4689,8 @@ window.CDSG_WEB = {
    }
   },
   "sources": [
+   "https://www.laprovence.com/article/edition-vaucluse/4031881/les-3e-de-jules-verne-devoilent-leur-projet-histoire.html",
+   "https://www.laprovence.com/article/edition-avignon-grand-avignon/2621632/le-college-jules-verne-recoit-la-medaille-de-la-ville.html",
    "https://www.passionmilitaria.com/t58212-college-jules-vernes-a-avignon-le-pontet",
    "https://www.facebook.com/legard30/posts/-remise-des-prix-du-concours-national-de-la-r%C3%A9sistance-et-de-la-d%C3%A9portation-cndr/1169062781924930"
   ],
@@ -4828,13 +4836,29 @@ window.CDSG_WEB = {
   "sources": []
  },
  "college-victor-sch-lcher-sainte-cecile-les-vignes": {
-  "date": "13/12/2026",
-  "nb": 0,
+  "date": "31/12/2026",
+  "nb": 2,
   "photo": null,
-  "derniere_activite": null,
-  "derniers": {},
+  "derniere_activite": "2015-11-11",
+  "derniers": {
+   "ceremonie": {
+    "date": "2015-11-11",
+    "titre": "Cérémonie du 11‑novembre",
+    "resume": "Le même jour, 14 élèves du collège Victor‑Schœlcher ont participé à la cérémonie commémorative du 11 novembre 2015, rappelant la Première Guerre mondiale.",
+    "source": "https://www.laprovence.com/article/edition-grand-vaucluse/3659147/un-spectacle-monte-et-presente-par-les-collegiens.html"
+   },
+   "projet": {
+    "date": "2015-11-10",
+    "titre": "Saisons de guerre",
+    "resume": "Quatorze collégiens du Victor‑Schœlcher ont monté et présenté le 10 novembre 2015 le spectacle « Saisons de guerre », lecture théâtralisée de lettres de poilus avec reconstitution d’une tranchée.",
+    "source": "https://www.laprovence.com/article/edition-grand-vaucluse/3659147/un-spectacle-monte-et-presente-par-les-collegiens.html"
+   }
+  },
   "distinctions": [],
-  "sources": []
+  "sources": [
+   "https://www.laprovence.com/article/edition-grand-vaucluse/3659147/un-spectacle-monte-et-presente-par-les-collegiens.html"
+  ],
+  "resume": "Le 10 novembre 2015, la classe défense du collège Victor‑Schœlcher a présenté le spectacle « Saisons de guerre », une lecture théâtralisée de lettres de poilus avec reconstitution d’une tranchée. Le lendemain, le 11 novembre, quatorze élèves ont participé à la cérémonie commémorative du 11‑novembre. Aucun prix, distinction ou partenariat n’est mentionné dans les éléments de veille."
  },
  "lycee-paul-langevin-martigues": {
   "date": "16/12/2026",
@@ -4884,16 +4908,22 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-joseph-vernet-avignon": {
-  "date": "13/12/2026",
-  "resume": "La convention de la classe défense du Collège Joseph Vernet est prête depuis octobre 2026. L’unité marraine de la classe est le DMD 84, qui souhaite notamment une frégate de Toulon. Une vidéo de Réunion la 1ère montre les élèves de 3e du collège formés aux métiers de l’armée.",
+  "date": "31/12/2026",
+  "resume": "La convention de la classe défense du Collège Joseph Vernet est prête depuis octobre 2026. L’unité marraine de la classe est le DMD 84, qui souhaite obtenir une frégate de Toulon comme partenaire. Le collège a déjà réalisé, le 22 mars 2018, un exercice de simulation d’attentat mobilisant police, gendarmer",
   "photo": {
-   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2025/07/15/avignon-festival-off-radio-broutage-au-college-vernet-avec-les-acteurs-sebastien-bouchet-et-sylvain-1752598842_b7f2efd692786abf2efd692787ff2ev_.jpg",
-   "source": "https://www.journaldesfemmes.fr/maman/ecole/college-joseph-vernet/college-0840697B",
+   "url": "https://cdn-s-www.ledauphine.com/images/217521F8-5925-43C7-912D-C2DCBAA4B69F/FB1200/photo-1521716214.jpg",
+   "source": "https://www.ledauphine.com/vaucluse/2018/03/22/simulation-d-attentat-au-college-vernet",
    "manuel": false
   },
-  "nb": 4,
+  "nb": 5,
   "derniere_activite": "2026-10",
   "derniers": {
+   "sortie": {
+    "date": "2018-03-22",
+    "titre": "Simulation d’attentat au collège Vernet",
+    "resume": "Le 22 mars 2018, le collège Joseph Vernet d’Avignon a été le théâtre d’un exercice de sécurité simulant une attaque terroriste, avec la participation de la police, de la gendarmerie, des forces d’intervention spécialisées, des sapeurs‑pompiers et du Samu, mobilisant plus de 200 personnes.",
+    "source": "https://www.ledauphine.com/vaucluse/2018/03/22/simulation-d-attentat-au-college-vernet"
+   },
    "convention": {
     "date": "2026-10",
     "titre": "Convention de la classe défense",
@@ -4910,6 +4940,7 @@ window.CDSG_WEB = {
   "sources": [
    "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-joseph-vernet-84.html",
    "https://www.journaldesfemmes.fr/maman/ecole/college-joseph-vernet/college-0840697B",
+   "https://www.ledauphine.com/vaucluse/2018/03/22/simulation-d-attentat-au-college-vernet",
    "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514"
   ],
   "distinctions": []

@@ -1,6 +1,29 @@
 {
  "fiche": "college-victor-sch-lcher-sainte-cecile-les-vignes",
- "elements": [],
+ "elements": [
+  {
+   "type": "ceremonie",
+   "date": "2015-11-11",
+   "titre": "Cérémonie du 11‑novembre",
+   "extrait": "Au collège Victor Schoelcher, 14 élèves se sont mobilisés pour cette cérémonie du 11-Novembre.",
+   "resume": "Le même jour, 14 élèves du collège Victor‑Schœlcher ont participé à la cérémonie commémorative du 11 novembre 2015, rappelant la Première Guerre mondiale.",
+   "source": "https://www.laprovence.com/article/edition-grand-vaucluse/3659147/un-spectacle-monte-et-presente-par-les-collegiens.html",
+   "page": "Un spectacle monté et présenté par les collégiens",
+   "site": "laprovence.com",
+   "trouve_le": "2026-12-31"
+  },
+  {
+   "type": "projet",
+   "date": "2015-11-10",
+   "titre": "Saisons de guerre",
+   "extrait": "Ce spectacle, nommé \"Saisons de guerre\", consiste en une lecture de lettres de poilus théâtralisée.",
+   "resume": "Quatorze collégiens du Victor‑Schœlcher ont monté et présenté le 10 novembre 2015 le spectacle « Saisons de guerre », lecture théâtralisée de lettres de poilus avec reconstitution d’une tranchée.",
+   "source": "https://www.laprovence.com/article/edition-grand-vaucluse/3659147/un-spectacle-monte-et-presente-par-les-collegiens.html",
+   "page": "Un spectacle monté et présenté par les collégiens",
+   "site": "laprovence.com",
+   "trouve_le": "2026-12-31"
+  }
+ ],
  "recherches": [
   {
    "date": "2026-11-11",
@@ -16,24 +39,41 @@
    "date": "2026-12-13",
    "pages": 15,
    "nouveaux": 0
+  },
+  {
+   "date": "2026-12-31",
+   "pages": 25,
+   "nouveaux": 2
   }
  ],
  "exclus": [],
  "pages_lues": [
+  "https://annuaire-education.fr/etablissement/sainte-cecile-les-vignes/college-victor-schoelcher/0841099N.html",
   "https://annuaire-entreprises.data.gouv.fr/etablissement/19840921100010",
   "https://assoce.fr/departement/84/VAUCLUSE/commune/84106/Sainte-C%C3%A9cile-les-Vignes",
+  "https://blogacabdx.ac-bordeaux.fr/plspt/2022/05/04/college-victor-schoelcher/",
+  "https://clg-victor-schoelcher.eta.ac-guyane.fr/La-Classe-Defense-et-Securite-Globale-du-College-Victor-Schoelcher-Annee-2020.html",
   "https://clg-victor-schoelcher.eta.ac-guyane.fr/La-Classe-Defense-et-Securite-Globale-du-College-Victor-Schoelcher-commemore-la.html",
   "https://college-lycee.com/college-victor-schoelcher/Sainte-Cecile-les-Vignes-0841099N",
+  "https://fr.linkedin.com/posts/campus-industriedufutur_coll%C3%A8gevictorschoelcher-activity-7175890755272495104-j2U6",
+  "https://fr.linkedin.com/posts/forindustrie_forindustrie-luniversextraordinaire-industrie-activity-7176261248005644289-bcz_",
+  "https://la1ere.franceinfo.fr/guyane/armistice-du-11-novembre-retour-en-image-sur-l-hommage-rendu-a-kourou-1152184.html",
+  "https://la1ere.franceinfo.fr/societe/commemorations?page=2&r=guyane",
   "https://ledauphine.com/d/decouvrez-les-meilleurs-colleges-de-votre-departement-0c0720da-7b33-4bd2-839a-cb2e74e3b521",
   "https://ledauphine.com/education/2024/03/20/victor-schoelcher-a-sainte-cecile-les-vignes-premier-grace-un-bon-climat-de-travail",
   "https://presseagence.fr/sainte-cecile-les-vignes-nos-lisieres-ordinaires-jeudi-21-mai",
   "https://sparkable.cc/profile/gsertier.bsky.social",
   "https://www.ac-besancon.fr/la-memoire-de-l-esclavage-au-college-victor-schoelcher-de-champagney-124535",
+  "https://www.cheminsdememoire.gouv.fr/fr/enseignement-secondaire",
   "https://www.codes84.fr/actions/alimentation/la-sante-dans-ton-assiette--a-toi-de-jouer--les-oeuvres-du-concours-2015-2016/les-films-realises/college-victor-schoelcher-sainte-cecile-les-vignes",
   "https://www.colsbleus.defense.gouv.fr/fr/camille-mortenol-le-hussard-noir-de-la-republique",
   "https://www.colsbleus.defense.gouv.fr/sites/default/files/2018-12/archive_971_31dec66.pdf",
+  "https://www.colsbleus.defense.gouv.fr/sites/default/files/2018-12/archive_977_11feb67.pdf",
   "https://www.defense.gouv.fr/gendarmerie",
+  "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
   "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
+  "https://www.estrepublicain.fr/education/2024/07/13/des-eleves-du-college-mis-a-l-honneur",
+  "https://www.estrepublicain.fr/education/2024/10/25/le-brevet-couronnement-d-un-an-de-travail-pour-les-collegiens",
   "https://www.facebook.com/Blangysurbresle/videos/ce-matin-les-%C3%A9l%C3%A8ves-du-coll%C3%A8ge-du-campigny-se-sont-r%C3%A9unis-pour-comm%C3%A9morer-larmis/1089687904072194",
   "https://www.facebook.com/CentreDramatiqueDesVillages/videos/-d%C3%A9lib%C3%A9ration-du-prix-godot-2026-coll%C3%A8ge-victor-sch%C5%93lcher-commune-de-sainte-c%C3%A9ci/858140317270923",
   "https://www.facebook.com/CentreDramatiqueDesVillages/videos/d%C3%A9lib%C3%A9ration-du-prix-godot-2026-coll%C3%A8ge-victor-sch%C5%93lcher-commune-de-sainte-c%C3%A9cil/858140317270923",
@@ -61,8 +101,11 @@
   "https://www.instagram.com/p/DFqkRY4C8OT/?hl=am-et",
   "https://www.kananas.com/association/list/Provence-Alpes-Cote+d%27Azur/84/Sainte-C%C3%83%C2%A9cile-les-Vignes",
   "https://www.laprovence.com/archives/2025-11-22",
+  "https://www.laprovence.com/article/economie/1016551835873514/le-college-victor-schoelcher-sera-en-greve-des-la-rentree-2025-pour-dire-non-a-la-suppression-dune-classe",
   "https://www.laprovence.com/article/ecoplanete/2207944708571315/letablissement-schoelcher-premier-college-a-adopter-la-vegetalisation-dans-le-vaucluse",
+  "https://www.laprovence.com/article/edition-grand-vaucluse/3659147/un-spectacle-monte-et-presente-par-les-collegiens.html",
   "https://www.laprovence.com/article/edition-haut-vaucluse/1940451/sainte-cecile-les-vignes-le-college-un-argument-pour-les-nouveaux-residents.html",
+  "https://www.laprovence.com/article/edition-vaucluse/4458549/le-college-schoelcher-ouvert-sur-leurope.html",
   "https://www.laprovence.com/article/edition-vaucluse/4513921/le-college-victor-schoelcher-a-10-ans-et-des-atouts-manifestes.html",
   "https://www.laprovence.com/article/region/45662487152330/a-carpenytras-le-college-raspail-a-teste-les-cours-en-visio",
   "https://www.laprovence.com/article/societe/12320767069811/a-sainte-cecile-les-vignes-quatre-classes-du-college-schoelcher-sont-privees-de-prof-de-francais-depuis-la-rentree",
@@ -70,10 +113,14 @@
   "https://www.ledauphine.com/archives/2021/07-06",
   "https://www.ledauphine.com/education/2023/07/26/college-la-defense-de-la-biodiversite-un-projet-federateur-au-college",
   "https://www.ledauphine.com/education/2023/11/11/le-college-victor-schoelcher-lutte-contre-le-harcelement-scolaire",
+  "https://www.ledauphine.com/education/2024/03/20/victor-schoelcher-a-sainte-cecile-les-vignes-premier-grace-un-bon-climat-de-travail",
+  "https://www.ledauphine.com/education/2024/03/21/v-schoelcher-la-classe-4e-1-recoit-un-prix-national-du-recteur-de-l-academie",
+  "https://www.ledauphine.com/education/2024/06/17/le-college-recoit-le-label-e3d",
   "https://www.ledauphine.com/education/2024/11/19/college-schoelcher-les-personnels-d-entretien-et-de-cuisine-inquiets",
   "https://www.ledauphine.com/education/2025/09/01/blocus-et-greve-du-corps-enseignant-repoussent-la-rentree-des-collegiens",
   "https://www.ledauphine.com/education/2025/09/11/alexandre-hirsch-nouveau-principal-du-college-victor-schoelcher",
   "https://www.ledauphine.com/education/2025/11/06/une-gestion-en-equipe-au-college-victor-schoelcher",
+  "https://www.ledauphine.com/education/2025/12/20/v-schoelcher-trois-filles-honorees-lors-de-la-remise-des-brevets",
   "https://www.ledauphine.com/vaucluse/2017/09/09/la-reussite-pour-tous-au-college-schoelcher",
   "https://www.letudiant.fr/college/annuaire-des-colleges/fiche/college-sainte-cecile-les-vignes-84.html",
   "https://www.memoiredeshommes.defense.gouv.fr/musees-collections-mecenat-2/focus-collections/le-bureau-schoelcher-de-lhotel-de-la-marine",
@@ -83,8 +130,15 @@
   "https://www.sainte-cecile.org/images/gazettes/pdf/santo-ceio-gazette-108-janvier-2017-bd.pdf",
   "https://www.sainte-cecile.org/services-aux-familles/college-victor-schoelcher-de-sainte-cecile-les-vignes.html",
   "https://www.servicehistorique.sga.defense.gouv.fr/en/node/1495220",
+  "https://www.servicehistorique.sga.defense.gouv.fr/recherche-par-le-cadre-de-classement",
   "https://www.site.ac-aix-marseille.fr/reseau-hautvaucluse/",
-  "https://www.site.ac-aix-marseille.fr/reseau-hautvaucluse/spip/College-Victor-Schoelcher.html"
+  "https://www.site.ac-aix-marseille.fr/reseau-hautvaucluse/spip/College-Victor-Schoelcher.html",
+  "https://www.terre.defense.gouv.fr/sites/default/files/amscc/Livret%20d%27accueil%20AMSCC%202025.pdf",
+  "https://www.vaucluse.gouv.fr/Actions-de-l-Etat/Collectivites-territoriales/Service-des-relations-avec-les-collectivites-territoriales/Vie-des-collectivites-territoriales/Affaires-scolaires",
+  "https://www.vaucluse.gouv.fr/Actions-de-l-Etat/Education-et-formation",
+  "https://www.vaucluse.gouv.fr/Actions-de-l-Etat/Securite/Risques-majeurs/L-information-du-public-sur-les-risques-majeurs/Information-Acquereurs-Locataires-IAL/Documents-communaux/SAINTE-CECILE-LES-VIGNES",
+  "https://www.vaucluse.gouv.fr/index.php/Actions-de-l-Etat/Education-et-formation/Education/Carte-scolaire-2025"
  ],
- "etablissement": "Collège Victor Schœlcher (Sainte-Cécile-les-Vignes)"
+ "etablissement": "Collège Victor Schœlcher (Sainte-Cécile-les-Vignes)",
+ "referents_cites": "Madame Ferré, Monsieur Martin, Madame Raynaud, Monsieur Rémy"
 }
