@@ -210,19 +210,30 @@
    "date": "2026-12-14",
    "pages": 12,
    "nouveaux": 0
+  },
+  {
+   "date": "2027-01-01",
+   "pages": 14,
+   "nouveaux": 0
   }
  ],
  "exclus": [],
  "pages_lues": [
+  "http://www.laprovence.com/article/societe/6252171464680814/des-eleves-du-college-alphonse-daudet-a-carpentras-participent-a-des-ateliers-au-tribunal",
   "https://annuaire-education.fr/etablissement/carpentras/college-alphonse-daudet/0840761W.html",
   "https://college-lycee.com/College-Alphonse-Daudet/Carpentras-0840761W",
   "https://www.carpentras.fr/actualites/retour-sur-la-ceremonie-du-8-mai.html",
   "https://www.cheminsdememoire.gouv.fr/fr/enseignement-secondaire",
   "https://www.clg-alphonse-daudet-06.ac-nice.fr/",
+  "https://www.clg-alphonse-daudet-06.ac-nice.fr/les-classes-a-projets",
   "https://www.clg-alphonse-daudet-06.ac-nice.fr/les-classes-a-projets/classe-citoyennete-securite-defense",
   "https://www.clg-alphonse-daudet-06.ac-nice.fr/les-classes-a-projets/classe-citoyennete-securite-defense/",
   "https://www.codes84.fr/actions/alimentation/la-sante-dans-ton-assiette--a-toi-de-jouer--les-oeuvres-du-concours-2015-2016/les-films-realises/college-alphonse-daudet-carpentras",
   "https://www.defense.gouv.fr/gendarmerie",
+  "https://www.defense.gouv.fr/sga/au-service-agents/soutien-vie-familiale/plan-famille/inscriptions-scolaires",
+  "https://www.defense.gouv.fr/sites/default/files/sga/Les%20familles%20des%20classes%20de%20d%C3%A9fense%20partie%201.pdf",
+  "https://www.defense.gouv.fr/sites/default/files/sga/classes_defense_en_action_20221014.pdf",
+  "https://www.dircam.dsae.defense.gouv.fr/images/Stories/Doc/AVUE/avue_orange_caritat_lfmo.pdf",
   "https://www.education.gouv.fr/ivac/2022/0830182x/college-alphonse-daudet",
   "https://www.facebook.com/Carpentras/posts/-carpentras-comm%C3%A9more-larmistice-du-11-novembre-1918-la-ville-vous-propose-une-j/1188531086839809/",
   "https://www.facebook.com/Carpentras/posts/-ce-dimanche-8-mai-2022-la-ville-de-carpentras-a-honor%C3%A9-la-m%C3%A9moire-des-acteurs-d/10158864650940914/",
@@ -233,7 +244,9 @@
   "https://www.facebook.com/FranceBleuVaucluse/posts/au-collège-daudet-de-carpentras-certains-élèves-de-4e-rêvent-de-sengager-sous-lu/10157166443608831/",
   "https://www.facebook.com/LaProvenceVaucluse/videos/vaucluse-une-rentr%C3%A9e-scolaire-avec-protocole-sanitaire-renforc%C3%A9-pour-les-30-000-/237542758145260",
   "https://www.facebook.com/armeeszne/posts/-c%C3%A9r%C3%A9monie-de-remise-du-prix-arm%C3%A9es-jeunest-et-des-certificats-d%C3%A9fense-le-4-juin/1115628900589426",
+  "https://www.facebook.com/groups/vaucluseautrefois/posts/7210108962379402",
   "https://www.facebook.com/laprovence/posts/les-%C3%A9l%C3%A8ves-de-troisi%C3%A8me-du-coll%C3%A8ge-daudet-%C3%A0-carpentras-pr%C3%A9parent-les-%C3%A9preuves-du/1365767845594376",
+  "https://www.facebook.com/prefet84/posts/%EF%B8%8F%EF%B8%8F%EF%B8%8F-le-coll%C3%A8ge-alphonse-daudet-de-carpentras-sera-ferm%C3%A9-lundi-22-juin-suite-%C3%A0-la/1149884098719847",
   "https://www.facebook.com/tarasconenprovence/posts/le-lyc%C3%A9e-alphonse-daudet-remporte-le-1er-prix-du-concours-acad%C3%A9mique-de-proven%C3%A7a/10161094976289388/",
   "https://www.google.com/goto?url=CAES0QEBxCJF1-eh0uYVXwwO4-8QgtxyZMLDJjFgSF_2XTUBqOdkjiI_kzGMM4N6ud8BIVigd_MhF5T7_RtlhnGZFUrgiDrh1iSJ3fM3Cq3Gwgqya5agDwvFYPMIDLCAlQJPFGLM6HDT42G1B7Xnd3E_jYW6NtJ91JaYlzflCfuN-917gYit64gr7H0YP6k2W1kuI02nwy9rM1kT_7qJkSNFcLpBH2_nunYOUcSd9pjFcNZZU1pB_bCPEu3kG77h94jfwUHdpsp8G1YMirSA4KZT78EQCA&gsessionid=kSVIVVLQycLvWexXQde-CaPh1lLa5YkmzYQfEcSdzSaqYNlEBUX6AQ",
   "https://www.google.com/goto?url=CAES0gEBxCJF1_bEJ3i1llJFLoHa4cizurKSQpgM-27XyPAtSLuT3haChQWDvlMqD281F4ONx7ar2p04cZ7wkv4xPPCPrz2lOYm-ESKsm2s69Mv5M4tRXzLkMaV9elg5zkuTOJXCsS_V6Djm7aHRiDiIlAOZRoBhc2zXfnFoh1cKoMuZKyFC3DJKWCm_W9TorSgTZbnwcfwI88DfywXExCsZy-6kRYk7-qQQgRSZgs96WKVnbuiYjuVtD9-T89Mrfpz23kV8NgQz95jPZ44KmDFQFMsSccI&gsessionid=tCpWfdZ4HgayBTx540Pqr-OxTFOv3YMrop7bSU_Ltg3zzRzZIin3fQ",
@@ -285,7 +298,13 @@
   "https://www.site.ac-aix-marseille.fr/clg-daudet-carpentras/spip",
   "https://www.site.ac-aix-marseille.fr/clg-daudet-carpentras/spip/",
   "https://www.site.ac-aix-marseille.fr/clg-daudet-carpentras/spip/-Education-Musicale-.html",
-  "https://www.site.ac-aix-marseille.fr/clg-daudet-carpentras/spip/spip.php?page=plan&tri_arts=date"
+  "https://www.site.ac-aix-marseille.fr/clg-daudet-carpentras/spip/spip.php?page=plan&tri_arts=date",
+  "https://www.terre.defense.gouv.fr/lyceedefenseterre/modalites-dinscription-au-college",
+  "https://www.vaucluse.gouv.fr/Actualites/Salle-de-presse/Communiques-de-Presse/2026/Octobre/Bilan-sur-les-mobilisations-du-1er-octobre-2026-en-Vaucluse",
+  "https://www.vaucluse.gouv.fr/contenu/telechargement/20531/157216/file/recueil-84-2021-123-recueil-des-actes-administratifs-special-2.pdf",
+  "https://www.vaucluse.gouv.fr/contenu/telechargement/29450/227091/file/recueil-84-2024-034-recueil-des-actes-administratifs-29%20f%C3%A9vrier%202024.pdf",
+  "https://www.vaucluse.gouv.fr/contenu/telechargement/35231/267660/file/recueil-84-2025-117-recueil-des-actes-administratifs%20du%2022%20ao%c3%bbt%202025.pdf",
+  "https://www.vaucluse.gouv.fr/index.php/contenu/telechargement/39219/297086/file/recueil-84-2026-162-recueil-des-actes-administratifs-special%20du%2002%20octobre%202026pdf.pdf"
  ],
  "etablissement": "Collège Alphonse Daudet (Carpentras)",
  "referents_cites": "M. Chesnel"

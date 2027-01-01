@@ -3036,8 +3036,8 @@ window.CDSG_WEB = {
   "resume": "En mars 2026, le Collège Chape a signé une convention de classe défense et une convention de partenariat pour son atelier défense avec le BRF Jacques Chevallier, brigade de fusiliers marins de la base navale de Toulon, qui constitue son unité marraine. Aucun prix ou distinction n’est mentionné dans les éléments de veille. Le BRF Jacques Chevallier reste le principal partenaire de la classe défense"
  },
  "college-alphonse-daudet-carpentras": {
-  "date": "14/12/2026",
-  "resume": "En avril 2026, la classe Défense du collège Alphonse‑Daudet a participé au premier forum des métiers, réunissant 38 intervenants dont des représentants du",
+  "date": "01/01/2027",
+  "resume": "La classe Défense du collège Alphonse‑Daudet a organisé son premier forum des métiers le 1 avril 2026, réunissant 38 intervenants dont des représentants du ministère de la Défense",
   "photo": {
    "url": "https://www.ici.fr/pikapi/images/62e54915-9e31-42c7-adc0-ea4bb2b6fbf3/1200x630?webp=false",
    "source": "https://www.ici.fr/infos/education/une-classe-defense-au-college-de-carpentras-pour-apprendre-les-valeurs-de-la-republique-1581610385",
@@ -3530,20 +3530,32 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Marie‑Mauron (Pertuis) a effectué le 1 décembre 2026 une sortie au musée de l’Artillerie de Draguignan et au cimetière américain, en compagnie du dispositif ULIS. Elle est parrainée par le CIRFA d"
  },
  "college-de-la-batie-neuve-la-batie-neuve": {
-  "date": "14/12/2026",
-  "nb": 2,
+  "date": "01/01/2027",
+  "nb": 6,
   "photo": {
    "url": "https://cdn-s-www.ledauphine.com/images/0A7CC40B-4EB9-41DD-A510-C9331800A2F9/FB1200/photo-1647004053.jpg",
    "source": "https://www.ledauphine.com/defense-guerre-conflit/2022/03/11/les-collegiens-se-mobilisent-pour-l-ukraine",
    "manuel": false
   },
-  "derniere_activite": "2026-10-01",
+  "derniere_activite": "2026-11-12",
   "derniers": {
    "distinction": {
     "date": "2026-10-01",
     "titre": "Prix du Concours national de la Résistance et de la Déportation – catégorie Collège",
     "resume": "Manon Goetz, élève du collège Simone Veil de La Bâtie‑Neuve, a reçu un prix du CNRD 2025‑2026 dans la catégorie Collège – rédaction d’un devoir individuel.",
     "source": "https://eduscol.education.gouv.fr/sites/default/files/document/palmares-du-concours-national-de-la-resistance-et-de-la-deportation-2025-2026pdf-130150.pdf"
+   },
+   "sortie": {
+    "date": "2026-11-12",
+    "titre": "Visite de la BTA de Sablé‑sur‑Sarthe",
+    "resume": "Le 12 novembre 2026, les élèves de la classe Sécurité‑Défense du collège Simone Veil ont été accueillis à la BTA de Sablé‑sur‑Sarthe pour une immersion dans le métier de gendarme.",
+    "source": "https://www.facebook.com/GendarmerieDeLaSarthe"
+   },
+   "ceremonie": {
+    "date": "2026-11-12",
+    "titre": "Cérémonie des couleurs",
+    "resume": "Lors de la même journée, les élèves ont participé à une cérémonie des couleurs, soulignant les valeurs républicaines.",
+    "source": "https://www.facebook.com/GendarmerieDeLaSarthe"
    },
    "article": {
     "date": "2022-03-11",
@@ -3565,10 +3577,12 @@ window.CDSG_WEB = {
    }
   ],
   "sources": [
+   "https://www.facebook.com/GendarmerieDeLaSarthe",
+   "https://www.hautes-alpes.gouv.fr/index.php/layout/set/print/Actions-de-l-Etat/Jeunesse.-sports-et-vie-associative/Engagement-des-Jeunes/Remise-de-chasubles-cadets-de-la-securite-civile-du-05-11-2026-a-10h30-au-SDIS",
    "https://eduscol.education.gouv.fr/sites/default/files/document/palmares-du-concours-national-de-la-resistance-et-de-la-deportation-2025-2026pdf-130150.pdf",
    "https://www.ledauphine.com/defense-guerre-conflit/2022/03/11/les-collegiens-se-mobilisent-pour-l-ukraine"
   ],
-  "resume": "En octobre 2026, la classe défense du collège Simone‑Veil a été distinguée lorsque Manon Goetz a reçu le prix du Concours national de la Résistance et de la Déportation (catégorie collège) pour son devoir individuel. Cette reconnaissance suit une mobilisation en mars 202"
+  "resume": "Le 12 novembre 2026, les élèves de la classe Sécurité‑Défense du collège Simone Veil ont été accueillis à la BTA de Sablé‑sur‑Sarthe pour une immersion dans le métier de gendarme, puis ont participé à une cérémonie des couleurs. Manon Goetz a reçu le prix du Concours national de la Résistance et de la Déportation (catégorie Collège) le 1 octobre 2026 pour son devoir individuel. Les partenaires de la classe incluent la BTA de Sablé‑sur‑Sarthe, le SDIS des Hautes‑Alpes (remise de chasubles le 5 novembre 2026) et le centre de secours local."
  },
  "college-grande-bastide-marseille-9e": {
   "date": "27/12/2026",
@@ -3920,7 +3934,7 @@ window.CDSG_WEB = {
   "resume": "La classe défense du collège Frédéric Mistral a signé en juin 2026 une"
  },
  "eboli-jas-de-bouffan-aix-en-provence": {
-  "date": "14/12/2026",
+  "date": "01/01/2027",
   "nb": 3,
   "photo": null,
   "derniere_activite": "2022-02-15",
@@ -3937,7 +3951,7 @@ window.CDSG_WEB = {
    "https://www.defense.gouv.fr/sga/au-service-nation-du-public/jeunesse/vous-avez-entre-13-18-ans/lycees-militaires-defense",
    "https://www.site.ac-aix-marseille.fr/clg-jasdebouffan/spip/"
   ],
-  "resume": "En 2022, le Collège Muriel Hurtis (Jas de Bouffan) à Aix‑en‑Provence a été identifié comme l’un des six établissements de la Défense répertoriés par le ministère des Armées. Il participe depuis 2018 au « plan lycées », visant à élargir l’offre de formation, rénover les infrastructures et renforcer l’excellence comportementale. Une réunion d’information a récemment été organisée pour la classe des cadets de la sécurité, témoignant d’une activité continue de sensibilisation et de recrutement."
+  "resume": "La classe des cadets de la sécurité du collège Muriel Hurtis a organisé récemment une réunion d’information pour les élèves. Elle s’inscrit dans le cadre du lycée militaire d’Aix‑en‑Provence, l’un des six établissements de la Défense répertoriés par le ministère des Armées, et participe au « plan lycées » lancé en 2018 visant à élargir l’offre de formation et à rénover les infrastructures. Aucun prix ou distinction n’est mentionné dans les éléments fournis."
  },
  "college-du-pays-de-sault-sault": {
   "date": "24/12/2026",
@@ -4453,8 +4467,8 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-mediterranee-la-ciotat": {
-  "date": "14/12/2026",
-  "resume": "La classe défense du lycée Méditerranée à La Ciotat est en cours de finalisation d’une convention prévue pour juin 2026. Son unité marraine est le Groupe de plongeurs démineurs de la Méditerranée. Il s’agit de la toute première classe défense du lycée, mise en place après une année de préparation et accompagnée d’un par",
+  "date": "01/01/2027",
+  "resume": "La classe défense du lycée Méditerranée (La Ciotat) est en cours de finalisation, la convention étant en discussion depuis juin 2026. Elle bénéficie du parrainage du Groupe de plongeurs démineurs de la Méditerranée, désigné comme unité marraine en avril 2025. Cette initiative constitue la première classe défense du lycée, mise en place après une année de préparation.",
   "photo": {
    "url": "https://www.upsti.fr/static/fav/mstile-310x310.png",
    "source": "https://www.site.ac-aix-marseille.fr/lyc-mediterranee/spip/Non-Au-Harcelement.html",
@@ -4621,8 +4635,8 @@ window.CDSG_WEB = {
   ]
  },
  "college-auguste-renoir-marseille": {
-  "date": "15/12/2026",
-  "resume": "La classe Défense du collège Auguste Renoir a participé le 19 septembre 2025 au Forum des métiers de la Défense et de la sécurité à la Place Bargemon‑Hôtel de Ville, où les élèves ont rencontré la brigade maritime, l’école des Porte‑Drapeaux et d’autres acteurs du secteur. Elle a également effectué une visite de la base aérienne 701, encadrée par VUIDOT G. Le projet « écrivains de guerre », porté par la classe, bénéficie du soutien du BMPM et du Souvenir Français.",
+  "date": "01/01/2027",
+  "resume": "La classe Défense du collège Auguste Renoir a participé le 19 septembre 2025 au Forum des métiers de la Défense et de la sécurité à la Place Bargemon‑Hôtel de Ville, où les élèves ont rencontré la brigade maritime, l’école des Porte‑Drapeaux et d’autres acteurs de la sécurité. Elle a également effectué une visite de la base aérienne 701, encadrée par VUIDOT G. Le projet « écrivains de guerre », auquel la classe contribue, est soutenu par le",
   "nb": 4,
   "derniere_activite": "2025-09-19",
   "derniers": {

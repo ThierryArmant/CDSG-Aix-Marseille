@@ -230,6 +230,30 @@ window.CDSG_ACTUS = [
  },
  {
   "date": "2026-11-12",
+  "type": "sortie",
+  "titre": "Visite de la BTA de Sablé‑sur‑Sarthe",
+  "resume": "Le 12 novembre 2026, les élèves de la classe Sécurité‑Défense du collège Simone Veil ont été accueillis à la BTA de Sablé‑sur‑Sarthe pour une immersion dans le métier de gendarme.",
+  "source": "https://www.facebook.com/GendarmerieDeLaSarthe",
+  "image": null,
+  "site": "facebook.com (extrait public)",
+  "fiche": "college-de-la-batie-neuve-la-batie-neuve",
+  "etab": "Collège Simone Veil",
+  "ville": "La Bâtie-Neuve"
+ },
+ {
+  "date": "2026-11-12",
+  "type": "ceremonie",
+  "titre": "Cérémonie des couleurs",
+  "resume": "Lors de la même journée, les élèves ont participé à une cérémonie des couleurs, soulignant les valeurs républicaines.",
+  "source": "https://www.facebook.com/GendarmerieDeLaSarthe",
+  "image": null,
+  "site": "facebook.com (extrait public)",
+  "fiche": "college-de-la-batie-neuve-la-batie-neuve",
+  "etab": "Collège Simone Veil",
+  "ville": "La Bâtie-Neuve"
+ },
+ {
+  "date": "2026-11-12",
   "type": "ceremonie",
   "titre": "Cérémonie du 11 novembre",
   "resume": "Les élèves de 3e de la Classe Défense du lycée Saint‑Joseph (Gap) ont assisté, le 11 novembre 2026, à la cérémonie de commémoration nationale à Capbreton.",
@@ -263,29 +287,5 @@ window.CDSG_ACTUS = [
   "fiche": "college-collines-durance-mallemort",
   "etab": "Collège Collines Durance",
   "ville": "Mallemort"
- },
- {
-  "date": "2026-11-11",
-  "type": "ceremonie",
-  "titre": "Commémoration du 11 novembre à Sainte‑Anne",
-  "resume": "Les élèves de la classe de 3e ont participé à la cérémonie du 11 novembre 2026 sur le plateau de Manivert, en hommage aux résistants.",
-  "source": "https://www.laprovence.com/article/edition-salon/2925249/les-collegiens-se-souviennent-des-martyrs-de-sainte-anne.html",
-  "image": null,
-  "site": "laprovence.com",
-  "fiche": "college-collines-durance-mallemort",
-  "etab": "Collège Collines Durance",
-  "ville": "Mallemort"
- },
- {
-  "date": "2026-11-11",
-  "type": "ceremonie",
-  "titre": "Cérémonie du 11 novembre Arc de triomphe Porte d’Aix",
-  "resume": "Le 11 novembre 2026, la classe défense du collège Stéphane Mallarmé a pris part à la cérémonie du 11 novembre à l'Arc de triomphe Porte d’Aix à Marseille, participation continue depuis 2018.",
-  "source": "https://linkedin.com/in/florence-mespiedre-871081139",
-  "image": null,
-  "site": "linkedin.com (extrait public)",
-  "fiche": "college-stephane-mallarme-marseille-13e",
-  "etab": "Collège Stéphane Mallarmé",
-  "ville": "Marseille 13e"
  }
 ];
