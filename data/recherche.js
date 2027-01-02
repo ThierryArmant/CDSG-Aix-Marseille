@@ -724,7 +724,7 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-provence-marseille": {
-  "date": "16/12/2026",
+  "date": "02/01/2027",
   "nb": 6,
   "derniere_activite": "2026-10-14",
   "derniers": {
@@ -761,7 +761,7 @@ window.CDSG_WEB = {
   ],
   "photo": null,
   "distinctions": [],
-  "resume": "Le 14 octobre 2026, les élèves de la classe Défense du lycée Provence ont suivi un stage de neuroéducation de deux jours et demi à La Ciot"
+  "resume": "Le 14 octobre 2026, les élèves de la classe Défense du lycée Provence ont suivi un stage de neuroéducation de deux jours et demi à La Ciotat. Dans le cadre du Prix Louis QUINIO 2025, ils ont participé"
  },
  "college-paul-gauthier-cavaillon": {
   "date": "24/12/2026",
@@ -4392,23 +4392,58 @@ window.CDSG_WEB = {
   "resume": "En février 2022, le collège François Mitterrand de Veynes a remporté le premier prix du concours « Féminisons les métiers de l’aéronautique », organisé avec Airbus Helicopters. La même"
  },
  "college-philibert-le-puy-sainte-reparade": {
-  "date": "15/12/2026",
+  "date": "02/01/2027",
   "resume": "Le 9 septembre 2026, le collège Philibert a présenté une classe défense où les élèves de 3e ont été initiés aux métiers de l’armée, diffusion réalisée dans un post vidéo de Réunion la 1ère. Aucun prix, distinction ou partenaire n",
-  "nb": 1,
+  "nb": 5,
   "derniere_activite": "2026-09-09",
   "derniers": {
+   "distinction": {
+    "date": "2015-11-10",
+    "titre": "Remise de la Croix du Combattant",
+    "resume": "Lors de la cérémonie du 10 novembre 2015, Claude Marcel Coueste a reçu la Croix du Combattant au nom du Secrétaire d’État auprès du Ministre de la Défense.",
+    "source": "https://www.laprovence.com/article/edition-aix-pays-daix/3665715/500-collegiens-au-puy-pour-la-traditionnelle-ceremonie.html"
+   },
+   "ceremonie": {
+    "date": null,
+    "titre": "Commémoration de l'armistice de la Grande Guerre",
+    "resume": "Les élèves de la classe défense du Collège Philibert ont organisé une commémoration de l’armistice de la Grande Guerre, incluant un défilé jusqu’au cimetière et le dépôt des gerbes.",
+    "source": "https://www.facebook.com/saintjo/posts/cette-ann%C3%A9e-encore-la-classe-d%C3%A9fense-du-coll%C3%A8ge-sest-mobilis%C3%A9e-pour-comm%C3%A9morer-l/1428856069243033"
+   },
    "article": {
     "date": "2026-09-09",
     "titre": "Classe défense : des élèves de 3e formés aux métiers de l'armée",
     "resume": "Le collège Philibert a présenté, le 9 septembre 2026, une classe défense où les élèves de 3e ont été initiés aux métiers de l'armée, diffusée dans un post vidéo de Réunion la 1ère.",
     "source": "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514"
+   },
+   "projet": {
+    "date": null,
+    "titre": "Vente de bleuets au profit des Bleuets de France",
+    "resume": "Dans le cadre de la commémoration, les élèves ont vendu des bleuets dont les bénéfices ont été reversés à l’association des Bleuets de France.",
+    "source": "https://www.facebook.com/saintjo/posts/cette-ann%C3%A9e-encore-la-classe-d%C3%A9fense-du-coll%C3%A8ge-sest-mobilis%C3%A9e-pour-comm%C3%A9morer-l/1428856069243033"
    }
   },
   "sources": [
-   "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514"
+   "https://www.facebook.com/reunionla1ere/posts/classe-d%C3%A9fense-des-%C3%A9l%C3%A8ves-de-3e-form%C3%A9s-aux-m%C3%A9tiers-de-larm%C3%A9e/1503448128482514",
+   "https://www.laprovence.com/article/edition-aix-pays-daix/3665715/500-collegiens-au-puy-pour-la-traditionnelle-ceremonie.html",
+   "https://www.facebook.com/saintjo/posts/cette-ann%C3%A9e-encore-la-classe-d%C3%A9fense-du-coll%C3%A8ge-sest-mobilis%C3%A9e-pour-comm%C3%A9morer-l/1428856069243033"
   ],
-  "photo": null,
-  "distinctions": []
+  "photo": {
+   "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/hermes/2015-11/2015-11-13/20151113_1_2_1_1_1_obj10313174_1.jpg",
+   "source": "https://www.laprovence.com/article/edition-aix-pays-daix/3665715/500-collegiens-au-puy-pour-la-traditionnelle-ceremonie.html",
+   "manuel": false
+  },
+  "distinctions": [
+   {
+    "date": "2015-11-10",
+    "titre": "Remise de la Croix du Combattant",
+    "resume": "Lors de la cérémonie du 10 novembre 2015, Claude Marcel Coueste a reçu la Croix du Combattant au nom du Secrétaire d’État auprès du Ministre de la Défense.",
+    "source": "https://www.laprovence.com/article/edition-aix-pays-daix/3665715/500-collegiens-au-puy-pour-la-traditionnelle-ceremonie.html",
+    "verifie": "presse",
+    "sources": [
+     "https://www.laprovence.com/article/edition-aix-pays-daix/3665715/500-collegiens-au-puy-pour-la-traditionnelle-ceremonie.html"
+    ]
+   }
+  ]
  },
  "college-alphonse-silve-monteux": {
   "date": "29/12/2026",
@@ -4574,14 +4609,14 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-arthur-rimbaud-marseille": {
-  "date": "15/12/2026",
+  "date": "02/01/2027",
   "resume": "La dernière activité signalée est le 24 novembre 2026, où les élèves de 6e et 4e ont participé à un hommage",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,trim.left=0,trim.top=21,trim.height=353,trim.width=642/media/hermes/2018-10/2018-10-08/20181008_1_5_1_1_0_obj18603226_1.jpg",
    "source": "https://www.laprovence.com/article/edition-marseille/5187106/de-la-cite-consolat-a-lonu-les-ailes-de-hamza.html",
    "manuel": false
   },
-  "nb": 9,
+  "nb": 11,
   "derniere_activite": "2026-11-24",
   "derniers": {
    "distinction": {
@@ -4631,7 +4666,8 @@ window.CDSG_WEB = {
    "https://www.site.ac-aix-marseille.fr/clg-rimbaud/spip/",
    "https://npa-revolutionnaires.org/articles/marseille-se-defendre-contre-les-classes-defense",
    "https://www.youtube.com/watch?v=UiWobP6fgKk",
-   "https://www.laprovence.com/article/edition-marseille/5187106/de-la-cite-consolat-a-lonu-les-ailes-de-hamza.html"
+   "https://www.laprovence.com/article/edition-marseille/5187106/de-la-cite-consolat-a-lonu-les-ailes-de-hamza.html",
+   "https://www.facebook.com/saintjo/posts/cette-ann%C3%A9e-encore-la-classe-d%C3%A9fense-du-coll%C3%A8ge-sest-mobilis%C3%A9e-pour-comm%C3%A9morer-l/1428856069243033"
   ]
  },
  "college-auguste-renoir-marseille": {
@@ -4815,8 +4851,8 @@ window.CDSG_WEB = {
   ]
  },
  "lycee-pierre-mendes-france-2e-partenariat-vitrolles": {
-  "date": "15/12/2026",
-  "resume": "En avril 2026, le lycée Pierre Mendès‑France poursuit les discussions pour formaliser une convention de partenariat dédiée à sa classe défense. L’unité marraine de cette classe est la Direction Générale de l’Armement d’Istres, avec M. Chiarri désigné comme référent. Aucun prix ou distinction n’est mentionné dans les éléments de veille.",
+  "date": "02/01/2027",
+  "resume": "En avril 2026, le lycée Pierre‑Mendès‑France poursuit la négociation d’une convention de partenariat pour sa classe défense avec la Direction Générale de l’Armement d’Istres, qui en est l’unité marraine. M. Chiarri est désigné référent de cette classe. Aucun prix ou distinction n’est mention",
   "photo": {
    "url": "https://pictures.laprovence.com/cdn-cgi/image/width=1200,quality=80,format=auto,/media/melody/2026/05/08/les-lyceens-de-mendes-france-chantent-imagine-1778244664_37aba5db1fe964baba5db1fe94fabav_.jpg",
    "source": "https://www.site.ac-aix-marseille.fr/lyc-mendesfrance-vitrolles/spip/",
@@ -4960,8 +4996,8 @@ window.CDSG_WEB = {
   "distinctions": []
  },
  "college-d-arbaud-salon-de-provence": {
-  "date": "15/12/2026",
-  "resume": "Le 9 mai 2026, la classe défense du collège Joseph d’Arbaud a conclu",
+  "date": "02/01/2027",
+  "resume": "La dernière action enregistrée est le partenariat signé le 9 mai 2026 entre la Délégation Militaire Départementale des Bouches‑du‑Rhône et le ministère de l’Éducation nationale. Le collège a récemment organisé, le 30 avril 2026, un rallye citoyen où les élèves ont défilé et chanté la Marseillaise",
   "nb": 4,
   "sources": [
    "https://www.laprovence.com/article/region/1904006646908514/la-base-aerienne-701-de-salon-de-provence-a-ouvert-ses-portes-a-des-collegiens-pour-lerrallye-citoyen",
